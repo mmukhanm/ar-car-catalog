@@ -6,7 +6,8 @@
     "license": "CC0",
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:2023_Hyundai_Elantra_Limited_in_Silver,_front_left,_04-04-2026.jpg",
-    "description": "2023 Hyundai Elantra photographed in Pittsburgh, Pennsylvania."
+    "description": "2023 Hyundai Elantra photographed in Pittsburgh, Pennsylvania.",
+    "override": "{\"article\":\"Hyundai Elantra (CN7)\"}"
   },
   "sonata": {
     "file": "2024_Hyundai_Sonata_SEL,_front_right.jpg",
@@ -24,7 +25,8 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:2022_Kia_K5_GT-Line_in_Pacific_Blue,_Front_Left,_09-05-2022.jpg",
-    "description": "2022 Kia K5 GT-Line photographed in London, Ontario, Canada."
+    "description": "2022 Kia K5 GT-Line photographed in London, Ontario, Canada.",
+    "override": "{\"article\":\"Kia K5 (DL3)\"}"
   },
   "camry": {
     "file": "Toyota_Camry_AXVH80_2.5_HEV_Platinum_White_Pearl_Mica_05.jpg",
@@ -87,7 +89,8 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:2018_Lexus_LX_570_(facelift),_front_3.24.23.jpg",
-    "description": "A 2018 Lexus LX 570 facelift photographed in Flushing, Queens, New York, USA"
+    "description": "A 2018 Lexus LX 570 facelift photographed in Flushing, Queens, New York, USA",
+    "override": "{\"article\":\"Lexus LX (J310)\"}"
   },
   "rangerover": {
     "file": "2022_Land_Rover_Range_Rover_SE_P440e_AWD_Automatic_3.0_Front.jpg",

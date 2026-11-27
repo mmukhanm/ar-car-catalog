@@ -16,7 +16,7 @@ npm run preview    # просмотр собранной версии
 Камера в браузере работает **только по HTTPS** (или на localhost). Для телефона задеплойте `dist/` на GitHub Pages / Netlify / Vercel / Cloudflare Pages.
 
 ### GitHub Pages
-В репозитории уже есть `.github/workflows/pages.yml`. Создайте репозиторий `ar-car-catalog`, запушьте код в `main`, в Settings → Pages выберите **Source: GitHub Actions**. Сайт появится по адресу `https://<логин>.github.io/ar-car-catalog/`.
+В репозитории уже есть `.github/workflows/pages.yml`. Workflow собирает проект и публикует `dist/` в ветку `gh-pages` (Settings → Pages → Source: Deploy from a branch → `gh-pages`). Сайт появится по адресу `https://<логин>.github.io/ar-car-catalog/`.
 
 ## Постер с QR (PNG)
 

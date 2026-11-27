@@ -19,14 +19,14 @@
     "description": "2024 Hyundai Sonata SEL photographed in New Castle, Pennsylvania. Finished in Serenity White."
   },
   "k5": {
-    "file": "2022_Kia_K5_GT-Line_in_Pacific_Blue,_Front_Left,_09-05-2022.jpg",
-    "title": "2022 Kia K5 GT-Line in Pacific Blue, Front Left, 09-05-2022",
-    "author": "Elise240SX",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:2022_Kia_K5_GT-Line_in_Pacific_Blue,_Front_Left,_09-05-2022.jpg",
-    "description": "2022 Kia K5 GT-Line photographed in London, Ontario, Canada.",
-    "override": "{\"article\":\"Kia K5 (DL3)\"}"
+    "file": "25 Kia K5 GT-Line.jpg",
+    "title": "25 Kia K5 GT-Line",
+    "author": "HJUdall",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:25_Kia_K5_GT-Line.jpg",
+    "description": "25 Kia K5 GT-Line - Shot at Earnhardt Buick GMC in Mesa AZ",
+    "override": "\"25 Kia K5 GT-Line.jpg\""
   },
   "camry": {
     "file": "Toyota_Camry_AXVH80_2.5_HEV_Platinum_White_Pearl_Mica_05.jpg",
@@ -83,14 +83,14 @@
     "description": "2024 Toyota Land Cruiser 250 VX in Platinum White Pearl Mica."
   },
   "lx600": {
-    "file": "2018_Lexus_LX_570_(facelift),_front_3.24.23.jpg",
-    "title": "2018 Lexus LX 570 (facelift), front 3.24.23",
-    "author": "Kevauto",
+    "file": "LEXUS LX 600 (J310) China (3) (cropped).jpg",
+    "title": "LEXUS LX 600 (J310) China (3) (cropped)",
+    "author": "Dinkun Chen",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:2018_Lexus_LX_570_(facelift),_front_3.24.23.jpg",
-    "description": "A 2018 Lexus LX 570 facelift photographed in Flushing, Queens, New York, USA",
-    "override": "{\"article\":\"Lexus LX (J310)\"}"
+    "source": "https://commons.wikimedia.org/wiki/File:LEXUS_LX_600_(J310)_China_(3)_(cropped).jpg",
+    "description": "LEXUS LX 600 (J310) China",
+    "override": "\"LEXUS LX 600 (J310) China (3) (cropped).jpg\""
   },
   "rangerover": {
     "file": "2022_Land_Rover_Range_Rover_SE_P440e_AWD_Automatic_3.0_Front.jpg",

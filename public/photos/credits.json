@@ -1,0 +1,47 @@
+{
+  "elantra": {
+    "file": "2023_Hyundai_Elantra_Limited_in_Silver,_front_left,_04-04-2026.jpg",
+    "title": "2023 Hyundai Elantra Limited in Silver, front left, 04-04-2026",
+    "author": "Cutlass",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Hyundai_Elantra_Limited_in_Silver,_front_left,_04-04-2026.jpg",
+    "description": "2023 Hyundai Elantra photographed in Pittsburgh, Pennsylvania."
+  },
+  "sonata": {
+    "file": "2024_Hyundai_Sonata_SEL,_front_right.jpg",
+    "title": "2024 Hyundai Sonata SEL, front right",
+    "author": "MercurySable99",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Hyundai_Sonata_SEL,_front_right.jpg",
+    "description": "2024 Hyundai Sonata SEL photographed in New Castle, Pennsylvania. Finished in Serenity White."
+  },
+  "k5": {
+    "file": "2022_Kia_K5_GT-Line_in_Pacific_Blue,_Front_Left,_09-05-2022.jpg",
+    "title": "2022 Kia K5 GT-Line in Pacific Blue, Front Left, 09-05-2022",
+    "author": "Elise240SX",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2022_Kia_K5_GT-Line_in_Pacific_Blue,_Front_Left,_09-05-2022.jpg",
+    "description": "2022 Kia K5 GT-Line photographed in London, Ontario, Canada."
+  },
+  "camry": {
+    "file": "Toyota_Camry_AXVH80_2.5_HEV_Platinum_White_Pearl_Mica_05.jpg",
+    "title": "Toyota Camry AXVH80 2.5 HEV Platinum White Pearl Mica 05",
+    "author": "Ethan Llamas",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Toyota_Camry_AXVH80_2.5_HEV_Platinum_White_Pearl_Mica_05.jpg",
+    "description": "Platinum White Pearl Mica Toyota Camry AXVH80 2.5 HEV"
+  },
+  "mufasa": {
+    "file": "HYUNDAI_MUFASA_China_(5).jpg",
+    "title": "HYUNDAI MUFASA China (5)",
+    "author": "Dinkun Chen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:HYUNDAI_MUFASA_China_(5).jpg",
+    "description": "HYUNDAI MUFASA China"
+  }
+}

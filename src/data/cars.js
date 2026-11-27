@@ -19,7 +19,7 @@ export const CARS = [
     accel: '≈ 10.5–11.5 с', vmax: '≈ 200 км/ч', fuel: '≈ 6.5–7.2 л/100 км (смешанный)',
     dims: { L: 4710, W: 1825, H: 1420, WB: 2720, GC: 150 }, weight: '≈ 1250–1350 кг', trunk: '474 л',
     wheels: '16–17″ (205/55 R16, 225/45 R17)', fuelTank: '47 л',
-    style: { color: '#1f4e8c', interior: '#1b1c20', spokes: 5, rimColor: '#c9ccd2', grille: 'wide', lights: 'bar', tail: 'bar', wheelR: 0.32 },
+    style: { color: '#8d9096', interior: '#1b1c20', spokes: 5, rimColor: '#c9ccd2', grille: 'wide', lights: 'bar', tail: 'bar', wheelR: 0.32 },
   },
   {
     id: 'sonata', brand: 'Hyundai', model: 'Sonata', gen: 'DN8 рестайлинг', years: '2024–2026',
@@ -39,7 +39,7 @@ export const CARS = [
     accel: '≈ 8.6–10.6 с', vmax: '≈ 210 км/ч', fuel: '≈ 7.0–8.2 л/100 км',
     dims: { L: 4905, W: 1860, H: 1445, WB: 2850, GC: 155 }, weight: '≈ 1450–1550 кг', trunk: '480 л',
     wheels: '17–19″ (235/45 R18)', fuelTank: '60 л',
-    style: { color: '#9e1420', interior: '#141416', spokes: 6, rimColor: '#2c2e33', grille: 'tiger', lights: 'strip', tail: 'bar', wheelR: 0.335 },
+    style: { color: '#1d3f8f', interior: '#141416', spokes: 6, rimColor: '#2c2e33', grille: 'tiger', lights: 'strip', tail: 'bar', wheelR: 0.335 },
   },
   {
     id: 'camry', brand: 'Toyota', model: 'Camry', gen: 'XV80 (9-е поколение)', years: '2024–2026',
@@ -49,7 +49,7 @@ export const CARS = [
     accel: '≈ 7.0–8.0 с', vmax: '≈ 180–210 км/ч', fuel: '≈ 4.5–5.2 л/100 км (гибрид)',
     dims: { L: 4915, W: 1840, H: 1445, WB: 2825, GC: 145 }, weight: '≈ 1600–1700 кг', trunk: '≈ 428 л',
     wheels: '16–19″ (235/40 R19 у XSE)', fuelTank: '50 л',
-    style: { color: '#d8d9db', interior: '#3a2a22', spokes: 10, rimColor: '#9aa0a8', grille: 'hammer', lights: 'strip', tail: 'bar', wheelR: 0.335 },
+    style: { color: '#e4e5e7', interior: '#3a2a22', spokes: 10, rimColor: '#9aa0a8', grille: 'hammer', lights: 'strip', tail: 'bar', wheelR: 0.335 },
   },
   {
     id: 'mufasa', brand: 'Hyundai', model: 'Mufasa', gen: 'NU2 (Beijing Hyundai)', years: '2024–2025',
@@ -59,7 +59,7 @@ export const CARS = [
     accel: '≈ 11 с', vmax: '187 км/ч', fuel: '7.3–7.4 л/100 км (WLTC)',
     dims: { L: 4475, W: 1850, H: 1685, WB: 2680, GC: 170 }, weight: '1440–1460 кг', trunk: '≈ 440 л',
     wheels: '18–19″', fuelTank: '≈ 50 л',
-    style: { color: '#5c6670', interior: '#1a1a1d', spokes: 5, rimColor: '#2b2d31', grille: 'wide', lights: 'bar', tail: 'bar', wheelR: 0.355 },
+    style: { color: '#e6e6e4', interior: '#1a1a1d', spokes: 5, rimColor: '#2b2d31', grille: 'wide', lights: 'bar', tail: 'bar', wheelR: 0.355 },
   },
   {
     id: 'tucson', brand: 'Hyundai', model: 'Tucson', gen: 'NX4 рестайлинг', years: '2025–2026',
@@ -69,7 +69,7 @@ export const CARS = [
     accel: '≈ 8.0–11.5 с', vmax: '≈ 185–195 км/ч', fuel: '≈ 6.0–8.9 л/100 км',
     dims: { L: 4640, W: 1865, H: 1665, WB: 2755, GC: 181 }, weight: '≈ 1500–1700 кг', trunk: '577–620 л',
     wheels: '17–19″ (235/55 R19)', fuelTank: '54 л',
-    style: { color: '#59675c', interior: '#151517', spokes: 6, rimColor: '#c7cbd1', grille: 'parametric', lights: 'bar', tail: 'split', wheelR: 0.365 },
+    style: { color: '#6b6560', interior: '#151517', spokes: 6, rimColor: '#c7cbd1', grille: 'parametric', lights: 'bar', tail: 'split', wheelR: 0.365 },
   },
   {
     id: 'sportage', brand: 'Kia', model: 'Sportage', gen: 'NQ5 (5-е поколение)', years: '2024–2026',
@@ -79,7 +79,7 @@ export const CARS = [
     accel: '≈ 8.0–11.6 с', vmax: '≈ 185–200 км/ч', fuel: '≈ 6.0–9.0 л/100 км',
     dims: { L: 4660, W: 1865, H: 1665, WB: 2755, GC: 181 }, weight: '≈ 1500–1700 кг', trunk: '≈ 587 л',
     wheels: '17–19″ (235/55 R19)', fuelTank: '54 л',
-    style: { color: '#2b5a77', interior: '#181819', spokes: 5, rimColor: '#9ba1a9', grille: 'tiger', lights: 'boomerang', tail: 'bar', wheelR: 0.365 },
+    style: { color: '#e8e8e6', interior: '#181819', spokes: 5, rimColor: '#9ba1a9', grille: 'tiger', lights: 'boomerang', tail: 'bar', wheelR: 0.365 },
   },
   {
     id: 'seltos', brand: 'Kia', model: 'Seltos', gen: 'SP2 рестайлинг', years: '2024–2026',
@@ -89,7 +89,7 @@ export const CARS = [
     accel: '≈ 8.0–11.5 с', vmax: '≈ 180–200 км/ч', fuel: '≈ 6.5–7.8 л/100 км',
     dims: { L: 4385, W: 1800, H: 1645, WB: 2630, GC: 190 }, weight: '≈ 1300–1450 кг', trunk: '≈ 433 л',
     wheels: '16–18″ (235/45 R18)', fuelTank: '50 л',
-    style: { color: '#c8c3b6', interior: '#1c1c1f', spokes: 6, rimColor: '#3b3e44', grille: 'tiger', lights: 'strip', tail: 'bar', wheelR: 0.35 },
+    style: { color: '#ecebe6', interior: '#1c1c1f', spokes: 6, rimColor: '#3b3e44', grille: 'tiger', lights: 'strip', tail: 'bar', wheelR: 0.35 },
   },
   {
     id: 'prado', brand: 'Toyota', model: 'Land Cruiser Prado', gen: 'J250 (Land Cruiser 250)', years: '2024–2026',
@@ -100,7 +100,7 @@ export const CARS = [
     dims: { L: 4925, W: 1980, H: 1935, WB: 2850, GC: 215 }, weight: '≈ 2300–2500 кг', trunk: '≈ 570–1830 л',
     wheels: '18–20″ (265/60 R20)', fuelTank: '80 л',
     note: 'В пользовательском запросе указано «Prado 300» — в каталоге это актуальный Land Cruiser Prado J250 (2024+). LC 300 — старшая модель.',
-    style: { color: '#b4a27e', interior: '#2a2520', spokes: 6, rimColor: '#33363b', grille: 'boxy', lights: 'square', tail: 'split', wheelR: 0.395 },
+    style: { color: '#ecebe7', interior: '#2a2520', spokes: 6, rimColor: '#33363b', grille: 'boxy', lights: 'square', tail: 'split', wheelR: 0.395 },
   },
   {
     id: 'lx600', brand: 'Lexus', model: 'LX 600', gen: 'J310 (4-е поколение)', years: '2022–2026',
@@ -110,7 +110,7 @@ export const CARS = [
     accel: '≈ 6.9–8.0 с', vmax: '≈ 210 км/ч', fuel: '≈ 12–14 л/100 км',
     dims: { L: 5100, W: 1990, H: 1885, WB: 2850, GC: 210 }, weight: '≈ 2550–2650 кг', trunk: '≈ 1109 л (5 мест)',
     wheels: '20–22″ (265/50 R22)', fuelTank: '80 л',
-    style: { color: '#16171b', interior: '#4a2f22', spokes: 10, rimColor: '#c9ccd2', grille: 'spindle', lights: 'strip', tail: 'bar', wheelR: 0.41 },
+    style: { color: '#ecebe8', interior: '#4a2f22', spokes: 10, rimColor: '#c9ccd2', grille: 'spindle', lights: 'strip', tail: 'bar', wheelR: 0.41 },
   },
   {
     id: 'rangerover', brand: 'Land Rover', model: 'Range Rover', gen: 'L460 (5-е поколение)', years: '2024–2026',
@@ -120,7 +120,7 @@ export const CARS = [
     accel: '≈ 4.6–6.3 с', vmax: '≈ 225–250 км/ч', fuel: '≈ 8.0–12.5 л/100 км',
     dims: { L: 5052, W: 2047, H: 1870, WB: 2997, GC: 219 }, weight: '≈ 2500–2800 кг', trunk: '≈ 818 л',
     wheels: '21–23″ (285/40 R23)', fuelTank: '90 л',
-    style: { color: '#27352d', interior: '#d2c3a6', spokes: 5, rimColor: '#a9aeb5', grille: 'mesh', lights: 'slim', tail: 'slim', wheelR: 0.42 },
+    style: { color: '#b9a98c', interior: '#d2c3a6', spokes: 5, rimColor: '#a9aeb5', grille: 'mesh', lights: 'slim', tail: 'slim', wheelR: 0.42 },
   },
   {
     id: 'rox01', brand: 'ROX', model: '01', gen: 'EREV (последовательный гибрид)', years: '2024–2026',
@@ -130,7 +130,7 @@ export const CARS = [
     accel: '5.5 с', vmax: '≈ 180 км/ч', fuel: 'Электрозапас ≈ 235 км (WLTC), суммарный запас ≈ 1000+ км',
     dims: { L: 5295, W: 1980, H: 1869, WB: 3010, GC: 205 }, weight: '2735 кг', trunk: '≈ 300–1900 л',
     wheels: '21–22″', fuelTank: '≈ 70 л, батарея 56 кВт·ч',
-    style: { color: '#9fa6ad', interior: '#e6e2da', spokes: 6, rimColor: '#2a2c30', grille: 'closed', lights: 'slim', tail: 'bar', wheelR: 0.405 },
+    style: { color: '#7d8576', interior: '#e6e2da', spokes: 6, rimColor: '#2a2c30', grille: 'closed', lights: 'slim', tail: 'bar', wheelR: 0.405 },
   },
 ];
 

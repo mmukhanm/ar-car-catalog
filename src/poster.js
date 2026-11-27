@@ -67,7 +67,17 @@ function rr(g, x, y, w, h, r) {
 
 const FONT = '"Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "DejaVu Sans", sans-serif';
 
+function loadImg(src) {
+  return new Promise((res) => {
+    const i = new Image();
+    i.onload = () => res(i);
+    i.onerror = () => res(null);
+    i.src = src;
+  });
+}
+
 export async function makePoster({ base, onProgress } = {}) {
+  const credits = await fetch('./photos/credits.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
   const W = 2480, H = 3508;
   const c = document.createElement('canvas');
   c.width = W;
@@ -134,9 +144,38 @@ export async function makePoster({ base, onProgress } = {}) {
       g.strokeStyle = 'rgba(56,225,255,0.45)';
       g.lineWidth = 3;
       g.stroke();
-      // Рендер машины
-      const img = renderCarImage(car, 960, 540);
-      g.drawImage(img, x + 10, y + 10, cw - 20, (cw - 20) * 9 / 16);
+      // Фото (Wikimedia Commons) или, если его нет, рендер 3D-модели
+      const pw = cw - 20, ph = (pw * 9) / 16, px = x + 10, py = y + 10;
+      const photo = await loadImg(`./photos/${car.id}.jpg`);
+      g.save();
+      rr(g, px, py, pw, ph, 28);
+      g.clip();
+      if (photo) {
+        const s = Math.max(pw / photo.width, ph / photo.height);
+        const sw = pw / s, sh = ph / s;
+        g.drawImage(photo, (photo.width - sw) / 2, (photo.height - sh) / 2, sw, sh, px, py, pw, ph);
+        const k = credits[car.id];
+        if (k) {
+          const grd = g.createLinearGradient(0, py + ph - 50, 0, py + ph);
+          grd.addColorStop(0, 'rgba(0,0,0,0)');
+          grd.addColorStop(1, 'rgba(0,0,0,0.7)');
+          g.fillStyle = grd;
+          g.fillRect(px, py + ph - 50, pw, 50);
+          g.fillStyle = 'rgba(255,255,255,0.85)';
+          g.font = `400 17px ${FONT}`;
+          g.textAlign = 'left';
+          let t = `Фото: ${k.author} · ${k.license}`;
+          while (g.measureText(t).width > pw - 24 && t.length > 10) t = t.slice(0, -2);
+          g.fillText(t, px + 12, py + ph - 12);
+        }
+      } else {
+        g.drawImage(renderCarImage(car, 960, 540), px, py, pw, ph);
+      }
+      g.restore();
+      g.strokeStyle = 'rgba(56,225,255,0.35)';
+      g.lineWidth = 2;
+      rr(g, px, py, pw, ph, 28);
+      g.stroke();
       // Подписи
       g.textAlign = 'center';
       g.fillStyle = 'rgba(200,220,255,0.75)';
@@ -171,6 +210,9 @@ export async function makePoster({ base, onProgress } = {}) {
   g.fillStyle = 'rgba(220,235,255,0.7)';
   g.font = `400 36px ${FONT}`;
   g.fillText('1. Отсканируйте QR камерой телефона  ·  2. Разрешите доступ к камере  ·  3. Наведите камеру на этот же QR', W / 2, H - 95);
+  g.fillStyle = 'rgba(220,235,255,0.45)';
+  g.font = `400 22px ${FONT}`;
+  g.fillText('Фото: Wikimedia Commons, лицензии CC BY-SA / CC0, авторы указаны на снимках. Характеристики приблизительные.', W / 2, H - 140);
   g.fillStyle = 'rgba(56,225,255,0.8)';
   g.font = `500 32px ${FONT}`;
   g.fillText(new URL(base, location.href).host + new URL(base, location.href).pathname, W / 2, H - 45);

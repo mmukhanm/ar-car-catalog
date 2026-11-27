@@ -3,6 +3,9 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
+  workflow_run:
+    workflows: ['Fetch car photos + poster']
+    types: [completed]
   workflow_dispatch:
 permissions:
   contents: write
@@ -14,12 +17,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
       - run: npm ci
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-inter || true
       - run: npm run build
+      - run: npm run poster -- https://mmukhanm.github.io/ar-car-catalog/ "$(which google-chrome)"
+      - run: npm run test:qr
       - run: |
           cp poster/ar-car-catalog-poster.png dist/
           cp -r poster/qr dist/qr

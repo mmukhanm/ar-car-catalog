@@ -41,13 +41,16 @@ fs.mkdirSync('public/photos', { recursive: true });
 const credits = fs.existsSync('public/photos/credits.json') ? JSON.parse(fs.readFileSync('public/photos/credits.json', 'utf8')) : {};
 const force = process.argv.includes('--force');
 for (const [id, src] of Object.entries(LIST)) {
-  if (credits[id] && !force && !override[id] && fs.existsSync(`public/photos/${id}.jpg`)) { console.log(`= ${id}: уже есть`); continue; }
+  if (credits[id] && !force && (!override[id] || credits[id].override === JSON.stringify(override[id])) && fs.existsSync(`public/photos/${id}.jpg`)) { console.log(`= ${id}: уже есть`); continue; }
   try {
-    let file = override[id] || src.file;
+    const ov = override[id];
+    let file = typeof ov === 'string' ? ov : src.file;
     if (!file) {
-      const q = await j(`https://en.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=pageimages&piprop=name&titles=${encodeURIComponent(src.article)}`);
-      const page = Object.values(q.query.pages)[0];
-      file = page.pageimage;
+      for (const article of [ov?.article, src.article].filter(Boolean)) {
+        const q = await j(`https://en.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=pageimages&piprop=name&titles=${encodeURIComponent(article)}`);
+        file = Object.values(q.query.pages)[0]?.pageimage;
+        if (file) break;
+      }
     }
     if (!file) throw new Error('нет изображения в статье');
     const info = await j(`https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=1280&titles=${encodeURIComponent('File:' + file.replace(/^File:/, ''))}`);
@@ -67,6 +70,7 @@ for (const [id, src] of Object.entries(LIST)) {
       licenseUrl: strip(m.LicenseUrl?.value),
       source: ii.descriptionurl,
       description: strip(m.ImageDescription?.value).slice(0, 200),
+      override: override[id] ? JSON.stringify(override[id]) : undefined,
     };
     console.log(`✓ ${id}: ${file} — ${credits[id].author} (${lic})`);
   } catch (e) {

@@ -28,32 +28,28 @@ function renderCatalog() {
       const b = document.createElement('button');
       b.className = 'carcard';
       b.dataset.car = car.id;
-      b.innerHTML = `<div class="thumb"><div class="ph"></div></div><small>${car.brand}</small><b>${car.model}</b><span>${car.years} · от ${(car.power.match(/\d+/) || [''])[0]} л.с.</span>`;
+      b.innerHTML = `<div class="thumb"><img src="./photos/${car.id}.jpg" alt="${car.brand} ${car.model}" loading="lazy"><i class="badge">3D · AR</i></div><small>${car.brand}</small><b>${car.model}</b><span>${car.years} · от ${(car.power.match(/\d+/) || [''])[0]} л.с.</span>`;
+      b.querySelector('img').onerror = () => renderThumb(car, b.querySelector('.thumb'));
       b.onclick = () => openCar(car.id);
       wrap.appendChild(b);
     }
     grid.appendChild(wrap);
   }
-  // Миниатюры рендерим лениво, по одной в простое
-  const idle = window.requestIdleCallback || ((f) => setTimeout(f, 60));
-  import('./poster.js').then(({ renderCarImage }) => {
-    const queue = [...CARS];
-    const next = () => {
-      const car = queue.shift();
-      if (!car) return;
-      try {
-        const c = renderCarImage(car, 480, 270);
-        const img = new Image();
-        img.alt = car.model;
-        img.src = c.toDataURL('image/webp', 0.85);
-        const t = document.querySelector(`.carcard[data-car="${car.id}"] .thumb`);
-        t.innerHTML = '';
-        t.appendChild(img);
-      } catch (e) { console.warn(e); }
-      idle(next);
-    };
-    idle(next);
-  });
+}
+
+// Если фото нет — миниатюра рендерится из 3D-модели
+async function renderThumb(car, el) {
+  const { renderCarImage } = await import('./poster.js');
+  const img = new Image();
+  img.src = renderCarImage(car, 480, 270).toDataURL('image/webp', 0.85);
+  el.querySelector('img')?.remove();
+  el.prepend(img);
+}
+
+let creditsP = null;
+export function loadCredits() {
+  creditsP ??= fetch('./photos/credits.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
+  return creditsP;
 }
 
 // ---------- 3D ----------
@@ -204,6 +200,23 @@ function showInfo() {
   if (!current) return;
   const c = current.car, d = c.dims;
   $('#shTitle').textContent = `${c.brand} ${c.model}`;
+  const fig = $('#shPhoto');
+  fig.querySelector('img').src = `./photos/${c.id}.jpg`;
+  fig.querySelector('img').onerror = () => fig.classList.add('hidden');
+  fig.classList.remove('hidden');
+  const cap = fig.querySelector('figcaption');
+  cap.textContent = '';
+  loadCredits().then((cr) => {
+    const k = cr[c.id];
+    if (!k) return;
+    cap.innerHTML = '';
+    const a = document.createElement('a');
+    a.href = k.source;
+    a.target = '_blank';
+    a.rel = 'noopener';
+    a.textContent = `Фото: ${k.author} · ${k.license} · Wikimedia Commons`;
+    cap.appendChild(a);
+  });
   $('#shSub').textContent = `${c.gen} · ${c.years}`;
   const rows = [
     ['Тип кузова', c.body], ['Двигатель', c.engine], ['Мощность', c.power], ['Крутящий момент', c.torque],

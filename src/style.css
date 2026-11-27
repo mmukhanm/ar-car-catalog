@@ -49,7 +49,13 @@ body:not(.catalog) .topbar { display: none; }
 .carcard { text-align: left; border: 1px solid var(--line); border-radius: 18px; padding: 10px; background: linear-gradient(rgba(255,255,255,.07), rgba(255,255,255,.02)); transition: transform .15s, border-color .15s; }
 .carcard:hover { transform: translateY(-2px); border-color: var(--cyan); }
 .carcard .thumb { aspect-ratio: 16/9; border-radius: 12px; background: radial-gradient(circle at 50% 70%, rgba(56,225,255,.18), transparent 70%); display: grid; place-items: center; overflow: hidden; }
-.carcard .thumb img { width: 100%; height: 100%; object-fit: contain; }
+.carcard .thumb { position: relative; }
+.carcard .thumb img { width: 100%; height: 100%; object-fit: cover; }
+.badge { position: absolute; right: 8px; bottom: 8px; font-style: normal; font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 999px; background: rgba(6,10,20,.75); color: var(--cyan); border: 1px solid var(--line); }
+.photo { margin: 12px 0 4px; }
+.photo img { width: 100%; aspect-ratio: 16/10; object-fit: cover; border-radius: 14px; display: block; background: #111; }
+.photo figcaption { font-size: 11px; margin-top: 6px; color: var(--muted); }
+.photo figcaption a { color: var(--muted); }
 .carcard .thumb .ph { width: 40%; height: 3px; background: var(--line); border-radius: 3px; animation: pulse 1.2s infinite; }
 @keyframes pulse { 50% { opacity: .3; } }
 .carcard small { color: var(--muted); text-transform: uppercase; letter-spacing: 1px; font-size: 11px; }

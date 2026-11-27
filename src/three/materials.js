@@ -53,12 +53,13 @@ function holo(color, base) {
 
 /** Создаёт наборы материалов для конкретной машины. */
 export function createMaterialSets(style) {
-  const paint = new THREE.MeshStandardMaterial({ color: style.color, metalness: 0.55, roughness: 0.32, envMapIntensity: 1.1 });
+  const paint = new THREE.MeshPhysicalMaterial({ color: style.color, metalness: 0.45, roughness: 0.35, clearcoat: 0.6, clearcoatRoughness: 0.12, envMapIntensity: 0.75, side: THREE.DoubleSide });
   const real = {
     paint,
-    glass: new THREE.MeshStandardMaterial({ color: '#0d1620', metalness: 0.2, roughness: 0.05, transparent: true, opacity: 0.45, side: THREE.DoubleSide, depthWrite: false }),
-    black: new THREE.MeshStandardMaterial({ color: '#0c0d0f', metalness: 0.2, roughness: 0.6 }),
-    trim: new THREE.MeshStandardMaterial({ color: '#202226', metalness: 0.3, roughness: 0.5 }),
+    glass: new THREE.MeshPhysicalMaterial({ color: '#05080c', metalness: 0.1, roughness: 0.04, clearcoat: 1, transparent: true, opacity: 0.78, side: THREE.DoubleSide, depthWrite: false, envMapIntensity: 1.3 }),
+    black: new THREE.MeshStandardMaterial({ color: '#0c0d0f', metalness: 0.2, roughness: 0.6, side: THREE.DoubleSide }),
+    trim: new THREE.MeshStandardMaterial({ color: '#202226', metalness: 0.3, roughness: 0.5, side: THREE.DoubleSide }),
+    caliper: new THREE.MeshStandardMaterial({ color: style.caliper || '#8a8d92', metalness: 0.4, roughness: 0.4 }),
     chrome: new THREE.MeshStandardMaterial({ color: '#e3e6ea', metalness: 1.0, roughness: 0.15 }),
     tire: new THREE.MeshStandardMaterial({ color: '#141414', metalness: 0, roughness: 0.9 }),
     rim: new THREE.MeshStandardMaterial({ color: style.rimColor, metalness: 0.85, roughness: 0.25 }),

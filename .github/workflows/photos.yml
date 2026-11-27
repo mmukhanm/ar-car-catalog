@@ -7,6 +7,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 jobs:
   photos:
     runs-on: ubuntu-latest
@@ -29,3 +30,7 @@ jobs:
           git add public/photos poster
           git diff --cached --quiet || git commit -m "Фото машин (Wikimedia Commons) и постер"
           git push
+      - name: Redeploy site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref main

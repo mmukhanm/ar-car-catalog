@@ -52,3 +52,18 @@ QR содержит `https://…/?car=<id>`. Обычная камера тел�
 * 3D-модели — обобщённые по типу кузова (седан / кроссовер / внедорожник) с реальными габаритами и цветом, а не точные копии дизайна каждой машины: свободных (CC0/CC-BY) точных 3D-моделей этих автомобилей нет — они продаются коммерчески (Hum3D, TurboSquid и т.п.). Чтобы подставить настоящие GLB (например, купленные или свои), достаточно заменить `buildCar()` на загрузку через `GLTFLoader` и привязать двери/капот к узлам модели.
 * Фокусное расстояние камеры телефона берётся типовым (≈ 65° по длинной стороне), без калибровки — на глаз модель стоит на коде устойчиво.
 * Модель держится над QR, пока код в кадре; кнопка **📌 Закрепить** фиксирует её на экране, чтобы спокойно крутить пальцем.
+
+## Фото (Wikimedia Commons)
+
+* Hyundai Elantra: [2023_Hyundai_Elantra_Limited_in_Silver,_front_left,_04-04-2026.jpg](https://commons.wikimedia.org/wiki/File:2023_Hyundai_Elantra_Limited_in_Silver,_front_left,_04-04-2026.jpg) — Cutlass, CC0
+* Hyundai Sonata: [2024_Hyundai_Sonata_SEL,_front_right.jpg](https://commons.wikimedia.org/wiki/File:2024_Hyundai_Sonata_SEL,_front_right.jpg) — MercurySable99, CC BY-SA 4.0
+* Kia K5: [25 Kia K5 GT-Line.jpg](https://commons.wikimedia.org/wiki/File:25_Kia_K5_GT-Line.jpg) — HJUdall, CC0
+* Toyota Camry: [Toyota_Camry_AXVH80_2.5_HEV_Platinum_White_Pearl_Mica_05.jpg](https://commons.wikimedia.org/wiki/File:Toyota_Camry_AXVH80_2.5_HEV_Platinum_White_Pearl_Mica_05.jpg) — Ethan Llamas, CC BY-SA 4.0
+* Hyundai Mufasa: [HYUNDAI_MUFASA_China_(5).jpg](https://commons.wikimedia.org/wiki/File:HYUNDAI_MUFASA_China_(5).jpg) — Dinkun Chen, CC BY-SA 4.0
+* Hyundai Tucson: [Hyundai_Tucson_1.6_T-GDI_PHEV_Prime_(IV)_–_f_05072025.jpg](https://commons.wikimedia.org/wiki/File:Hyundai_Tucson_1.6_T-GDI_PHEV_Prime_(IV)_%E2%80%93_f_05072025.jpg) — © M 93, CC BY-SA 3.0 de
+* Kia Sportage: [2025_Kia_Sportage_S_front_only.jpg](https://commons.wikimedia.org/wiki/File:2025_Kia_Sportage_S_front_only.jpg) — LuvsMG481, CC BY-SA 4.0
+* Kia Seltos: [Kia_Seltos_SP2_PE_Snow_White_Pearl_(17)_(cropped).jpg](https://commons.wikimedia.org/wiki/File:Kia_Seltos_SP2_PE_Snow_White_Pearl_(17)_(cropped).jpg) — Damian B Oh, CC BY-SA 4.0
+* Toyota Land Cruiser Prado: [2024_Toyota_Land_Cruiser_250_VX_in_Platinum_White_Pearl_Mica,_front_left.jpg](https://commons.wikimedia.org/wiki/File:2024_Toyota_Land_Cruiser_250_VX_in_Platinum_White_Pearl_Mica,_front_left.jpg) — Mr.choppers, CC BY-SA 4.0
+* Lexus LX 600: [LEXUS LX 600 (J310) China (3) (cropped).jpg](https://commons.wikimedia.org/wiki/File:LEXUS_LX_600_(J310)_China_(3)_(cropped).jpg) — Dinkun Chen, CC BY-SA 4.0
+* Range Rover: [2022_Land_Rover_Range_Rover_SE_P440e_AWD_Automatic_3.0_Front.jpg](https://commons.wikimedia.org/wiki/File:2022_Land_Rover_Range_Rover_SE_P440e_AWD_Automatic_3.0_Front.jpg) — Vauxford, CC BY-SA 4.0
+* ROX 01: [Rox_01_001.jpg](https://commons.wikimedia.org/wiki/File:Rox_01_001.jpg) — JustAnotherCarDesigner, CC0

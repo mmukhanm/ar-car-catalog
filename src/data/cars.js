@@ -39,7 +39,7 @@ export const CARS = [
     accel: '≈ 8.6–10.6 с', vmax: '≈ 210 км/ч', fuel: '≈ 7.0–8.2 л/100 км',
     dims: { L: 4905, W: 1860, H: 1445, WB: 2850, GC: 155 }, weight: '≈ 1450–1550 кг', trunk: '480 л',
     wheels: '17–19″ (235/45 R18)', fuelTank: '60 л',
-    style: { color: '#1d3f8f', interior: '#141416', spokes: 6, rimColor: '#2c2e33', grille: 'tiger', lights: 'strip', tail: 'bar', wheelR: 0.335 },
+    style: { color: '#e8e8ea', interior: '#141416', spokes: 6, rimColor: '#2c2e33', grille: 'tiger', lights: 'strip', tail: 'bar', wheelR: 0.335 },
   },
   {
     id: 'camry', brand: 'Toyota', model: 'Camry', gen: 'XV80 (9-е поколение)', years: '2024–2026',
@@ -110,7 +110,7 @@ export const CARS = [
     accel: '≈ 6.9–8.0 с', vmax: '≈ 210 км/ч', fuel: '≈ 12–14 л/100 км',
     dims: { L: 5100, W: 1990, H: 1885, WB: 2850, GC: 210 }, weight: '≈ 2550–2650 кг', trunk: '≈ 1109 л (5 мест)',
     wheels: '20–22″ (265/50 R22)', fuelTank: '80 л',
-    style: { color: '#ecebe8', interior: '#4a2f22', spokes: 10, rimColor: '#c9ccd2', grille: 'spindle', lights: 'strip', tail: 'bar', wheelR: 0.41 },
+    style: { color: '#16171b', interior: '#4a2f22', spokes: 10, rimColor: '#c9ccd2', grille: 'spindle', lights: 'strip', tail: 'bar', wheelR: 0.41 },
   },
   {
     id: 'rangerover', brand: 'Land Rover', model: 'Range Rover', gen: 'L460 (5-е поколение)', years: '2024–2026',

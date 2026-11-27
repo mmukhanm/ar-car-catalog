@@ -23,15 +23,25 @@ const LIST = {
 const override = fs.existsSync('scripts/photo-overrides.json') ? JSON.parse(fs.readFileSync('scripts/photo-overrides.json', 'utf8')) : {};
 
 const strip = (s) => (s || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+async function get(url) {
+  for (let i = 0; i < 6; i++) {
+    const r = await fetch(url, { headers: UA });
+    if (r.status !== 429 && r.status < 500) return r;
+    await new Promise((res) => setTimeout(res, 4000 * (i + 1)));
+  }
+  throw new Error(`слишком много запросов: ${url}`);
+}
 async function j(url) {
-  const r = await fetch(url, { headers: UA });
+  const r = await get(url);
   if (!r.ok) throw new Error(`${r.status} ${url}`);
   return r.json();
 }
 
 fs.mkdirSync('public/photos', { recursive: true });
-const credits = {};
+const credits = fs.existsSync('public/photos/credits.json') ? JSON.parse(fs.readFileSync('public/photos/credits.json', 'utf8')) : {};
+const force = process.argv.includes('--force');
 for (const [id, src] of Object.entries(LIST)) {
+  if (credits[id] && !force && !override[id] && fs.existsSync(`public/photos/${id}.jpg`)) { console.log(`= ${id}: уже есть`); continue; }
   try {
     let file = override[id] || src.file;
     if (!file) {
@@ -46,7 +56,7 @@ for (const [id, src] of Object.entries(LIST)) {
     const m = ii.extmetadata || {};
     const lic = strip(m.LicenseShortName?.value);
     if (!/CC|Public domain|PD|CC0/i.test(lic)) throw new Error(`лицензия не свободная: ${lic}`);
-    const img = await fetch(ii.thumburl || ii.url, { headers: UA });
+    const img = await get(ii.thumburl || ii.url);
     if (!img.ok) throw new Error(`скачивание ${img.status}`);
     fs.writeFileSync(`public/photos/${id}.jpg`, Buffer.from(await img.arrayBuffer()));
     credits[id] = {
@@ -62,7 +72,7 @@ for (const [id, src] of Object.entries(LIST)) {
   } catch (e) {
     console.log(`✗ ${id}: ${e.message}`);
   }
-  await new Promise((r) => setTimeout(r, 300));
+  await new Promise((r) => setTimeout(r, 2500));
 }
 fs.writeFileSync('public/photos/credits.json', JSON.stringify(credits, null, 2));
 console.log(`Готово: ${Object.keys(credits).length}/${Object.keys(LIST).length}`);

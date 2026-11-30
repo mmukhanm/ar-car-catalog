@@ -63,10 +63,31 @@ async function ensureStage() {
   return stage;
 }
 
+let modelIndexP = null;
+const modelIndex = () => (modelIndexP ??= fetch('./models/index.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({})));
+let modelCreditsP = null;
+const modelCredits = () => (modelCreditsP ??= fetch('./models/credits.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({})));
+
+// Реальная GLB-модель, если она есть, иначе — процедурная
 function getModel(id) {
   if (!modelCache.has(id)) {
-    if (modelCache.size >= 4) modelCache.delete(modelCache.keys().next().value);
-    modelCache.set(id, buildCar(CAR_BY_ID[id]));
+    if (modelCache.size >= 3) modelCache.delete(modelCache.keys().next().value);
+    const car = CAR_BY_ID[id];
+    const p = modelIndex().then(async (idx) => {
+      if (!idx[id]) return buildCar(car);
+      const { loadGlbCar } = await import('./three/glbCar.js');
+      const bar = $('#loadBar');
+      bar.classList.remove('hidden');
+      try {
+        return await loadGlbCar(car, idx[id], (f) => (bar.querySelector('i').style.width = `${Math.round(f * 100)}%`));
+      } catch (e) {
+        console.warn('GLB не загрузился, использую процедурную модель', e);
+        return buildCar(car);
+      } finally {
+        bar.classList.add('hidden');
+      }
+    });
+    modelCache.set(id, p);
   }
   return modelCache.get(id);
 }
@@ -74,7 +95,7 @@ function getModel(id) {
 async function loadCar(id) {
   await ensureStage();
   const car = CAR_BY_ID[id];
-  const model = getModel(id);
+  const model = await getModel(id);
   for (const k of PART_ORDER) model.toggle(k, false);
   current = { car, model };
   stage.setCar(model);
@@ -154,6 +175,8 @@ function showCard_(k) {
   $('#pcTitle').textContent = `${p.icon} ${p.title}`;
   $('#pcText').textContent = p.text(c);
   $('#pcSteps').innerHTML = p.steps(c).map((s) => `<li>${s}</li>`).join('');
+  const avail = current.model.parts[k]?.available !== false;
+  $('#pcNote').classList.toggle('hidden', avail);
   const btn = $('#pcToggle');
   const labels = k === 'interior' ? ['Выйти из салона', 'Войти в салон'] : k === 'wheels' ? ['Остановить', 'Показать диски'] : ['Закрыть', 'Открыть'];
   btn.textContent = isOpen(k) ? labels[0] : labels[1];
@@ -206,6 +229,19 @@ function showInfo() {
   fig.classList.remove('hidden');
   const cap = fig.querySelector('figcaption');
   cap.textContent = '';
+  const mc = $('#shModel');
+  mc.textContent = '';
+  if (current.model.isGlb) modelCredits().then((cr) => {
+    const k = cr[c.id];
+    if (!k) return;
+    const a = document.createElement('a');
+    a.href = k.source;
+    a.target = '_blank';
+    a.rel = 'noopener';
+    a.textContent = `3D-модель: «${k.title}» — ${k.author} · ${k.license} · Sketchfab`;
+    mc.appendChild(a);
+  });
+  else mc.textContent = '3D-модель: процедурная (по реальным габаритам), точной свободной модели нет.';
   loadCredits().then((cr) => {
     const k = cr[c.id];
     if (!k) return;

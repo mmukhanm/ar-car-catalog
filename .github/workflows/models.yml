@@ -1,0 +1,36 @@
+name: Fetch 3D models (Sketchfab)
+# Скачивает GLB-модели (scripts/models.json), оптимизирует и коммитит в public/models.
+# Нужен секрет репозитория SKETCHFAB_TOKEN.
+on:
+  push:
+    branches: [main]
+    paths: [scripts/models.json, scripts/fetch-models.mjs]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+jobs:
+  models:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node scripts/fetch-models.mjs
+        env:
+          SKETCHFAB_TOKEN: ${{ secrets.SKETCHFAB_TOKEN }}
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/models scripts/model-reports
+          git diff --cached --quiet && exit 0
+          git commit -m "3D-модели машин (Sketchfab, CC-BY)"
+          git push
+      - name: Redeploy site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref main

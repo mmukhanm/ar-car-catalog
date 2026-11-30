@@ -51,6 +51,7 @@
       <p id="arHintText">Наведите камеру на QR-код автомобиля</p>
     </div>
     <div id="toast" class="toast hidden"></div>
+    <div id="loadBar" class="loadbar hidden"><span>Загрузка 3D-модели…</span><div class="progress"><i></i></div></div>
     <div class="vbottom">
       <div id="chips" class="chips"></div>
       <div class="actions">
@@ -69,6 +70,7 @@
     <h3 id="pcTitle"></h3>
     <p id="pcText"></p>
     <ol id="pcSteps"></ol>
+    <p id="pcNote" class="muted small hidden">В этой 3D-модели деталь не отделена от кузова, поэтому анимации нет — инструкция действует.</p>
     <button class="btn primary" id="pcToggle"></button>
   </div>
 
@@ -79,6 +81,7 @@
       <h2 id="shTitle"></h2>
       <p id="shSub" class="muted"></p>
       <figure id="shPhoto" class="photo"><img alt="Фото автомобиля" /><figcaption></figcaption></figure>
+      <p id="shModel" class="muted small"></p>
       <table id="shTable"></table>
       <p id="shNote" class="muted small"></p>
     </div>

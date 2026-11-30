@@ -121,3 +121,6 @@ body:not(.catalog) .topbar { display: none; }
 .progress { height: 4px; background: rgba(255,255,255,.08); border-radius: 4px; overflow: hidden; margin-top: 10px; }
 .progress i { display: block; height: 100%; width: 0; background: var(--cyan); transition: width .2s; }
 code { color: var(--cyan); word-break: break-all; }
+
+.loadbar { position: absolute; left: 50%; top: 45%; transform: translate(-50%, -50%); width: min(280px, 80%); background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; text-align: center; font-size: 13px; }
+#shModel a { color: var(--muted); }

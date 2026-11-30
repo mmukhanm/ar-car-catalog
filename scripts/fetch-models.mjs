@@ -5,7 +5,7 @@
 //            scripts/model-reports/<id>.json — список узлов (для привязки дверей/капота).
 // Локально можно оптимизировать готовый файл: node scripts/fetch-models.mjs --local <id> <file.glb>
 import fs from 'node:fs';
-import { NodeIO } from '@gltf-transform/core';
+import { NodeIO, PropertyType } from '@gltf-transform/core';
 import { ALL_EXTENSIONS } from '@gltf-transform/extensions';
 import { dedup, prune, weld, simplify, textureCompress, meshopt, resample } from '@gltf-transform/functions';
 import { MeshoptDecoder, MeshoptEncoder, MeshoptSimplifier } from 'meshoptimizer';
@@ -41,9 +41,10 @@ export async function optimize(id, buf) {
   const doc = await io.readBinary(new Uint8Array(buf));
   const before = tris(doc);
   // Отчёт по узлам
-  const nodes = doc.getRoot().listNodes().map((n) => ({ name: n.getName(), mesh: n.getMesh()?.getName() || null, children: n.listChildren().length }));
+  const nodes = doc.getRoot().listNodes().map((n) => ({ name: n.getName(), mesh: n.getMesh()?.getName() || null, mats: n.getMesh()?.listPrimitives().map((p) => p.getMaterial()?.getName()), children: n.listChildren().length }));
   fs.writeFileSync(`scripts/model-reports/${id}.json`, JSON.stringify({ tris: before, nodes }, null, 1));
-  await doc.transform(dedup(), prune(), weld(), resample());
+  // материалы не объединяем: их имена нужны, чтобы раскрасить «глиняные» модели и найти краску кузова
+  await doc.transform(dedup({ propertyTypes: [PropertyType.ACCESSOR, PropertyType.MESH, PropertyType.TEXTURE] }), prune(), weld(), resample());
   const ratio = Math.min(1, MAX_TRIS / Math.max(1, tris(doc)));
   if (ratio < 1) await doc.transform(simplify({ simplifier: MeshoptSimplifier, ratio, error: 0.01 }));
   for (const ext of doc.getRoot().listExtensionsUsed()) if (ext.extensionName === 'KHR_draco_mesh_compression') ext.dispose();
@@ -67,9 +68,12 @@ function writeIndex() {
   const idx = {};
   for (const [id, c] of Object.entries(cfg)) {
     if (!fs.existsSync(`public/models/${id}.glb`)) continue;
-    idx[id] = { file: `models/${id}.glb`, rotY: c.rotY || 0, parts: c.parts, wheels: c.wheels, head: c.head };
+    const { uid, rev, note, ...rest } = c;
+    idx[id] = { file: `models/${id}.glb`, rotY: 0, ...rest };
+    if (credits[id] && note) credits[id].note = note;
   }
   fs.writeFileSync('public/models/index.json', JSON.stringify(idx, null, 1));
+  fs.writeFileSync(credPath, JSON.stringify(credits, null, 2));
 }
 if (process.argv[2] === '--local') {
   await optimize(process.argv[3], fs.readFileSync(process.argv[4]));
@@ -84,7 +88,7 @@ if (!token) {
 }
 for (const [id, c] of Object.entries(cfg)) {
   if (!c.uid) continue;
-  if (!force && credits[id]?.uid === c.uid && fs.existsSync(`public/models/${id}.glb`)) { console.log(`= ${id}: уже есть`); continue; }
+  if (!force && credits[id]?.uid === c.uid && (credits[id]?.rev || 0) === (c.rev || 0) && fs.existsSync(`public/models/${id}.glb`)) { console.log(`= ${id}: уже есть`); continue; }
   try {
     const meta = await api(`/models/${c.uid}`);
     const lic = meta.license?.label || meta.license?.slug || '';
@@ -96,7 +100,7 @@ for (const [id, c] of Object.entries(cfg)) {
     if (!r.ok) throw new Error(`скачивание ${r.status}`);
     const buf = Buffer.from(await r.arrayBuffer());
     await optimize(id, buf);
-    credits[id] = { uid: c.uid, title: meta.name, author: meta.user?.displayName || meta.user?.username, authorUrl: meta.user?.profileUrl, license: lic, licenseUrl: meta.license?.url, source: meta.viewerUrl };
+    credits[id] = { uid: c.uid, title: meta.name, author: meta.user?.displayName || meta.user?.username, authorUrl: meta.user?.profileUrl, license: lic, licenseUrl: meta.license?.url, source: meta.viewerUrl, rev: c.rev || 0, ...(c.note ? { note: c.note } : {}) };
     fs.writeFileSync(credPath, JSON.stringify(credits, null, 2));
   } catch (e) {
     console.log(`✗ ${id}: ${e.message}`);

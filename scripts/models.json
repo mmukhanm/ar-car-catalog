@@ -1,14 +1,14 @@
 {
-  "elantra": { "uid": "fe9882284c6b43ffbf671d6a28022b33" },
-  "sonata": { "uid": "e61e68b09a6e4341a9815caab57d4732" },
-  "k5": { "uid": "1fa025db826442f18db0401757f5695a" },
-  "camry": { "uid": "98c70e5aa53446728fea4d8f448bbf33" },
-  "mufasa": { "uid": "fb43aac0ac9c415bbb31a098f90a6538" },
-  "tucson": { "uid": "d475600c7ede4ff1ad2c2e7315c869b8" },
-  "sportage": { "uid": "87c6560c7c4e419f92b0b278cdd2a052" },
-  "seltos": { "uid": "00288c40b8b142038ab5e146ccf23621" },
-  "prado": { "uid": "c7841b9472274e24b90f0737b87381f1" },
-  "lx600": { "uid": "3780684a306b4549af6a258036d7ab27" },
-  "rangerover": { "uid": "74dfbfd36dd3419cb935ce832e67957d" },
-  "rox01": { "uid": null }
+ "elantra": {"uid": "fe9882284c6b43ffbf671d6a28022b33", "rev": 1},
+ "sonata": {"uid": "e61e68b09a6e4341a9815caab57d4732", "rev": 1},
+ "k5": {"uid": "1fa025db826442f18db0401757f5695a", "rev": 1},
+ "camry": {"uid": "98c70e5aa53446728fea4d8f448bbf33", "rev": 1},
+ "mufasa": {"uid": "fb43aac0ac9c415bbb31a098f90a6538", "rev": 1},
+ "tucson": {"uid": "d475600c7ede4ff1ad2c2e7315c869b8", "rev": 1},
+ "sportage": {"uid": "87c6560c7c4e419f92b0b278cdd2a052", "rev": 1},
+ "seltos": {"uid": "00288c40b8b142038ab5e146ccf23621", "rev": 1},
+ "prado": {"uid": "d314ebc5f7b94f4fb1ee98a207b0ce34", "rev": 1},
+ "lx600": {"uid": "3780684a306b4549af6a258036d7ab27", "rev": 1},
+ "rangerover": {"uid": "69710b943776432b9f7b9f75842c15ff", "note": "Свободной текстурированной модели текущего поколения (L460) нет — показана модель предыдущего поколения L405 (2013–2021), силуэт очень близок.", "rev": 1},
+ "rox01": {"uid": null}
 }

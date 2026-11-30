@@ -4,16 +4,16 @@ import fs from 'node:fs';
 
 const QUERIES = {
   elantra: ['Hyundai Elantra 2024', 'Hyundai Elantra', 'Hyundai Avante'],
-  sonata: ['Hyundai Sonata 2024', 'Hyundai Sonata'],
+  sonata: ['Hyundai Sonata 2024', 'Hyundai Sonata 2025', 'Sonata DN8', 'Hyundai Sonata'],
   k5: ['Kia K5 2025', 'Kia K5', 'Kia Optima'],
   camry: ['Toyota Camry 2025', 'Toyota Camry XV80', 'Toyota Camry'],
   mufasa: ['Hyundai Mufasa', 'Hyundai Creta', 'Hyundai SUV'],
   tucson: ['Hyundai Tucson 2025', 'Hyundai Tucson'],
-  sportage: ['Kia Sportage 2025', 'Kia Sportage'],
+  sportage: ['Kia Sportage 2025', 'Kia Sportage', 'Kia Sportage 2023'],
   seltos: ['Kia Seltos 2024', 'Kia Seltos'],
-  prado: ['Land Cruiser 250', 'Land Cruiser Prado 2024', 'Toyota Prado'],
+  prado: ['Land Cruiser 250', 'Land Cruiser Prado 2024', 'Toyota Prado', 'Land Cruiser Prado 2025', 'LC250'],
   lx600: ['Lexus LX 600', 'Lexus LX600', 'Lexus LX'],
-  rangerover: ['Range Rover 2023', 'Range Rover L460', 'Range Rover'],
+  rangerover: ['Range Rover 2023', 'Range Rover L460', 'Range Rover', 'Range Rover 2022', 'Range Rover 2024', 'Range Rover Autobiography', 'Range Rover SV'],
   rox01: ['ROX 01', 'Rox Motor', 'Polestones 01'],
 };
 const OK = new Set(['cc0', 'by', 'by-sa']);
@@ -34,6 +34,7 @@ for (const [id, qs] of Object.entries(QUERIES)) {
         faces: m.faceCount, verts: m.vertexCount, likes: m.likeCount, views: m.viewCount, animated: m.animationCount,
         glbSize: m.archives?.glb?.size, gltfSize: m.archives?.gltf?.size, textures: m.archives?.glb?.textureCount,
         url: m.viewerUrl, query: q,
+        thumb: (m.thumbnails?.images || []).filter((i) => i.width >= 400).sort((a, b) => a.width - b.width)[0]?.url,
       });
     }
     await new Promise((res) => setTimeout(res, 800));

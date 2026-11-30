@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1" />
+  <meta name="theme-color" content="#060a14" />
+  <meta name="description" content="AR-каталог автомобилей: наведите камеру на QR — машина появится голограммой. 3D-осмотр кузова и салона." />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>AR Garage — AR-автокаталог</title>
+  <script type="module" crossorigin src="./assets/index-4S6hEh0U.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BkQo_17B.css">
+</head>
+<body>
+  <video id="cam" playsinline muted autoplay></video>
+  <canvas id="gl"></canvas>
+
+  <header class="topbar">
+    <button class="brand" data-go="catalog" aria-label="Каталог"><span class="logo">◢◤</span> AR&nbsp;Garage</button>
+    <nav>
+      <button data-go="catalog">Каталог</button>
+      <button data-go="scan" class="accent">📷 Сканер QR</button>
+      <button data-go="poster">🖼 Постер</button>
+    </nav>
+  </header>
+
+  <!-- Каталог -->
+  <main id="catalog" class="screen">
+    <section class="hero">
+      <h1>AR-автокаталог</h1>
+      <p>12 моделей 2024–2026. Наведите камеру на QR — машина появится голограммой. Откройте двери, капот, багажник, загляните в салон.</p>
+      <div class="hero-actions">
+        <button class="btn primary" data-go="scan">📷 Сканировать QR</button>
+        <button class="btn" data-go="poster">🖼 Постер с QR (PNG)</button>
+      </div>
+    </section>
+    <div id="grid"></div>
+    <footer class="foot">Модели — процедурные low-poly (без сторонних 3D-ассетов). Характеристики — приблизительные, по открытым источникам; зависят от рынка и комплектации.</footer>
+  </main>
+
+  <!-- 3D / AR интерфейс -->
+  <section id="viewer" class="screen hidden">
+    <div id="hotspots"></div>
+    <div class="vtop">
+      <button class="icon" id="btnBack" aria-label="Назад">←</button>
+      <div class="vtitle"><small id="vBrand"></small><b id="vModel"></b></div>
+      <button class="icon" id="btnStyle" title="Стиль">✦</button>
+    </div>
+    <div id="arHint" class="arhint hidden">
+      <div class="reticle"><i></i><i></i><i></i><i></i></div>
+      <p id="arHintText">Наведите камеру на QR-код автомобиля</p>
+    </div>
+    <div id="toast" class="toast hidden"></div>
+    <div id="loadBar" class="loadbar hidden"><span>Загрузка 3D-модели…</span><div class="progress"><i></i></div></div>
+    <div class="vbottom">
+      <div id="chips" class="chips"></div>
+      <div class="actions">
+        <button class="btn info" id="btnInfo"><span class="i">i</span> Info</button>
+        <button class="btn" id="btnInterior">💺 Салон</button>
+        <button class="btn" id="btnReset">⟲ Вид</button>
+        <button class="btn primary" id="btnAR">📷 AR</button>
+        <button class="btn hidden" id="btnPin">📌 Закрепить</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Деталь -->
+  <div id="partCard" class="card hidden" role="dialog">
+    <button class="close" data-close="partCard">✕</button>
+    <h3 id="pcTitle"></h3>
+    <p id="pcText"></p>
+    <ol id="pcSteps"></ol>
+    <p id="pcNote" class="muted small hidden">В этой 3D-модели деталь не отделена от кузова, поэтому анимации нет — инструкция действует.</p>
+    <button class="btn primary" id="pcToggle"></button>
+  </div>
+
+  <!-- Характеристики -->
+  <div id="sheet" class="sheet hidden" role="dialog">
+    <div class="sheet-in">
+      <button class="close" data-close="sheet">✕</button>
+      <h2 id="shTitle"></h2>
+      <p id="shSub" class="muted"></p>
+      <figure id="shPhoto" class="photo"><img alt="Фото автомобиля" /><figcaption></figcaption></figure>
+      <p id="shModel" class="muted small"></p>
+      <table id="shTable"></table>
+      <p id="shNote" class="muted small"></p>
+    </div>
+  </div>
+
+  <!-- Постер -->
+  <div id="posterModal" class="modal hidden" role="dialog">
+    <div class="modal-in">
+      <button class="close" data-close="posterModal">✕</button>
+      <h2>Постер каталога с QR-кодами</h2>
+      <p class="muted small">A4, 2480×3508 px (300 dpi). QR ведут на: <code id="pBase"></code></p>
+      <div id="pProgress" class="progress"><i></i></div>
+      <img id="pImg" alt="Постер" />
+      <div class="hero-actions">
+        <a class="btn primary" id="pDownload" download="ar-car-catalog-poster.png">⬇ Скачать PNG</a>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

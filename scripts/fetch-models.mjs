@@ -37,16 +37,19 @@ function tris(doc) {
   return Math.round(t);
 }
 
-export async function optimize(id, buf) {
+export async function optimize(id, buf, opts = {}) {
   const doc = await io.readBinary(new Uint8Array(buf));
   const before = tris(doc);
   // Отчёт по узлам
   const nodes = doc.getRoot().listNodes().map((n) => ({ name: n.getName(), mesh: n.getMesh()?.getName() || null, mats: n.getMesh()?.listPrimitives().map((p) => p.getMaterial()?.getName()), children: n.listChildren().length }));
   fs.writeFileSync(`scripts/model-reports/${id}.json`, JSON.stringify({ tris: before, nodes }, null, 1));
   // материалы не объединяем: их имена нужны, чтобы раскрасить «глиняные» модели и найти краску кузова
+  // «Треугольный суп» (вершины не общие, плоские нормали) не упрощается: убираем нормали, сшиваем, потом пересчитываем
+  if (opts.reweld) for (const m of doc.getRoot().listMeshes()) for (const p of m.listPrimitives()) p.setAttribute('NORMAL', null);
   await doc.transform(dedup({ propertyTypes: [PropertyType.ACCESSOR, PropertyType.MESH, PropertyType.TEXTURE] }), prune(), weld(), resample());
   const ratio = Math.min(1, MAX_TRIS / Math.max(1, tris(doc)));
-  if (ratio < 1) await doc.transform(simplify({ simplifier: MeshoptSimplifier, ratio, error: 0.01 }));
+  if (ratio < 1) await doc.transform(simplify({ simplifier: MeshoptSimplifier, ratio, error: opts.reweld ? 0.02 : 0.01 }));
+  // нормали без «плоской» заливки досчитываются в браузере (toCreasedNormals)
   for (const ext of doc.getRoot().listExtensionsUsed()) if (ext.extensionName === 'KHR_draco_mesh_compression') ext.dispose();
   await doc.transform(
     textureCompress({ encoder: sharp, targetFormat: 'webp', resize: [TEX, TEX], quality: 82 }),
@@ -76,7 +79,7 @@ function writeIndex() {
   fs.writeFileSync(credPath, JSON.stringify(credits, null, 2));
 }
 if (process.argv[2] === '--local') {
-  await optimize(process.argv[3], fs.readFileSync(process.argv[4]));
+  await optimize(process.argv[3], fs.readFileSync(process.argv[4]), cfg[process.argv[3]] || {});
   writeIndex();
   process.exit(0);
 }
@@ -99,7 +102,7 @@ for (const [id, c] of Object.entries(cfg)) {
     const r = await fetch(src);
     if (!r.ok) throw new Error(`скачивание ${r.status}`);
     const buf = Buffer.from(await r.arrayBuffer());
-    await optimize(id, buf);
+    await optimize(id, buf, c);
     credits[id] = { uid: c.uid, title: meta.name, author: meta.user?.displayName || meta.user?.username, authorUrl: meta.user?.profileUrl, license: lic, licenseUrl: meta.license?.url, source: meta.viewerUrl, rev: c.rev || 0, ...(c.note ? { note: c.note } : {}) };
     fs.writeFileSync(credPath, JSON.stringify(credits, null, 2));
   } catch (e) {

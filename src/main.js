@@ -177,6 +177,9 @@ function showCard_(k) {
   $('#pcSteps').innerHTML = p.steps(c).map((s) => `<li>${s}</li>`).join('');
   const avail = current.model.parts[k]?.available !== false;
   $('#pcNote').classList.toggle('hidden', avail);
+  $('#pcNote').textContent = k === 'interior'
+    ? 'В этой 3D-модели (фотограмметрия) салон не смоделирован — видно только кузов изнутри; инструкция действует.'
+    : 'В этой 3D-модели деталь не отделена от кузова, поэтому анимации нет — инструкция действует.';
   const btn = $('#pcToggle');
   const labels = k === 'interior' ? ['Выйти из салона', 'Войти в салон'] : k === 'wheels' ? ['Остановить', 'Показать диски'] : ['Закрыть', 'Открыть'];
   btn.textContent = isOpen(k) ? labels[0] : labels[1];
@@ -240,6 +243,11 @@ function showInfo() {
     a.rel = 'noopener';
     a.textContent = `3D-модель: «${k.title}» — ${k.author} · ${k.license} · Sketchfab`;
     mc.appendChild(a);
+    if (k.note) {
+      const n = document.createElement('div');
+      n.textContent = k.note;
+      mc.appendChild(n);
+    }
   });
   else mc.textContent = '3D-модель: процедурная (по реальным габаритам), точной свободной модели нет.';
   loadCredits().then((cr) => {

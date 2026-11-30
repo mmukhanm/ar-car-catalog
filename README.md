@@ -31,7 +31,7 @@ QR содержит `https://…/?car=<id>`. Обычная камера тел�
 
 | Часть | Решение |
 |---|---|
-| 3D | three.js, процедурные модели (`src/three/carBuilder.js`): гладкий кузов «натягивается» на поперечные сечения по реальным габаритам каждой машины (длина, ширина, высота, база, клиренс), лакокрасочный материал с clearcoat, тонированные стёкла, диски со спицами, салон. 0 КБ на загрузку моделей |
+| 3D | three.js + реальные GLB-модели с Sketchfab (CC BY) для 11 машин (`src/three/glbCar.js`), масштаб по реальной длине, краска кузова в цвет фото; для ROX 01 — процедурная модель по реальным габаритам (`src/three/carBuilder.js`) |
 | Фото | реальные фото с Wikimedia Commons (CC BY-SA / CC0): `public/photos/*.jpg`, атрибуция — `public/photos/credits.json`, загружаются скриптом `scripts/fetch-photos.mjs` в GitHub Actions |
 | AR | `getUserMedia` + jsQR в Web Worker → 4 угла QR → гомография → 3D-поза (`src/ar/pose.js`). Не требует WebXR, поэтому работает и на iPhone |
 | Голограмма | свой шейдер: френель-свечение, бегущие сканлайны, мерцание, подставка с кольцами и световым конусом |
@@ -49,9 +49,27 @@ QR содержит `https://…/?car=<id>`. Обычная камера тел�
 
 ## Что упрощено
 
-* 3D-модели — обобщённые по типу кузова (седан / кроссовер / внедорожник) с реальными габаритами и цветом, а не точные копии дизайна каждой машины: свободных (CC0/CC-BY) точных 3D-моделей этих автомобилей нет — они продаются коммерчески (Hum3D, TurboSquid и т.п.). Чтобы подставить настоящие GLB (например, купленные или свои), достаточно заменить `buildCar()` на загрузку через `GLTFLoader` и привязать двери/капот к узлам модели.
+* 3D-модели — работы независимых авторов Sketchfab, а не заводские CAD-данные: детализация разная (Seltos — фотограмметрия без салона, Sportage — упрощённые материалы, Sonata — модель без текстур, раскрашена по материалам). Range Rover — модель предыдущего поколения L405: свободной модели L460 с текстурами нет. Где деталь вырезана из цельного кузова, линия разреза повторяет зазор приблизительно.
+* ROX 01 — процедурная модель: свободной 3D-модели нет.
 * Фокусное расстояние камеры телефона берётся типовым (≈ 65° по длинной стороне), без калибровки — на глаз модель стоит на коде устойчиво.
 * Модель держится над QR, пока код в кадре; кнопка **📌 Закрепить** фиксирует её на экране, чтобы спокойно крутить пальцем.
+
+## 3D-модели (Sketchfab, лицензия CC BY 4.0)
+
+* Hyundai Elantra: [«2025 Hyundai Elantra»](https://sketchfab.com/3d-models/2025-hyundai-elantra-fe9882284c6b43ffbf671d6a28022b33) — [lucillehowefrl](https://sketchfab.com/lucillehowefrl), CC Attribution
+* Hyundai Sonata: [«Hyundai Sonata 2024»](https://sketchfab.com/3d-models/hyundai-sonata-2024-e61e68b09a6e4341a9815caab57d4732) — [zapkolenko07](https://sketchfab.com/zapkolenko07), CC Attribution
+* Kia K5: [«Kia K5 2025»](https://sketchfab.com/3d-models/kia-k5-2025-1fa025db826442f18db0401757f5695a) — [UZBEK 3D](https://sketchfab.com/Uzbek3D), CC Attribution
+* Toyota Camry: [«toyota camry v80»](https://sketchfab.com/3d-models/toyota-camry-v80-98c70e5aa53446728fea4d8f448bbf33) — [sultan](https://sketchfab.com/s122), CC Attribution
+* Hyundai Mufasa: [«2023 Hyundai Mufasa»](https://sketchfab.com/3d-models/2023-hyundai-mufasa-fb43aac0ac9c415bbb31a098f90a6538) — [007](https://sketchfab.com/tangwang920), CC Attribution
+* Hyundai Tucson: [«2025 Hyundai Tucson Plug- In Hybrid»](https://sketchfab.com/3d-models/2025-hyundai-tucson-plug-in-hybrid-d475600c7ede4ff1ad2c2e7315c869b8) — [007](https://sketchfab.com/tangwang920), CC Attribution
+* Kia Sportage: [«2026 Kia Sportage»](https://sketchfab.com/3d-models/2026-kia-sportage-87c6560c7c4e419f92b0b278cdd2a052) — [tonielpro520](https://sketchfab.com/tonielpro520), CC Attribution
+* Kia Seltos: [«Kia Seltos 2024»](https://sketchfab.com/3d-models/kia-seltos-2024-00288c40b8b142038ab5e146ccf23621) — [teenlin3](https://sketchfab.com/teenlin3), CC Attribution
+* Toyota Land Cruiser Prado: [«toyota prado 2025»](https://sketchfab.com/3d-models/toyota-prado-2025-d314ebc5f7b94f4fb1ee98a207b0ce34) — [sultan](https://sketchfab.com/s122), CC Attribution
+* Lexus LX 600: [«LEXUS LX 600»](https://sketchfab.com/3d-models/lexus-lx-600-3780684a306b4549af6a258036d7ab27) — [Es-star kings](https://sketchfab.com/KINGSLEY_king), CC Attribution
+* Range Rover: [«Range Rover (L405)»](https://sketchfab.com/3d-models/range-rover-l405-69710b943776432b9f7b9f75842c15ff) — [Sloftm_Carz](https://sketchfab.com/SLBofficial), CC Attribution. Свободной текстурированной модели текущего поколения (L460) нет — показана модель предыдущего поколения L405 (2013–2021), силуэт очень близок.
+* ROX 01: свободной 3D-модели нет — процедурная модель по реальным габаритам (`src/three/carBuilder.js`).
+
+Модели скачиваются и сжимаются (meshopt, WebP-текстуры, ≤ 260 тыс. треугольников, 1–6 МБ) скриптом `scripts/fetch-models.mjs` в GitHub Actions (секрет `SKETCHFAB_TOKEN`). Двери, капот, багажник и колёса — отдельные узлы модели, если автор их разделил (K5, Tucson), иначе вырезаются из цельного кузова по контурам из `scripts/models.json`.
 
 ## Фото (Wikimedia Commons)
 

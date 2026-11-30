@@ -6,7 +6,8 @@
     "authorUrl": "https://sketchfab.com/lucillehowefrl",
     "license": "CC Attribution",
     "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
-    "source": "https://sketchfab.com/3d-models/2025-hyundai-elantra-fe9882284c6b43ffbf671d6a28022b33"
+    "source": "https://sketchfab.com/3d-models/2025-hyundai-elantra-fe9882284c6b43ffbf671d6a28022b33",
+    "rev": 1
   },
   "sonata": {
     "uid": "e61e68b09a6e4341a9815caab57d4732",
@@ -15,7 +16,8 @@
     "authorUrl": "https://sketchfab.com/zapkolenko07",
     "license": "CC Attribution",
     "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
-    "source": "https://sketchfab.com/3d-models/hyundai-sonata-2024-e61e68b09a6e4341a9815caab57d4732"
+    "source": "https://sketchfab.com/3d-models/hyundai-sonata-2024-e61e68b09a6e4341a9815caab57d4732",
+    "rev": 1
   },
   "k5": {
     "uid": "1fa025db826442f18db0401757f5695a",
@@ -24,7 +26,8 @@
     "authorUrl": "https://sketchfab.com/Uzbek3D",
     "license": "CC Attribution",
     "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
-    "source": "https://sketchfab.com/3d-models/kia-k5-2025-1fa025db826442f18db0401757f5695a"
+    "source": "https://sketchfab.com/3d-models/kia-k5-2025-1fa025db826442f18db0401757f5695a",
+    "rev": 1
   },
   "camry": {
     "uid": "98c70e5aa53446728fea4d8f448bbf33",
@@ -33,7 +36,8 @@
     "authorUrl": "https://sketchfab.com/s122",
     "license": "CC Attribution",
     "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
-    "source": "https://sketchfab.com/3d-models/toyota-camry-v80-98c70e5aa53446728fea4d8f448bbf33"
+    "source": "https://sketchfab.com/3d-models/toyota-camry-v80-98c70e5aa53446728fea4d8f448bbf33",
+    "rev": 1
   },
   "mufasa": {
     "uid": "fb43aac0ac9c415bbb31a098f90a6538",
@@ -42,7 +46,8 @@
     "authorUrl": "https://sketchfab.com/tangwang920",
     "license": "CC Attribution",
     "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
-    "source": "https://sketchfab.com/3d-models/2023-hyundai-mufasa-fb43aac0ac9c415bbb31a098f90a6538"
+    "source": "https://sketchfab.com/3d-models/2023-hyundai-mufasa-fb43aac0ac9c415bbb31a098f90a6538",
+    "rev": 1
   },
   "tucson": {
     "uid": "d475600c7ede4ff1ad2c2e7315c869b8",
@@ -51,7 +56,8 @@
     "authorUrl": "https://sketchfab.com/tangwang920",
     "license": "CC Attribution",
     "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
-    "source": "https://sketchfab.com/3d-models/2025-hyundai-tucson-plug-in-hybrid-d475600c7ede4ff1ad2c2e7315c869b8"
+    "source": "https://sketchfab.com/3d-models/2025-hyundai-tucson-plug-in-hybrid-d475600c7ede4ff1ad2c2e7315c869b8",
+    "rev": 1
   },
   "sportage": {
     "uid": "87c6560c7c4e419f92b0b278cdd2a052",
@@ -60,7 +66,8 @@
     "authorUrl": "https://sketchfab.com/tonielpro520",
     "license": "CC Attribution",
     "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
-    "source": "https://sketchfab.com/3d-models/2026-kia-sportage-87c6560c7c4e419f92b0b278cdd2a052"
+    "source": "https://sketchfab.com/3d-models/2026-kia-sportage-87c6560c7c4e419f92b0b278cdd2a052",
+    "rev": 1
   },
   "seltos": {
     "uid": "00288c40b8b142038ab5e146ccf23621",
@@ -69,16 +76,18 @@
     "authorUrl": "https://sketchfab.com/teenlin3",
     "license": "CC Attribution",
     "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
-    "source": "https://sketchfab.com/3d-models/kia-seltos-2024-00288c40b8b142038ab5e146ccf23621"
+    "source": "https://sketchfab.com/3d-models/kia-seltos-2024-00288c40b8b142038ab5e146ccf23621",
+    "rev": 1
   },
   "prado": {
-    "uid": "c7841b9472274e24b90f0737b87381f1",
-    "title": "Toyota Land Cruiser 250",
-    "author": "Nieve5677",
-    "authorUrl": "https://sketchfab.com/niev",
+    "uid": "d314ebc5f7b94f4fb1ee98a207b0ce34",
+    "title": "toyota prado 2025",
+    "author": "sultan",
+    "authorUrl": "https://sketchfab.com/s122",
     "license": "CC Attribution",
     "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
-    "source": "https://sketchfab.com/3d-models/toyota-land-cruiser-250-c7841b9472274e24b90f0737b87381f1"
+    "source": "https://sketchfab.com/3d-models/toyota-prado-2025-d314ebc5f7b94f4fb1ee98a207b0ce34",
+    "rev": 1
   },
   "lx600": {
     "uid": "3780684a306b4549af6a258036d7ab27",
@@ -87,15 +96,18 @@
     "authorUrl": "https://sketchfab.com/KINGSLEY_king",
     "license": "CC Attribution",
     "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
-    "source": "https://sketchfab.com/3d-models/lexus-lx-600-3780684a306b4549af6a258036d7ab27"
+    "source": "https://sketchfab.com/3d-models/lexus-lx-600-3780684a306b4549af6a258036d7ab27",
+    "rev": 1
   },
   "rangerover": {
-    "uid": "74dfbfd36dd3419cb935ce832e67957d",
-    "title": "Land Rover Range Rover (L460)",
-    "author": "ZapupaNekra",
-    "authorUrl": "https://sketchfab.com/ZapupaNekra",
+    "uid": "69710b943776432b9f7b9f75842c15ff",
+    "title": "Range Rover (L405)",
+    "author": "Sloftm_Carz",
+    "authorUrl": "https://sketchfab.com/SLBofficial",
     "license": "CC Attribution",
     "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
-    "source": "https://sketchfab.com/3d-models/land-rover-range-rover-l460-74dfbfd36dd3419cb935ce832e67957d"
+    "source": "https://sketchfab.com/3d-models/range-rover-l405-69710b943776432b9f7b9f75842c15ff",
+    "rev": 1,
+    "note": "Свободной текстурированной модели текущего поколения (L460) нет — показана модель предыдущего поколения L405 (2013–2021), силуэт очень близок."
   }
 }

@@ -14,901 +14,1441 @@
   {
    "name": "Object_2",
    "mesh": "Object_0",
+   "mats": [
+    "auto_3"
+   ],
    "children": 0
   },
   {
    "name": "Object_3",
    "mesh": "Object_1",
+   "mats": [
+    "FrontColor"
+   ],
    "children": 0
   },
   {
    "name": "Object_4",
    "mesh": "Object_2",
+   "mats": [
+    "M_0040_Peru"
+   ],
    "children": 0
   },
   {
    "name": "Object_5",
    "mesh": "Object_3",
+   "mats": [
+    "M_0132_LightGray"
+   ],
    "children": 0
   },
   {
    "name": "Object_6",
    "mesh": "Object_4",
+   "mats": [
+    "M_0132_LightGray"
+   ],
    "children": 0
   },
   {
    "name": "Object_7",
    "mesh": "Object_5",
+   "mats": [
+    "M_0132_LightGray"
+   ],
    "children": 0
   },
   {
    "name": "Object_8",
    "mesh": "Object_6",
+   "mats": [
+    "M_0132_LightGray"
+   ],
    "children": 0
   },
   {
    "name": "Object_9",
    "mesh": "Object_7",
+   "mats": [
+    "M_0132_LightGray"
+   ],
    "children": 0
   },
   {
    "name": "Object_10",
    "mesh": "Object_8",
+   "mats": [
+    "M_0132_LightGray"
+   ],
    "children": 0
   },
   {
    "name": "Object_11",
    "mesh": "Object_9",
+   "mats": [
+    "M_0132_LightGray"
+   ],
    "children": 0
   },
   {
    "name": "Object_12",
    "mesh": "Object_10",
+   "mats": [
+    "Translucent_Glass_Gray"
+   ],
    "children": 0
   },
   {
    "name": "Object_13",
    "mesh": "Object_11",
+   "mats": [
+    "auto_26"
+   ],
    "children": 0
   },
   {
    "name": "Object_14",
    "mesh": "Object_12",
+   "mats": [
+    "auto_31"
+   ],
    "children": 0
   },
   {
    "name": "Object_15",
    "mesh": "Object_13",
+   "mats": [
+    "auto_38"
+   ],
    "children": 0
   },
   {
    "name": "Object_16",
    "mesh": "Object_14",
+   "mats": [
+    "auto_38"
+   ],
    "children": 0
   },
   {
    "name": "Object_17",
    "mesh": "Object_15",
+   "mats": [
+    "auto_38"
+   ],
    "children": 0
   },
   {
    "name": "Object_18",
    "mesh": "Object_16",
+   "mats": [
+    "auto_38"
+   ],
    "children": 0
   },
   {
    "name": "Object_19",
    "mesh": "Object_17",
+   "mats": [
+    "auto_38"
+   ],
    "children": 0
   },
   {
    "name": "Object_20",
    "mesh": "Object_18",
+   "mats": [
+    "auto_38"
+   ],
    "children": 0
   },
   {
    "name": "Object_21",
    "mesh": "Object_19",
+   "mats": [
+    "auto_38"
+   ],
    "children": 0
   },
   {
    "name": "Object_22",
    "mesh": "Object_20",
+   "mats": [
+    "auto_38"
+   ],
    "children": 0
   },
   {
    "name": "Object_23",
    "mesh": "Object_21",
+   "mats": [
+    "auto_38"
+   ],
    "children": 0
   },
   {
    "name": "Object_24",
    "mesh": "Object_22",
+   "mats": [
+    "auto_38"
+   ],
    "children": 0
   },
   {
    "name": "Object_25",
    "mesh": "Object_23",
+   "mats": [
+    "auto_38"
+   ],
    "children": 0
   },
   {
    "name": "Object_26",
    "mesh": "Object_24",
+   "mats": [
+    "auto_38"
+   ],
    "children": 0
   },
   {
    "name": "Object_27",
    "mesh": "Object_25",
+   "mats": [
+    "auto_38"
+   ],
    "children": 0
   },
   {
    "name": "Object_28",
    "mesh": "Object_26",
+   "mats": [
+    "auto_38"
+   ],
    "children": 0
   },
   {
    "name": "Object_29",
    "mesh": "Object_27",
+   "mats": [
+    "auto_38"
+   ],
    "children": 0
   },
   {
    "name": "Object_30",
    "mesh": "Object_28",
+   "mats": [
+    "auto_41"
+   ],
    "children": 0
   },
   {
    "name": "Object_31",
    "mesh": "Object_29",
+   "mats": [
+    "auto_41"
+   ],
    "children": 0
   },
   {
    "name": "Object_32",
    "mesh": "Object_30",
+   "mats": [
+    "auto_41"
+   ],
    "children": 0
   },
   {
    "name": "Object_33",
    "mesh": "Object_31",
+   "mats": [
+    "red_glass"
+   ],
    "children": 0
   },
   {
    "name": "Object_34",
    "mesh": "Object_32",
+   "mats": [
+    "sportagenq5_chassic_005"
+   ],
    "children": 0
   },
   {
    "name": "Object_35",
    "mesh": "Object_33",
+   "mats": [
+    "sportagenq5_chassic_005"
+   ],
    "children": 0
   },
   {
    "name": "Object_36",
    "mesh": "Object_34",
+   "mats": [
+    "sportagenq5_chassic_005"
+   ],
    "children": 0
   },
   {
    "name": "Object_37",
    "mesh": "Object_35",
+   "mats": [
+    "sportagenq5_chassic_005"
+   ],
    "children": 0
   },
   {
    "name": "Object_38",
    "mesh": "Object_36",
+   "mats": [
+    "sportagenq5_int3_014"
+   ],
    "children": 0
   },
   {
    "name": "Object_39",
    "mesh": "Object_37",
+   "mats": [
+    "sportagenq5_int3_014"
+   ],
    "children": 0
   },
   {
    "name": "Object_40",
    "mesh": "Object_38",
+   "mats": [
+    "sportagenq5_int3_014"
+   ],
    "children": 0
   },
   {
    "name": "Object_41",
    "mesh": "Object_39",
+   "mats": [
+    "sportagenq5_int3_014"
+   ],
    "children": 0
   },
   {
    "name": "Object_42",
    "mesh": "Object_40",
+   "mats": [
+    "sportagenq5_int3_014"
+   ],
    "children": 0
   },
   {
    "name": "Object_43",
    "mesh": "Object_41",
+   "mats": [
+    "sportagenq5_int3_014"
+   ],
    "children": 0
   },
   {
    "name": "Object_44",
    "mesh": "Object_42",
+   "mats": [
+    "sportagenq5_int3_014"
+   ],
    "children": 0
   },
   {
    "name": "Object_45",
    "mesh": "Object_43",
+   "mats": [
+    "sportagenq5_int3_014"
+   ],
    "children": 0
   },
   {
    "name": "Object_46",
    "mesh": "Object_44",
+   "mats": [
+    "sportagenq5_lowbeamlx_001"
+   ],
    "children": 0
   },
   {
    "name": "Object_47",
    "mesh": "Object_45",
+   "mats": [
+    "sportagenq5_lowbeamlx_001"
+   ],
    "children": 0
   },
   {
    "name": "Object_48",
    "mesh": "Object_46",
+   "mats": [
+    "sportagenq5_lowbeamlx_001"
+   ],
    "children": 0
   },
   {
    "name": "Object_49",
    "mesh": "Object_47",
+   "mats": [
+    "sportagenq5_metallic_015"
+   ],
    "children": 0
   },
   {
    "name": "Object_50",
    "mesh": "Object_48",
+   "mats": [
+    "sportagenq5_signal_Rlx_001"
+   ],
    "children": 0
   },
   {
    "name": "Object_51",
    "mesh": "Object_49",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_52",
    "mesh": "Object_50",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_53",
    "mesh": "Object_51",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_54",
    "mesh": "Object_52",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_55",
    "mesh": "Object_53",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_56",
    "mesh": "Object_54",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_57",
    "mesh": "Object_55",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_58",
    "mesh": "Object_56",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_59",
    "mesh": "Object_57",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_60",
    "mesh": "Object_58",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_61",
    "mesh": "Object_59",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_62",
    "mesh": "Object_60",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_63",
    "mesh": "Object_61",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_64",
    "mesh": "Object_62",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_65",
    "mesh": "Object_63",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_66",
    "mesh": "Object_64",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_67",
    "mesh": "Object_65",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_68",
    "mesh": "Object_66",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_69",
    "mesh": "Object_67",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_70",
    "mesh": "Object_68",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_71",
    "mesh": "Object_69",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_72",
    "mesh": "Object_70",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_73",
    "mesh": "Object_71",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_74",
    "mesh": "Object_72",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_75",
    "mesh": "Object_73",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_76",
    "mesh": "Object_74",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_77",
    "mesh": "Object_75",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_78",
    "mesh": "Object_76",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_79",
    "mesh": "Object_77",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_80",
    "mesh": "Object_78",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_81",
    "mesh": "Object_79",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_82",
    "mesh": "Object_80",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_83",
    "mesh": "Object_81",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_84",
    "mesh": "Object_82",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_85",
    "mesh": "Object_83",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_86",
    "mesh": "Object_84",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_87",
    "mesh": "Object_85",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_88",
    "mesh": "Object_86",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_89",
    "mesh": "Object_87",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_90",
    "mesh": "Object_88",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_91",
    "mesh": "Object_89",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_92",
    "mesh": "Object_90",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_93",
    "mesh": "Object_91",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_94",
    "mesh": "Object_92",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_95",
    "mesh": "Object_93",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_96",
    "mesh": "Object_94",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_97",
    "mesh": "Object_95",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_98",
    "mesh": "Object_96",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_99",
    "mesh": "Object_97",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_100",
    "mesh": "Object_98",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_101",
    "mesh": "Object_99",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_102",
    "mesh": "Object_100",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_103",
    "mesh": "Object_101",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_104",
    "mesh": "Object_102",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_105",
    "mesh": "Object_103",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_106",
    "mesh": "Object_104",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_107",
    "mesh": "Object_105",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_108",
    "mesh": "Object_106",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_109",
    "mesh": "Object_107",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_110",
    "mesh": "Object_108",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_111",
    "mesh": "Object_109",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_112",
    "mesh": "Object_110",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_113",
    "mesh": "Object_111",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_114",
    "mesh": "Object_112",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_115",
    "mesh": "Object_113",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_116",
    "mesh": "Object_114",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_117",
    "mesh": "Object_115",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_118",
    "mesh": "Object_116",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_119",
    "mesh": "Object_117",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_120",
    "mesh": "Object_118",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_121",
    "mesh": "Object_119",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_122",
    "mesh": "Object_120",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_123",
    "mesh": "Object_121",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_124",
    "mesh": "Object_122",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_125",
    "mesh": "Object_123",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_126",
    "mesh": "Object_124",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_127",
    "mesh": "Object_125",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_128",
    "mesh": "Object_126",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_129",
    "mesh": "Object_127",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_130",
    "mesh": "Object_128",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_131",
    "mesh": "Object_129",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_132",
    "mesh": "Object_130",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_133",
    "mesh": "Object_131",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_134",
    "mesh": "Object_132",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_135",
    "mesh": "Object_133",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_136",
    "mesh": "Object_134",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_137",
    "mesh": "Object_135",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_138",
    "mesh": "Object_136",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_139",
    "mesh": "Object_137",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_140",
    "mesh": "Object_138",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_141",
    "mesh": "Object_139",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_142",
    "mesh": "Object_140",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_143",
    "mesh": "Object_141",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_144",
    "mesh": "Object_142",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_145",
    "mesh": "Object_143",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_146",
    "mesh": "Object_144",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_147",
    "mesh": "Object_145",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_148",
    "mesh": "Object_146",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_149",
    "mesh": "Object_147",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_150",
    "mesh": "Object_148",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_151",
    "mesh": "Object_149",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_152",
    "mesh": "Object_150",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_153",
    "mesh": "Object_151",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_154",
    "mesh": "Object_152",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_155",
    "mesh": "Object_153",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_156",
    "mesh": "Object_154",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_157",
    "mesh": "Object_155",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_158",
    "mesh": "Object_156",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_159",
    "mesh": "Object_157",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_160",
    "mesh": "Object_158",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_161",
    "mesh": "Object_159",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_162",
    "mesh": "Object_160",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_163",
    "mesh": "Object_161",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_164",
    "mesh": "Object_162",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_165",
    "mesh": "Object_163",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_166",
    "mesh": "Object_164",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_167",
    "mesh": "Object_165",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_168",
    "mesh": "Object_166",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_169",
    "mesh": "Object_167",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_170",
    "mesh": "Object_168",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_171",
    "mesh": "Object_169",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_172",
    "mesh": "Object_170",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_173",
    "mesh": "Object_171",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_174",
    "mesh": "Object_172",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_175",
    "mesh": "Object_173",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_176",
    "mesh": "Object_174",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_177",
    "mesh": "Object_175",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_178",
    "mesh": "Object_176",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_179",
    "mesh": "Object_177",
+   "mats": [
+    "white_plastic"
+   ],
    "children": 0
   },
   {
    "name": "Object_180",
    "mesh": "Object_178",
+   "mats": [
+    "window"
+   ],
    "children": 0
   },
   {
    "name": "Object_181",
    "mesh": "Object_179",
+   "mats": [
+    "window"
+   ],
    "children": 0
   }
  ]

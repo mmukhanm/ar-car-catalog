@@ -1,5 +1,5 @@
 {
- "tris": 858317,
+ "tris": 1421004,
  "nodes": [
   {
    "name": "Sketchfab_model",
@@ -7,1638 +7,836 @@
    "children": 1
   },
   {
-   "name": "Toyota Land Cruiser 250.FBX",
+   "name": "root",
    "mesh": null,
    "children": 1
   },
   {
-   "name": "RootNode",
+   "name": "GLTF_SceneRootNode",
    "mesh": null,
-   "children": 140
+   "children": 51
   },
   {
-   "name": "Plane.112",
+   "name": "0370_Toyota_Land_Cruiser_250_25_00_L_Side_0",
    "mesh": null,
    "children": 1
   },
   {
-   "name": "Plane.112_Material #2125701618_0",
-   "mesh": "Plane.112_Material #2125701618_0",
+   "name": "Object_4",
+   "mesh": "Object_0",
+   "mats": [
+    "WorldGridMaterial"
+   ],
    "children": 0
   },
   {
-   "name": "glass.001",
+   "name": "0370_Toyota_Land_Cruiser_250_25_01_R_Side_1",
    "mesh": null,
    "children": 1
   },
   {
-   "name": "glass.001_Material #2125682976_0",
-   "mesh": "glass.001_Material #2125682976_0",
+   "name": "Object_6",
+   "mesh": "Object_1",
+   "mats": [
+    "WorldGridMaterial.001"
+   ],
    "children": 0
   },
   {
-   "name": "Plane.122",
+   "name": "0370_Toyota_Land_Cruiser_250_25_02_Rim_2",
    "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.122_Material #13422_0",
-   "mesh": "Plane.122_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "body_1.001",
-   "mesh": null,
-   "children": 2
-  },
-  {
-   "name": "body_1.001_Material #2125710880_0",
-   "mesh": "body_1.001_Material #2125710880_0",
-   "children": 0
-  },
-  {
-   "name": "body_1.001_Material #2125701618_0",
-   "mesh": "body_1.001_Material #2125701618_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.001",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.001_Material #2125710880_0",
-   "mesh": "door_all.001_Material #2125710880_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.015",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.015_Material #13422_0",
-   "mesh": "Plane.015_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.049",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.049_Material #13422_0",
-   "mesh": "Plane.049_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.062",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.062_Material #2125710880_0",
-   "mesh": "Plane.062_Material #2125710880_0",
-   "children": 0
-  },
-  {
-   "name": "back_cleaners.002",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "back_cleaners.002_Material #13422_0",
-   "mesh": "back_cleaners.002_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.025",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.025_Material #13422_0",
-   "mesh": "Plane.025_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.029",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.029_Carpaint Simple Ruby_0",
-   "mesh": "Plane.029_Carpaint Simple Ruby_0",
-   "children": 0
-  },
-  {
-   "name": "plastic.001",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "plastic.001_Material #13422_0",
-   "mesh": "plastic.001_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.002",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.002_Material #13422_0",
-   "mesh": "Plane.002_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.030",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.030_Carpaint Simple Ruby_0",
-   "mesh": "Plane.030_Carpaint Simple Ruby_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.078",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.078_Carpaint Simple Ruby_0",
-   "mesh": "Plane.078_Carpaint Simple Ruby_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.031",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.031_Carpaint Simple Ruby_0",
-   "mesh": "Plane.031_Carpaint Simple Ruby_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.054",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.054_steel2_0",
-   "mesh": "Plane.054_steel2_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.016",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.016_Material #13422_0",
-   "mesh": "Plane.016_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.060",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.060_mirror_0",
-   "mesh": "Plane.060_mirror_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.017",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.017_Carpaint Simple Ruby_0",
-   "mesh": "Plane.017_Carpaint Simple Ruby_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.056",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.056_Material #13422_0",
-   "mesh": "Plane.056_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "windshield wiper",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "windshield wiper_Material #13422_0",
-   "mesh": "windshield wiper_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "glass.002",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "glass.002_Material #13422_0",
-   "mesh": "glass.002_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.002",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.002_Material #2125710880_0",
-   "mesh": "door_all.002_Material #2125710880_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.003",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.003_Material #2125710880_0",
-   "mesh": "door_all.003_Material #2125710880_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.004",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.004_Material #2125710880_0",
-   "mesh": "door_all.004_Material #2125710880_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.005",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.005_Material #2125706558_0",
-   "mesh": "door_all.005_Material #2125706558_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.006",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.006_Material #2125706558_0",
-   "mesh": "door_all.006_Material #2125706558_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.007",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.007_Carpaint Simple Ruby_0",
-   "mesh": "door_all.007_Carpaint Simple Ruby_0",
-   "children": 0
-  },
-  {
-   "name": "Plane",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane_Carpaint Simple Ruby_0",
-   "mesh": "Plane_Carpaint Simple Ruby_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.008",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.008_Material #13422_0",
-   "mesh": "door_all.008_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.009",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.009_Material #13422_0",
-   "mesh": "door_all.009_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.001",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.001_Carpaint Simple Ruby_0",
-   "mesh": "Plane.001_Carpaint Simple Ruby_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.010",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.010_Carpaint Simple Ruby_0",
-   "mesh": "door_all.010_Carpaint Simple Ruby_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.011",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.011_Material #13422_0",
-   "mesh": "door_all.011_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.013",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.013_Material #13422_0",
-   "mesh": "door_all.013_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.014",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.014_Material #13422_0",
-   "mesh": "door_all.014_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.015",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.015_Material #2125706558_0",
-   "mesh": "door_all.015_Material #2125706558_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.016",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.016_Carpaint Simple Ruby_0",
-   "mesh": "door_all.016_Carpaint Simple Ruby_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.017",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.017_Material #13422_0",
-   "mesh": "door_all.017_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.003",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.003_Material #2125706558_0",
-   "mesh": "Plane.003_Material #2125706558_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.019",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.019_Carpaint Simple Ruby_0",
-   "mesh": "door_all.019_Carpaint Simple Ruby_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.020",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.020_Material #13422_0",
-   "mesh": "door_all.020_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.021",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.021_mirror_0",
-   "mesh": "door_all.021_mirror_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.012",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.012_Material #13422_0",
-   "mesh": "door_all.012_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.041",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.041_glasss2222_0",
-   "mesh": "door_all.041_glasss2222_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.042",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Object_97",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.042_Material #13422_0",
-   "mesh": "door_all.042_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.043",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.043_Material #13422_0",
-   "mesh": "door_all.043_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.044",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.044_Material #2125706558_0",
-   "mesh": "door_all.044_Material #2125706558_0",
-   "children": 0
-  },
-  {
-   "name": "Circle",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Circle_Material #2125710880_0",
-   "mesh": "Circle_Material #2125710880_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.004",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.004_Material #13422_0",
-   "mesh": "Plane.004_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.007",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.007_Material #13422_0",
-   "mesh": "Plane.007_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.006",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.006_Material #13422_0",
-   "mesh": "Plane.006_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.008",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.008_Material #2125710880_0",
-   "mesh": "Plane.008_Material #2125710880_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.009",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.009_Material #2125710880_0",
-   "mesh": "Plane.009_Material #2125710880_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.011",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.011_Material #2125706558_0",
-   "mesh": "Plane.011_Material #2125706558_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.012",
-   "mesh": null,
-   "children": 2
-  },
-  {
-   "name": "Plane.012_Material #2125706558_0",
-   "mesh": "Plane.012_Material #2125706558_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.012_Material #13422_0",
-   "mesh": "Plane.012_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.014",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.014_Carpaint Simple Ruby_0",
-   "mesh": "Plane.014_Carpaint Simple Ruby_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.018",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.018_Material #2125716590_0",
-   "mesh": "Plane.018_Material #2125716590_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.010",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.010_glasss2222_0",
-   "mesh": "Plane.010_glasss2222_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.019",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.019_Material #13422_0",
-   "mesh": "Plane.019_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.020",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.020_steel2_0",
-   "mesh": "Plane.020_steel2_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.021",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.021_red2_0",
-   "mesh": "Plane.021_red2_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.023",
-   "mesh": null,
-   "children": 2
-  },
-  {
-   "name": "Plane.023_red_0",
-   "mesh": "Plane.023_red_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.023_Red_Light_0",
-   "mesh": "Plane.023_Red_Light_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.026",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.026_Material #13422_0",
-   "mesh": "Plane.026_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "Circle.001",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Circle.001_Material #13422_0",
-   "mesh": "Circle.001_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "Cylinder",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Cylinder_Material #13422_0",
-   "mesh": "Cylinder_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.024",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.024_Carpaint Simple Ruby_0",
-   "mesh": "Plane.024_Carpaint Simple Ruby_0",
-   "children": 0
-  },
-  {
-   "name": "plastic.002",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "plastic.002_Material #13422_0",
-   "mesh": "plastic.002_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.034",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.034_Material #2125706558_0",
-   "mesh": "Plane.034_Material #2125706558_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.035",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.035_Material #13422_0",
-   "mesh": "Plane.035_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "roof.002",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "roof.002_Material #2125701618_0",
-   "mesh": "roof.002_Material #2125701618_0",
-   "children": 0
-  },
-  {
-   "name": "glass.005",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "glass.005_Material #2125701618_0",
-   "mesh": "glass.005_Material #2125701618_0",
-   "children": 0
-  },
-  {
-   "name": "glass.006",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "glass.006_Material #2125701618_0",
-   "mesh": "glass.006_Material #2125701618_0",
-   "children": 0
-  },
-  {
-   "name": "glass.008",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "glass.008_Material #2125716590_0",
-   "mesh": "glass.008_Material #2125716590_0",
-   "children": 0
-  },
-  {
-   "name": "Cube",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Cube_Material #2125701618_0",
-   "mesh": "Cube_Material #2125701618_0",
-   "children": 0
-  },
-  {
-   "name": "Cube.001",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Cube.001_Carpaint Simple Ruby_0",
-   "mesh": "Cube.001_Carpaint Simple Ruby_0",
-   "children": 0
-  },
-  {
-   "name": "glass.007",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "glass.007_red_0",
-   "mesh": "glass.007_red_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.032",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.032_Material #13422_0",
-   "mesh": "Plane.032_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "glass.003",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "glass.003_Material #2125682976_0",
-   "mesh": "glass.003_Material #2125682976_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.018",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.018_2716590_0",
-   "mesh": "door_all.018_2716590_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.040",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.040_glasss2222_0",
-   "mesh": "door_all.040_glasss2222_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.038",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.038_lightt_0",
-   "mesh": "door_all.038_lightt_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.037",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.037_Carpaint Simple Ruby_0",
-   "mesh": "door_all.037_Carpaint Simple Ruby_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.036",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.036_Carpaint Simple Ruby_0",
-   "mesh": "door_all.036_Carpaint Simple Ruby_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.039",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.039_Material #2125707982_0",
-   "mesh": "door_all.039_Material #2125707982_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.035",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.035_Material #2125707982_0",
-   "mesh": "door_all.035_Material #2125707982_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.068",
-   "mesh": null,
-   "children": 2
-  },
-  {
-   "name": "Plane.068_Material #13422_0",
-   "mesh": "Plane.068_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.068_Material #2125706558_0",
-   "mesh": "Plane.068_Material #2125706558_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.023",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.023_Material #13422_0",
-   "mesh": "door_all.023_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.022",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.022_lightt_0",
-   "mesh": "door_all.022_lightt_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.024",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.024_Carpaint Simple Ruby_0",
-   "mesh": "door_all.024_Carpaint Simple Ruby_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.025",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.025_Material #13422_0",
-   "mesh": "door_all.025_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.026",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.026_Material #13422_0",
-   "mesh": "door_all.026_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.027",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.027_Material #13422_0",
-   "mesh": "door_all.027_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.028",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.028_Material #13422_0",
-   "mesh": "door_all.028_Material #13422_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.030",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.030_Carpaint Simple Ruby_0",
-   "mesh": "door_all.030_Carpaint Simple Ruby_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.031",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.031_mirror_0",
-   "mesh": "door_all.031_mirror_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.032",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.032_Carpaint Simple Ruby_0",
-   "mesh": "door_all.032_Carpaint Simple Ruby_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.033",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.033_glasss2222_0",
-   "mesh": "door_all.033_glasss2222_0",
-   "children": 0
-  },
-  {
-   "name": "door_all.056",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "door_all.056_Material #2125706558_0",
-   "mesh": "door_all.056_Material #2125706558_0",
-   "children": 0
-  },
-  {
-   "name": "123.003",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Object_209",
-   "mesh": null,
-   "children": 3
-  },
-  {
-   "name": "123.003_Rubber Rough_0",
-   "mesh": "123.003_Rubber Rough_0",
-   "children": 0
-  },
-  {
-   "name": "123.003_Rubber Rough_0",
-   "mesh": "123.003_Rubber Rough_0",
-   "children": 0
-  },
-  {
-   "name": "123.003_Rubber Rough222_0",
-   "mesh": "123.003_Rubber Rough222_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.013",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Object_214",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.013_Carpaint Simple Ruby_0",
-   "mesh": "Plane.013_Carpaint Simple Ruby_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.022",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Object_217",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.022_Carpaint Simple Ruby_0",
-   "mesh": "Plane.022_Carpaint Simple Ruby_0",
-   "children": 0
-  },
-  {
-   "name": "screw back",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Object_220",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "screw back_Carpaint Simple Ruby_0",
-   "mesh": "screw back_Carpaint Simple Ruby_0",
-   "children": 0
-  },
-  {
-   "name": "Circle.009",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Object_223",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Circle.009_steel2_0",
-   "mesh": "Circle.009_steel2_0",
-   "children": 0
-  },
-  {
-   "name": "123.004",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Object_226",
-   "mesh": null,
-   "children": 3
-  },
-  {
-   "name": "123.004_Rubber Rough_0",
-   "mesh": "123.004_Rubber Rough_0",
-   "children": 0
-  },
-  {
-   "name": "123.004_Rubber Rough_0",
-   "mesh": "123.004_Rubber Rough_0",
-   "children": 0
-  },
-  {
-   "name": "123.004_Rubber Rough222_0",
-   "mesh": "123.004_Rubber Rough222_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.123",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Object_231",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.123_Carpaint Simple Ruby_0",
-   "mesh": "Plane.123_Carpaint Simple Ruby_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.124",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Object_234",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.124_Carpaint Simple Ruby_0",
-   "mesh": "Plane.124_Carpaint Simple Ruby_0",
-   "children": 0
-  },
-  {
-   "name": "screw back001",
-   "mesh": null,
-   "children": 1
+   "children": 5
   },
   {
-   "name": "Object_237",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "screw back001_Carpaint Simple Ruby_0",
-   "mesh": "screw back001_Carpaint Simple Ruby_0",
-   "children": 0
-  },
-  {
-   "name": "Circle.016",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Object_240",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Circle.016_steel2_0",
-   "mesh": "Circle.016_steel2_0",
-   "children": 0
-  },
-  {
-   "name": "123.005",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Object_243",
-   "mesh": null,
-   "children": 3
-  },
-  {
-   "name": "123.005_Rubber Rough_0",
-   "mesh": "123.005_Rubber Rough_0",
-   "children": 0
-  },
-  {
-   "name": "123.005_Rubber Rough_0",
-   "mesh": "123.005_Rubber Rough_0",
-   "children": 0
-  },
-  {
-   "name": "123.005_Rubber Rough222_0",
-   "mesh": "123.005_Rubber Rough222_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.125",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Object_248",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.125_Carpaint Simple Ruby_0",
-   "mesh": "Plane.125_Carpaint Simple Ruby_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.126",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Object_251",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.126_Carpaint Simple Ruby_0",
-   "mesh": "Plane.126_Carpaint Simple Ruby_0",
-   "children": 0
-  },
-  {
-   "name": "screw back002",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Object_254",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "screw back002_Carpaint Simple Ruby_0",
-   "mesh": "screw back002_Carpaint Simple Ruby_0",
+   "name": "Object_8",
+   "mesh": "Object_2",
+   "mats": [
+    "WorldGridMaterial.006"
+   ],
    "children": 0
   },
   {
-   "name": "Circle.017",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Object_257",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Circle.017_steel2_0",
-   "mesh": "Circle.017_steel2_0",
-   "children": 0
-  },
-  {
-   "name": "123.006",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Object_260",
-   "mesh": null,
-   "children": 3
-  },
-  {
-   "name": "123.006_Rubber Rough_0",
-   "mesh": "123.006_Rubber Rough_0",
-   "children": 0
-  },
-  {
-   "name": "123.006_Rubber Rough_0",
-   "mesh": "123.006_Rubber Rough_0",
-   "children": 0
-  },
-  {
-   "name": "123.006_Rubber Rough222_0",
-   "mesh": "123.006_Rubber Rough222_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.127",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Object_265",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.127_Carpaint Simple Ruby_0",
-   "mesh": "Plane.127_Carpaint Simple Ruby_0",
-   "children": 0
-  },
-  {
-   "name": "Plane.128",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Object_268",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Plane.128_Carpaint Simple Ruby_0",
-   "mesh": "Plane.128_Carpaint Simple Ruby_0",
-   "children": 0
-  },
-  {
-   "name": "screw back003",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Object_271",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "screw back003_Carpaint Simple Ruby_0",
-   "mesh": "screw back003_Carpaint Simple Ruby_0",
+   "name": "Object_9",
+   "mesh": "Object_3",
+   "mats": [
+    "WorldGridMaterial.002"
+   ],
    "children": 0
-  },
-  {
-   "name": "Circle.018",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Object_274",
-   "mesh": null,
-   "children": 1
   },
   {
-   "name": "Circle.018_steel2_0",
-   "mesh": "Circle.018_steel2_0",
+   "name": "Object_10",
+   "mesh": "Object_4",
+   "mats": [
+    "WorldGridMaterial.003"
+   ],
    "children": 0
   },
   {
    "name": "Object_11",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "Object_277",
-   "mesh": null,
-   "children": 2
-  },
-  {
-   "name": "Object_11_black_0",
-   "mesh": "Object_11_black_0",
-   "children": 0
-  },
-  {
-   "name": "Object_11_04 - Default_0",
-   "mesh": "Object_11_04 - Default_0",
+   "mesh": "Object_5",
+   "mats": [
+    "WorldGridMaterial.004"
+   ],
    "children": 0
   },
   {
    "name": "Object_12",
+   "mesh": "Object_6",
+   "mats": [
+    "WorldGridMaterial.005"
+   ],
+   "children": 0
+  },
+  {
+   "name": "0370_Toyota_Land_Cruiser_250_25_03_Bonnet_3",
    "mesh": null,
    "children": 1
   },
   {
-   "name": "Object_281",
+   "name": "Object_14",
+   "mesh": "Object_7",
+   "mats": [
+    "WorldGridMaterial.007"
+   ],
+   "children": 0
+  },
+  {
+   "name": "0370_Toyota_Land_Cruiser_250_25_04_Front_Bumper_4",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_16",
+   "mesh": "Object_8",
+   "mats": [
+    "WorldGridMaterial.008"
+   ],
+   "children": 0
+  },
+  {
+   "name": "0370_Toyota_Land_Cruiser_250_25_05_Rear_Bumper_5",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_18",
+   "mesh": "Object_9",
+   "mats": [
+    "WorldGridMaterial.009"
+   ],
+   "children": 0
+  },
+  {
+   "name": "0370_Toyota_Land_Cruiser_250_25_06_Trunk_6",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_20",
+   "mesh": "Object_10",
+   "mats": [
+    "WorldGridMaterial.010"
+   ],
+   "children": 0
+  },
+  {
+   "name": "0370_Toyota_Land_Cruiser_250_25_07_Left_Window_7",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_22",
+   "mesh": "Object_11",
+   "mats": [
+    "WorldGridMaterial.011"
+   ],
+   "children": 0
+  },
+  {
+   "name": "0370_Toyota_Land_Cruiser_250_25_08_Right_Window_8",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_24",
+   "mesh": "Object_12",
+   "mats": [
+    "WorldGridMaterial.012"
+   ],
+   "children": 0
+  },
+  {
+   "name": "0370_Toyota_Land_Cruiser_250_25_09_Rear_Window_9",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_26",
+   "mesh": "Object_13",
+   "mats": [
+    "WorldGridMaterial.013"
+   ],
+   "children": 0
+  },
+  {
+   "name": "0370_Toyota_Land_Cruiser_250_25_10_Windshield_10",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_28",
+   "mesh": "Object_14",
+   "mats": [
+    "WorldGridMaterial.014"
+   ],
+   "children": 0
+  },
+  {
+   "name": "0370_Toyota_Land_Cruiser_250_25_11_Side_Window_11",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_30",
+   "mesh": "Object_15",
+   "mats": [
+    "WorldGridMaterial.015"
+   ],
+   "children": 0
+  },
+  {
+   "name": "0370_Toyota_Land_Cruiser_250_25_12_Body_12",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_32",
+   "mesh": "Object_16",
+   "mats": [
+    "WorldGridMaterial.025"
+   ],
+   "children": 0
+  },
+  {
+   "name": "0370_Toyota_Land_Cruiser_250_25_14_Front_Light_Glass_13",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_34",
+   "mesh": "Object_17",
+   "mats": [
+    "WorldGridMaterial.027"
+   ],
+   "children": 0
+  },
+  {
+   "name": "0370_Toyota_Land_Cruiser_250_25_15_Rear_Light_Glass_14",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_36",
+   "mesh": "Object_18",
+   "mats": [
+    "WorldGridMaterial.028"
+   ],
+   "children": 0
+  },
+  {
+   "name": "0370_Toyota_Land_Cruiser_250_25_16_Badge_15",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_38",
+   "mesh": "Object_19",
+   "mats": [
+    "WorldGridMaterial.030"
+   ],
+   "children": 0
+  },
+  {
+   "name": "0370_Toyota_Land_Cruiser_250_25_18_Mirror_16",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_40",
+   "mesh": "Object_20",
+   "mats": [
+    "WorldGridMaterial.035"
+   ],
+   "children": 0
+  },
+  {
+   "name": "0370_Toyota_Land_Cruiser_250_25_19_Handle_17",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_42",
+   "mesh": "Object_21",
+   "mats": [
+    "WorldGridMaterial.036"
+   ],
+   "children": 0
+  },
+  {
+   "name": "0370_Toyota_Land_Cruiser_250_25_20_Dechrome_18",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_44",
+   "mesh": "Object_22",
+   "mats": [
+    "WorldGridMaterial.037"
+   ],
+   "children": 0
+  },
+  {
+   "name": "0370_Toyota_Land_Cruiser_250_25_21_Side_Window_Right_19",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_46",
+   "mesh": "Object_23",
+   "mats": [
+    "WorldGridMaterial.038"
+   ],
+   "children": 0
+  },
+  {
+   "name": "0370_Toyota_Land_Cruiser_250_25_22_Light_Front_20",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_48",
+   "mesh": "Object_24",
+   "mats": [
+    "WorldGridMaterial.039"
+   ],
+   "children": 0
+  },
+  {
+   "name": "0370_Toyota_Land_Cruiser_250_25_23_Light_Rear_21",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_50",
+   "mesh": "Object_25",
+   "mats": [
+    "WorldGridMaterial.040"
+   ],
+   "children": 0
+  },
+  {
+   "name": "0370_Toyota_Land_Cruiser_250_25_24_Exhaust_22",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_52",
+   "mesh": "Object_26",
+   "mats": [
+    "WorldGridMaterial.041"
+   ],
+   "children": 0
+  },
+  {
+   "name": "0370_Toyota_Land_Cruiser_250_25_25_L_Fender_23",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_54",
+   "mesh": "Object_27",
+   "mats": [
+    "WorldGridMaterial.042"
+   ],
+   "children": 0
+  },
+  {
+   "name": "0370_Toyota_Land_Cruiser_250_25_26_L_F_Door_24",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_56",
+   "mesh": "Object_28",
+   "mats": [
+    "WorldGridMaterial.043"
+   ],
+   "children": 0
+  },
+  {
+   "name": "0370_Toyota_Land_Cruiser_250_25_27_L_R_Door_25",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_58",
+   "mesh": "Object_29",
+   "mats": [
+    "WorldGridMaterial.044"
+   ],
+   "children": 0
+  },
+  {
+   "name": "0370_Toyota_Land_Cruiser_250_25_29_R_Fender_26",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_60",
+   "mesh": "Object_30",
+   "mats": [
+    "WorldGridMaterial.045"
+   ],
+   "children": 0
+  },
+  {
+   "name": "0370_Toyota_Land_Cruiser_250_25_30_R_F_Door_27",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_62",
+   "mesh": "Object_31",
+   "mats": [
+    "WorldGridMaterial.046"
+   ],
+   "children": 0
+  },
+  {
+   "name": "0370_Toyota_Land_Cruiser_250_25_31_R_R_Door_28",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_64",
+   "mesh": "Object_32",
+   "mats": [
+    "WorldGridMaterial.047"
+   ],
+   "children": 0
+  },
+  {
+   "name": "0370_Toyota_Land_Cruiser_250_25_12_Body.001_29",
    "mesh": null,
    "children": 2
   },
   {
-   "name": "Object_12_black_0",
-   "mesh": "Object_12_black_0",
+   "name": "Object_66",
+   "mesh": "Object_33",
+   "mats": [
+    "WorldGridMaterial.016"
+   ],
    "children": 0
   },
   {
-   "name": "Object_12_04 - Default_0",
-   "mesh": "Object_12_04 - Default_0",
+   "name": "Object_67",
+   "mesh": "Object_34",
+   "mats": [
+    "WorldGridMaterial.016"
+   ],
    "children": 0
   },
   {
-   "name": "Cylinder002",
+   "name": "0370_Toyota_Land_Cruiser_250_25_12_Body.002_30",
    "mesh": null,
    "children": 1
   },
   {
-   "name": "Cylinder002_Material #2125724154_0",
-   "mesh": "Cylinder002_Material #2125724154_0",
+   "name": "Object_69",
+   "mesh": "Object_35",
+   "mats": [
+    "WorldGridMaterial.017"
+   ],
    "children": 0
   },
   {
-   "name": "Line001",
+   "name": "0370_Toyota_Land_Cruiser_250_25_12_Body.003_31",
+   "mesh": null,
+   "children": 4
+  },
+  {
+   "name": "Object_71",
+   "mesh": "Object_36",
+   "mats": [
+    "WorldGridMaterial.018"
+   ],
+   "children": 0
+  },
+  {
+   "name": "Object_72",
+   "mesh": "Object_37",
+   "mats": [
+    "WorldGridMaterial.018"
+   ],
+   "children": 0
+  },
+  {
+   "name": "Object_73",
+   "mesh": "Object_38",
+   "mats": [
+    "WorldGridMaterial.018"
+   ],
+   "children": 0
+  },
+  {
+   "name": "Object_74",
+   "mesh": "Object_39",
+   "mats": [
+    "WorldGridMaterial.018"
+   ],
+   "children": 0
+  },
+  {
+   "name": "0370_Toyota_Land_Cruiser_250_25_12_Body.004_32",
    "mesh": null,
    "children": 1
   },
   {
-   "name": "Line001_Material #2125724152_0",
-   "mesh": "Line001_Material #2125724152_0",
+   "name": "Object_76",
+   "mesh": "Object_40",
+   "mats": [
+    "WorldGridMaterial.019"
+   ],
    "children": 0
   },
   {
-   "name": "Object430",
+   "name": "0370_Toyota_Land_Cruiser_250_25_12_Body.005_33",
    "mesh": null,
    "children": 1
   },
   {
-   "name": "Object430_Material #2125724153_0",
-   "mesh": "Object430_Material #2125724153_0",
+   "name": "Object_78",
+   "mesh": "Object_41",
+   "mats": [
+    "WorldGridMaterial.020"
+   ],
    "children": 0
   },
   {
-   "name": "Line002",
+   "name": "0370_Toyota_Land_Cruiser_250_25_12_Body.006_34",
    "mesh": null,
    "children": 1
   },
   {
-   "name": "Line002_Material #2125724152_0",
-   "mesh": "Line002_Material #2125724152_0",
+   "name": "Object_80",
+   "mesh": "Object_42",
+   "mats": [
+    "WorldGridMaterial.021"
+   ],
    "children": 0
   },
   {
-   "name": "Cylinder001",
-   "mesh": null,
-   "children": 3
-  },
-  {
-   "name": "Cylinder001_black222_0",
-   "mesh": "Cylinder001_black222_0",
-   "children": 0
-  },
-  {
-   "name": "Cylinder001_Iron Clean Distorted_0",
-   "mesh": "Cylinder001_Iron Clean Distorted_0",
-   "children": 0
-  },
-  {
-   "name": "Cylinder001_Material #2125724154_0",
-   "mesh": "Cylinder001_Material #2125724154_0",
-   "children": 0
-  },
-  {
-   "name": "Cylinder001",
-   "mesh": null,
-   "children": 3
-  },
-  {
-   "name": "Cylinder001_black222_0",
-   "mesh": "Cylinder001_black222_0",
-   "children": 0
-  },
-  {
-   "name": "Cylinder001_Iron Clean Distorted_0",
-   "mesh": "Cylinder001_Iron Clean Distorted_0",
-   "children": 0
-  },
-  {
-   "name": "Cylinder001_black_0",
-   "mesh": "Cylinder001_black_0",
-   "children": 0
-  },
-  {
-   "name": "Object430",
+   "name": "0370_Toyota_Land_Cruiser_250_25_12_Body.007_35",
    "mesh": null,
    "children": 1
   },
   {
-   "name": "Object430_black_0",
-   "mesh": "Object430_black_0",
+   "name": "Object_82",
+   "mesh": "Object_43",
+   "mats": [
+    "WorldGridMaterial.022"
+   ],
    "children": 0
   },
   {
-   "name": "Flange001",
+   "name": "0370_Toyota_Land_Cruiser_250_25_12_Body.008_36",
    "mesh": null,
    "children": 1
   },
   {
-   "name": "Flange001_black_0",
-   "mesh": "Flange001_black_0",
+   "name": "Object_84",
+   "mesh": "Object_44",
+   "mats": [
+    "WorldGridMaterial.023"
+   ],
    "children": 0
   },
   {
-   "name": "Line005",
+   "name": "0370_Toyota_Land_Cruiser_250_25_12_Body.009_37",
    "mesh": null,
    "children": 1
   },
   {
-   "name": "Line005_Material #111_0",
-   "mesh": "Line005_Material #111_0",
+   "name": "Object_86",
+   "mesh": "Object_45",
+   "mats": [
+    "WorldGridMaterial.024"
+   ],
    "children": 0
   },
   {
-   "name": "Cylinder005",
-   "mesh": null,
-   "children": 3
-  },
-  {
-   "name": "Cylinder005_black222_0",
-   "mesh": "Cylinder005_black222_0",
-   "children": 0
-  },
-  {
-   "name": "Cylinder005_Iron Clean Distorted_0",
-   "mesh": "Cylinder005_Iron Clean Distorted_0",
-   "children": 0
-  },
-  {
-   "name": "Cylinder005_black_0",
-   "mesh": "Cylinder005_black_0",
-   "children": 0
-  },
-  {
-   "name": "Object433",
+   "name": "0370_Toyota_Land_Cruiser_250_25_16_Badge.001_38",
    "mesh": null,
    "children": 1
   },
   {
-   "name": "Object433_black_0",
-   "mesh": "Object433_black_0",
+   "name": "Object_88",
+   "mesh": "Object_46",
+   "mats": [
+    "WorldGridMaterial.029"
+   ],
    "children": 0
   },
   {
-   "name": "Line009",
+   "name": "0370_Toyota_Land_Cruiser_250_25_17_Logo.001_39",
    "mesh": null,
    "children": 1
   },
   {
-   "name": "Line009_Material #111_0",
-   "mesh": "Line009_Material #111_0",
+   "name": "Object_90",
+   "mesh": "Object_47",
+   "mats": [
+    "WorldGridMaterial.031"
+   ],
    "children": 0
   },
   {
-   "name": "Flange003",
+   "name": "0370_Toyota_Land_Cruiser_250_25_12_Body.010_40",
    "mesh": null,
    "children": 1
   },
   {
-   "name": "Flange003_black_0",
-   "mesh": "Flange003_black_0",
+   "name": "Object_92",
+   "mesh": "Object_48",
+   "mats": [
+    "Material.001"
+   ],
    "children": 0
   },
   {
-   "name": "Cylinder006",
-   "mesh": null,
-   "children": 3
-  },
-  {
-   "name": "Cylinder006_black222_0",
-   "mesh": "Cylinder006_black222_0",
-   "children": 0
-  },
-  {
-   "name": "Cylinder006_Iron Clean Distorted_0",
-   "mesh": "Cylinder006_Iron Clean Distorted_0",
-   "children": 0
-  },
-  {
-   "name": "Cylinder006_Material #2125724154_0",
-   "mesh": "Cylinder006_Material #2125724154_0",
-   "children": 0
-  },
-  {
-   "name": "Cylinder007",
+   "name": "0370_Toyota_Land_Cruiser_250_25_12_Body.011_41",
    "mesh": null,
    "children": 1
   },
   {
-   "name": "Cylinder007_Material #2125724154_0",
-   "mesh": "Cylinder007_Material #2125724154_0",
+   "name": "Object_94",
+   "mesh": "Object_49",
+   "mats": [
+    "Material.002"
+   ],
    "children": 0
   },
   {
-   "name": "Line010",
+   "name": "0370_Toyota_Land_Cruiser_250_25_12_Body.012_42",
    "mesh": null,
    "children": 1
   },
   {
-   "name": "Line010_Material #2125724152_0",
-   "mesh": "Line010_Material #2125724152_0",
+   "name": "Object_96",
+   "mesh": "Object_50",
+   "mats": [
+    "Material.003"
+   ],
    "children": 0
   },
   {
-   "name": "Object434",
+   "name": "0370_Toyota_Land_Cruiser_250_25_12_Body.013_43",
    "mesh": null,
    "children": 1
   },
   {
-   "name": "Object434_Material #2125724153_0",
-   "mesh": "Object434_Material #2125724153_0",
+   "name": "Object_98",
+   "mesh": "Object_51",
+   "mats": [
+    "Material.004"
+   ],
    "children": 0
   },
   {
-   "name": "Line011",
+   "name": "bwheel_44",
    "mesh": null,
    "children": 1
   },
   {
-   "name": "Line011_Material #2125724152_0",
-   "mesh": "Line011_Material #2125724152_0",
+   "name": "Object_100",
+   "mesh": "Object_52",
+   "mats": [
+    "tire"
+   ],
+   "children": 0
+  },
+  {
+   "name": "0370_Toyota_Land_Cruiser_250_25_02_Rim.001_45",
+   "mesh": null,
+   "children": 5
+  },
+  {
+   "name": "Object_102",
+   "mesh": "Object_53",
+   "mats": [
+    "WorldGridMaterial.006"
+   ],
+   "children": 0
+  },
+  {
+   "name": "Object_103",
+   "mesh": "Object_54",
+   "mats": [
+    "WorldGridMaterial.002"
+   ],
+   "children": 0
+  },
+  {
+   "name": "Object_104",
+   "mesh": "Object_55",
+   "mats": [
+    "WorldGridMaterial.003"
+   ],
+   "children": 0
+  },
+  {
+   "name": "Object_105",
+   "mesh": "Object_56",
+   "mats": [
+    "WorldGridMaterial.004"
+   ],
+   "children": 0
+  },
+  {
+   "name": "Object_106",
+   "mesh": "Object_57",
+   "mats": [
+    "WorldGridMaterial.005"
+   ],
+   "children": 0
+  },
+  {
+   "name": "bwheel.001_46",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_108",
+   "mesh": "Object_58",
+   "mats": [
+    "tire"
+   ],
+   "children": 0
+  },
+  {
+   "name": "0370_Toyota_Land_Cruiser_250_25_02_Rim.002_47",
+   "mesh": null,
+   "children": 5
+  },
+  {
+   "name": "Object_110",
+   "mesh": "Object_59",
+   "mats": [
+    "WorldGridMaterial.006"
+   ],
+   "children": 0
+  },
+  {
+   "name": "Object_111",
+   "mesh": "Object_60",
+   "mats": [
+    "WorldGridMaterial.002"
+   ],
+   "children": 0
+  },
+  {
+   "name": "Object_112",
+   "mesh": "Object_61",
+   "mats": [
+    "WorldGridMaterial.003"
+   ],
+   "children": 0
+  },
+  {
+   "name": "Object_113",
+   "mesh": "Object_62",
+   "mats": [
+    "WorldGridMaterial.004"
+   ],
+   "children": 0
+  },
+  {
+   "name": "Object_114",
+   "mesh": "Object_63",
+   "mats": [
+    "WorldGridMaterial.005"
+   ],
+   "children": 0
+  },
+  {
+   "name": "bwheel.002_48",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_116",
+   "mesh": "Object_64",
+   "mats": [
+    "tire"
+   ],
+   "children": 0
+  },
+  {
+   "name": "0370_Toyota_Land_Cruiser_250_25_02_Rim.003_49",
+   "mesh": null,
+   "children": 5
+  },
+  {
+   "name": "Object_118",
+   "mesh": "Object_65",
+   "mats": [
+    "WorldGridMaterial.006"
+   ],
+   "children": 0
+  },
+  {
+   "name": "Object_119",
+   "mesh": "Object_66",
+   "mats": [
+    "WorldGridMaterial.002"
+   ],
+   "children": 0
+  },
+  {
+   "name": "Object_120",
+   "mesh": "Object_67",
+   "mats": [
+    "WorldGridMaterial.003"
+   ],
+   "children": 0
+  },
+  {
+   "name": "Object_121",
+   "mesh": "Object_68",
+   "mats": [
+    "WorldGridMaterial.004"
+   ],
+   "children": 0
+  },
+  {
+   "name": "Object_122",
+   "mesh": "Object_69",
+   "mats": [
+    "WorldGridMaterial.005"
+   ],
+   "children": 0
+  },
+  {
+   "name": "bwheel.003_50",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_124",
+   "mesh": "Object_70",
+   "mats": [
+    "tire"
+   ],
    "children": 0
   }
  ]

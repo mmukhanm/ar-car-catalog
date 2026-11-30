@@ -14,71 +14,113 @@
   {
    "name": "Object_2",
    "mesh": "Object_0",
+   "mats": [
+    "Material"
+   ],
    "children": 0
   },
   {
    "name": "Object_3",
    "mesh": "Object_1",
+   "mats": [
+    "Material"
+   ],
    "children": 0
   },
   {
    "name": "Object_4",
    "mesh": "Object_2",
+   "mats": [
+    "Material"
+   ],
    "children": 0
   },
   {
    "name": "Object_5",
    "mesh": "Object_3",
+   "mats": [
+    "Material"
+   ],
    "children": 0
   },
   {
    "name": "Object_6",
    "mesh": "Object_4",
+   "mats": [
+    "Material"
+   ],
    "children": 0
   },
   {
    "name": "Object_7",
    "mesh": "Object_5",
+   "mats": [
+    "Material"
+   ],
    "children": 0
   },
   {
    "name": "Object_8",
    "mesh": "Object_6",
+   "mats": [
+    "Material"
+   ],
    "children": 0
   },
   {
    "name": "Object_9",
    "mesh": "Object_7",
+   "mats": [
+    "Material"
+   ],
    "children": 0
   },
   {
    "name": "Object_10",
    "mesh": "Object_8",
+   "mats": [
+    "Material"
+   ],
    "children": 0
   },
   {
    "name": "Object_11",
    "mesh": "Object_9",
+   "mats": [
+    "Material"
+   ],
    "children": 0
   },
   {
    "name": "Object_12",
    "mesh": "Object_10",
+   "mats": [
+    "Material"
+   ],
    "children": 0
   },
   {
    "name": "Object_13",
    "mesh": "Object_11",
+   "mats": [
+    "Material"
+   ],
    "children": 0
   },
   {
    "name": "Object_14",
    "mesh": "Object_12",
+   "mats": [
+    "Material"
+   ],
    "children": 0
   },
   {
    "name": "Object_15",
    "mesh": "Object_13",
+   "mats": [
+    "Material"
+   ],
    "children": 0
   }
  ]

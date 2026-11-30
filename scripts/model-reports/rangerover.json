@@ -1,5 +1,5 @@
 {
- "tris": 875533,
+ "tris": 1263884,
  "nodes": [
   {
    "name": "Sketchfab_model",
@@ -7,3393 +7,693 @@
    "children": 1
   },
   {
-   "name": "f0dbfa98808740f99b14fcf377c65feb.fbx",
+   "name": "0c2854be690342bf9b6f66f89941f479.fbx",
    "mesh": null,
    "children": 1
   },
   {
    "name": "RootNode",
    "mesh": null,
-   "children": 198
+   "children": 24
   },
   {
-   "name": "mesh",
-   "mesh": null,
-   "children": 2
-  },
-  {
-   "name": "mesh_rroverken_chromebuttons_0",
-   "mesh": "mesh_rroverken_chromebuttons_0",
-   "children": 0
-  },
-  {
-   "name": "mesh_rroverken_texbuttonsplas_0",
-   "mesh": "mesh_rroverken_texbuttonsplas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.001",
-   "mesh": null,
-   "children": 2
-  },
-  {
-   "name": "mesh.001_rroverken_chromebuttons_0",
-   "mesh": "mesh.001_rroverken_chromebuttons_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.001_rroverken_texbuttonsplas_0",
-   "mesh": "mesh.001_rroverken_texbuttonsplas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.002",
-   "mesh": null,
-   "children": 2
-  },
-  {
-   "name": "mesh.002_rroverken_glan_0",
-   "mesh": "mesh.002_rroverken_glan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.002_rroverken_rubber_0",
-   "mesh": "mesh.002_rroverken_rubber_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.003",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.003_rroverken_glass_int1_0",
-   "mesh": "mesh.003_rroverken_glass_int1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.004",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.004_rroverken_glass_int_0",
-   "mesh": "mesh.004_rroverken_glass_int_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.005",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.005_rroverken_glass1_0",
-   "mesh": "mesh.005_rroverken_glass1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.006",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.006_rroverken_glass_0",
-   "mesh": "mesh.006_rroverken_glass_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.007",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.007_rroverken_wheel1_0",
-   "mesh": "mesh.007_rroverken_wheel1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.008",
-   "mesh": null,
-   "children": 2
-  },
-  {
-   "name": "mesh.008_rroverken_wheellogo_0",
-   "mesh": "mesh.008_rroverken_wheellogo_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.008_rroverken_wheel_black_0",
-   "mesh": "mesh.008_rroverken_wheel_black_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.009",
-   "mesh": null,
-   "children": 3
-  },
-  {
-   "name": "mesh.009_rroverken_wheel_0",
-   "mesh": "mesh.009_rroverken_wheel_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.009_rroverken_wheellogo_0",
-   "mesh": "mesh.009_rroverken_wheellogo_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.009_rroverken_wheel_nic_0",
-   "mesh": "mesh.009_rroverken_wheel_nic_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.010",
-   "mesh": null,
-   "children": 2
-  },
-  {
-   "name": "mesh.010_rroverken_wheel_0",
-   "mesh": "mesh.010_rroverken_wheel_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.010_rroverken_wheellogo_0",
-   "mesh": "mesh.010_rroverken_wheellogo_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.011",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.011_etk800_0",
-   "mesh": "mesh.011_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.012",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.012_etk_common_acc_0",
-   "mesh": "mesh.012_etk_common_acc_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.013",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.013_etk800_0",
-   "mesh": "mesh.013_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.014",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.014_etk800_0",
-   "mesh": "mesh.014_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.015",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.015_etk800_0",
-   "mesh": "mesh.015_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.016",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.016_rroverken_tire_0",
-   "mesh": "mesh.016_rroverken_tire_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.017",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.017_etk800_0",
-   "mesh": "mesh.017_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.018",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.018_etk800_0",
-   "mesh": "mesh.018_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.019",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.019_rroverken_headtailgls_0",
-   "mesh": "mesh.019_rroverken_headtailgls_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.020",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.020_rroverken_headtailgls_0",
-   "mesh": "mesh.020_rroverken_headtailgls_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.021",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.021_rroverken_taillightmesh_0",
-   "mesh": "mesh.021_rroverken_taillightmesh_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.022",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.022_rroverken_taillightmesh_0",
-   "mesh": "mesh.022_rroverken_taillightmesh_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.023",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.023_rroverken_glass_int1_0",
-   "mesh": "mesh.023_rroverken_glass_int1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.024",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.024_rroverken_glass_int_0",
-   "mesh": "mesh.024_rroverken_glass_int_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.025",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.025_rroverken_glass1_0",
-   "mesh": "mesh.025_rroverken_glass1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.026",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.026_rroverken_glass_0",
-   "mesh": "mesh.026_rroverken_glass_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.027",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.027_rroverken_glan_0",
-   "mesh": "mesh.027_rroverken_glan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.028",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.028_rroverken_paint_0",
-   "mesh": "mesh.028_rroverken_paint_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.029",
-   "mesh": null,
-   "children": 6
-  },
-  {
-   "name": "mesh.029_rroverken_texbuttonsplas_0",
-   "mesh": "mesh.029_rroverken_texbuttonsplas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.029_rroverken_paint_0",
-   "mesh": "mesh.029_rroverken_paint_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.029_rroverken_plas_0",
-   "mesh": "mesh.029_rroverken_plas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.029_rroverken_carpet_0",
-   "mesh": "mesh.029_rroverken_carpet_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.029_rroverken_chrome_nic_0",
-   "mesh": "mesh.029_rroverken_chrome_nic_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.029_rroverken_metaldark_0",
-   "mesh": "mesh.029_rroverken_metaldark_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.030",
-   "mesh": null,
-   "children": 6
-  },
-  {
-   "name": "mesh.030_rroverken_texbuttonsplas_0",
-   "mesh": "mesh.030_rroverken_texbuttonsplas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.030_rroverken_paint_0",
-   "mesh": "mesh.030_rroverken_paint_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.030_rroverken_plas_0",
-   "mesh": "mesh.030_rroverken_plas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.030_rroverken_carpet_0",
-   "mesh": "mesh.030_rroverken_carpet_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.030_rroverken_chrome_0",
-   "mesh": "mesh.030_rroverken_chrome_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.030_rroverken_metaldark_0",
-   "mesh": "mesh.030_rroverken_metaldark_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.031",
-   "mesh": null,
-   "children": 15
-  },
-  {
-   "name": "mesh.031_rroverken_paint_0",
-   "mesh": "mesh.031_rroverken_paint_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.031_rroverken_chrome_0",
-   "mesh": "mesh.031_rroverken_chrome_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.031_rroverken_glan_0",
-   "mesh": "mesh.031_rroverken_glan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.031_rroverken_plas_0",
-   "mesh": "mesh.031_rroverken_plas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.031_rroverken_intplas_0",
-   "mesh": "mesh.031_rroverken_intplas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.031_rroverken_headtailgls_0",
-   "mesh": "mesh.031_rroverken_headtailgls_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.031_rroverken_chromeb_0",
-   "mesh": "mesh.031_rroverken_chromeb_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.031_rroverken_rubber_0",
-   "mesh": "mesh.031_rroverken_rubber_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.031_rroverken_intaluminum_0",
-   "mesh": "mesh.031_rroverken_intaluminum_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.031_rroverken_fullblack_0",
-   "mesh": "mesh.031_rroverken_fullblack_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.031_rroverken_chmssl_0",
-   "mesh": "mesh.031_rroverken_chmssl_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.031_rroverken_texbuttons2_0",
-   "mesh": "mesh.031_rroverken_texbuttons2_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.031_rroverken_exteriortex_lic_0",
-   "mesh": "mesh.031_rroverken_exteriortex_lic_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.031_rroverken_tailsig_L_0",
-   "mesh": "mesh.031_rroverken_tailsig_L_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.031_rroverken_tailsig_R_0",
-   "mesh": "mesh.031_rroverken_tailsig_R_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.032",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.032_etk800_0",
-   "mesh": "mesh.032_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.033",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.033_etk800_0",
-   "mesh": "mesh.033_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.034",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.034_rroverken_glass_0",
-   "mesh": "mesh.034_rroverken_glass_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.035",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.035_etk800_0",
-   "mesh": "mesh.035_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.036",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.036_etk800_0",
-   "mesh": "mesh.036_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.037",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.037_etk800_0",
-   "mesh": "mesh.037_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.038",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.038_etk800_0",
-   "mesh": "mesh.038_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.039",
-   "mesh": null,
-   "children": 3
-  },
-  {
-   "name": "mesh.039_rroverken_steer_0",
-   "mesh": "mesh.039_rroverken_steer_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.039_rroverken_stitchst_0",
-   "mesh": "mesh.039_rroverken_stitchst_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.039_rroverken_stitch_0",
-   "mesh": "mesh.039_rroverken_stitch_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.040",
+   "name": "model_0",
    "mesh": null,
    "children": 4
   },
   {
-   "name": "mesh.040_rroverken_steer_0",
-   "mesh": "mesh.040_rroverken_steer_0",
+   "name": "model_0_Material.005_0",
+   "mesh": "model_0_Material.005_0",
+   "mats": [
+    "Material.005"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.040_rroverken_stitchst_0",
-   "mesh": "mesh.040_rroverken_stitchst_0",
+   "name": "model_0_Material.005_0",
+   "mesh": "model_0_Material.005_0",
+   "mats": [
+    "Material.005"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.040_rroverken_stitch_0",
-   "mesh": "mesh.040_rroverken_stitch_0",
+   "name": "model_0_Material.005_0",
+   "mesh": "model_0_Material.005_0",
+   "mats": [
+    "Material.005"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.040_rroverken_steer1_0",
-   "mesh": "mesh.040_rroverken_steer1_0",
+   "name": "model_0_Material.005_0",
+   "mesh": "model_0_Material.005_0",
+   "mats": [
+    "Material.005"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.041",
+   "name": "model_1",
    "mesh": null,
    "children": 4
   },
   {
-   "name": "mesh.041_rroverken_steer_0",
-   "mesh": "mesh.041_rroverken_steer_0",
+   "name": "model_1_Material.014_0",
+   "mesh": "model_1_Material.014_0",
+   "mats": [
+    "Material.014"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.041_rroverken_stitchst_0",
-   "mesh": "mesh.041_rroverken_stitchst_0",
+   "name": "model_1_Material.014_0",
+   "mesh": "model_1_Material.014_0",
+   "mats": [
+    "Material.014"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.041_rroverken_stitch_0",
-   "mesh": "mesh.041_rroverken_stitch_0",
+   "name": "model_1_Material.014_0",
+   "mesh": "model_1_Material.014_0",
+   "mats": [
+    "Material.014"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.041_rroverken_steer1_0",
-   "mesh": "mesh.041_rroverken_steer1_0",
+   "name": "model_1_Material.014_0",
+   "mesh": "model_1_Material.014_0",
+   "mats": [
+    "Material.014"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.042",
-   "mesh": null,
-   "children": 3
-  },
-  {
-   "name": "mesh.042_rroverken_steer_0",
-   "mesh": "mesh.042_rroverken_steer_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.042_rroverken_stitchst_0",
-   "mesh": "mesh.042_rroverken_stitchst_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.042_rroverken_stitch_0",
-   "mesh": "mesh.042_rroverken_stitch_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.043",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.043_etk800_0",
-   "mesh": "mesh.043_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.044",
-   "mesh": null,
-   "children": 2
-  },
-  {
-   "name": "mesh.044_rroverken_chromebuttons_0",
-   "mesh": "mesh.044_rroverken_chromebuttons_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.044_rroverken_texbuttonsplas_0",
-   "mesh": "mesh.044_rroverken_texbuttonsplas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.045",
-   "mesh": null,
-   "children": 2
-  },
-  {
-   "name": "mesh.045_rroverken_chromebuttons_0",
-   "mesh": "mesh.045_rroverken_chromebuttons_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.045_rroverken_texbuttonsplas_0",
-   "mesh": "mesh.045_rroverken_texbuttonsplas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.046",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.046_rroverken_glass_int1_0",
-   "mesh": "mesh.046_rroverken_glass_int1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.047",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.047_rroverken_glass_int_0",
-   "mesh": "mesh.047_rroverken_glass_int_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.048",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.048_rroverken_glass1_0",
-   "mesh": "mesh.048_rroverken_glass1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.049",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.049_rroverken_glass_0",
-   "mesh": "mesh.049_rroverken_glass_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.050",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.050_rroverken_glass_int1_0",
-   "mesh": "mesh.050_rroverken_glass_int1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.051",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.051_rroverken_glass_int_0",
-   "mesh": "mesh.051_rroverken_glass_int_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.052",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.052_rroverken_glass1_0",
-   "mesh": "mesh.052_rroverken_glass1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.053",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.053_rroverken_glass_0",
-   "mesh": "mesh.053_rroverken_glass_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.054",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.054_etk800_0",
-   "mesh": "mesh.054_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.055",
-   "mesh": null,
-   "children": 3
-  },
-  {
-   "name": "mesh.055_rroverken_carpet_0",
-   "mesh": "mesh.055_rroverken_carpet_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.055_rroverken_leather1_0",
-   "mesh": "mesh.055_rroverken_leather1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.055_rroverken_stitch_0",
-   "mesh": "mesh.055_rroverken_stitch_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.056",
-   "mesh": null,
-   "children": 3
-  },
-  {
-   "name": "mesh.056_rroverken_carpet_0",
-   "mesh": "mesh.056_rroverken_carpet_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.056_rroverken_leather1_0",
-   "mesh": "mesh.056_rroverken_leather1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.056_rroverken_stitch_0",
-   "mesh": "mesh.056_rroverken_stitch_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.057",
-   "mesh": null,
-   "children": 9
-  },
-  {
-   "name": "mesh.057_rroverken_carpet_0",
-   "mesh": "mesh.057_rroverken_carpet_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.057_rroverken_intplas_0",
-   "mesh": "mesh.057_rroverken_intplas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.057_rroverken_intplasred_0",
-   "mesh": "mesh.057_rroverken_intplasred_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.057_rroverken_leather1_0",
-   "mesh": "mesh.057_rroverken_leather1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.057_rroverken_intaluminum_0",
-   "mesh": "mesh.057_rroverken_intaluminum_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.057_rroverken_stitch_0",
-   "mesh": "mesh.057_rroverken_stitch_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.057_rroverken_leatherptn_0",
-   "mesh": "mesh.057_rroverken_leatherptn_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.057_rroverken_leatherseat_0",
-   "mesh": "mesh.057_rroverken_leatherseat_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.057_rroverken_fabric_0",
-   "mesh": "mesh.057_rroverken_fabric_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.058",
-   "mesh": null,
-   "children": 12
-  },
-  {
-   "name": "mesh.058_rroverken_carpet_0",
-   "mesh": "mesh.058_rroverken_carpet_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.058_rroverken_metaldark_0",
-   "mesh": "mesh.058_rroverken_metaldark_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.058_rroverken_intplas_0",
-   "mesh": "mesh.058_rroverken_intplas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.058_rroverken_intplasred_0",
-   "mesh": "mesh.058_rroverken_intplasred_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.058_rroverken_leather1_0",
-   "mesh": "mesh.058_rroverken_leather1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.058_rroverken_leatherptn_0",
-   "mesh": "mesh.058_rroverken_leatherptn_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.058_rroverken_leatherseat_0",
-   "mesh": "mesh.058_rroverken_leatherseat_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.058_rroverken_intaluminum_0",
-   "mesh": "mesh.058_rroverken_intaluminum_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.058_rroverken_doorspeakers_0",
-   "mesh": "mesh.058_rroverken_doorspeakers_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.058_rroverken_stitch_0",
-   "mesh": "mesh.058_rroverken_stitch_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.058_rroverken_screen_0",
-   "mesh": "mesh.058_rroverken_screen_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.058_rroverken_intplas1_0",
-   "mesh": "mesh.058_rroverken_intplas1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.059",
-   "mesh": null,
-   "children": 12
-  },
-  {
-   "name": "mesh.059_rroverken_carpet_0",
-   "mesh": "mesh.059_rroverken_carpet_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.059_rroverken_metaldark_0",
-   "mesh": "mesh.059_rroverken_metaldark_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.059_rroverken_intplas_0",
-   "mesh": "mesh.059_rroverken_intplas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.059_rroverken_intplasred_0",
-   "mesh": "mesh.059_rroverken_intplasred_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.059_rroverken_leather1_0",
-   "mesh": "mesh.059_rroverken_leather1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.059_rroverken_leatherptn_0",
-   "mesh": "mesh.059_rroverken_leatherptn_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.059_rroverken_leatherseat_0",
-   "mesh": "mesh.059_rroverken_leatherseat_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.059_rroverken_intaluminum_0",
-   "mesh": "mesh.059_rroverken_intaluminum_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.059_rroverken_doorspeakers_0",
-   "mesh": "mesh.059_rroverken_doorspeakers_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.059_rroverken_stitch_0",
-   "mesh": "mesh.059_rroverken_stitch_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.059_rroverken_screen_0",
-   "mesh": "mesh.059_rroverken_screen_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.059_rroverken_intplas1_0",
-   "mesh": "mesh.059_rroverken_intplas1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.060",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.060_rroverken_screen_0",
-   "mesh": "mesh.060_rroverken_screen_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.061",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.061_rroverken_glan_0",
-   "mesh": "mesh.061_rroverken_glan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.062",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.062_rroverken_paint_0",
-   "mesh": "mesh.062_rroverken_paint_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.063",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.063_etk800_0",
-   "mesh": "mesh.063_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.064",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.064_etk800_0",
-   "mesh": "mesh.064_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.065",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.065_rroverken_cam_0",
-   "mesh": "mesh.065_rroverken_cam_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.066",
-   "mesh": null,
-   "children": 4
-  },
-  {
-   "name": "mesh.066_rroverken_glan_0",
-   "mesh": "mesh.066_rroverken_glan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.066_rroverken_headtailgls_0",
-   "mesh": "mesh.066_rroverken_headtailgls_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.066_mirror_CE_0",
-   "mesh": "mesh.066_mirror_CE_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.066_rroverken_mir_R_0",
-   "mesh": "mesh.066_rroverken_mir_R_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.067",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.067_rroverken_cam_0",
-   "mesh": "mesh.067_rroverken_cam_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.068",
-   "mesh": null,
-   "children": 4
-  },
-  {
-   "name": "mesh.068_rroverken_glan_0",
-   "mesh": "mesh.068_rroverken_glan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.068_rroverken_headtailgls_0",
-   "mesh": "mesh.068_rroverken_headtailgls_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.068_mirror_CE_0",
-   "mesh": "mesh.068_mirror_CE_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.068_rroverken_mir_L_0",
-   "mesh": "mesh.068_rroverken_mir_L_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.069",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.069_etk800_0",
-   "mesh": "mesh.069_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.070",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.070_etk800_0",
-   "mesh": "mesh.070_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.071",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.071_etk800_0",
-   "mesh": "mesh.071_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.072",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.072_licenseplate-52-11_0",
-   "mesh": "mesh.072_licenseplate-52-11_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.073",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.073_licenseplate_0",
-   "mesh": "mesh.073_licenseplate_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.074",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.074_licenseplate-52-11_0",
-   "mesh": "mesh.074_licenseplate-52-11_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.075",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.075_licenseplate_0",
-   "mesh": "mesh.075_licenseplate_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.076",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.076_rroverken_exteriortex_0",
-   "mesh": "mesh.076_rroverken_exteriortex_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.077",
-   "mesh": null,
-   "children": 2
-  },
-  {
-   "name": "mesh.077_rroverken_plas_0",
-   "mesh": "mesh.077_rroverken_plas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.077_mirror_CE_0",
-   "mesh": "mesh.077_mirror_CE_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.078",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.078_etk800_0",
-   "mesh": "mesh.078_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.079",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.079_rroverken_leather_0",
-   "mesh": "mesh.079_rroverken_leather_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.080",
-   "mesh": null,
-   "children": 22
-  },
-  {
-   "name": "mesh.080_rroverken_doorspeakers_0",
-   "mesh": "mesh.080_rroverken_doorspeakers_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.080_rroverken_leather_0",
-   "mesh": "mesh.080_rroverken_leather_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.080_rroverken_intaluminum_0",
-   "mesh": "mesh.080_rroverken_intaluminum_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.080_rroverken_intplas_0",
-   "mesh": "mesh.080_rroverken_intplas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.080_rroverken_rubber_0",
-   "mesh": "mesh.080_rroverken_rubber_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.080_rroverken_stitch_0",
-   "mesh": "mesh.080_rroverken_stitch_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.080_rroverken_carpet_0",
-   "mesh": "mesh.080_rroverken_carpet_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.080_rroverken_metaldark_0",
-   "mesh": "mesh.080_rroverken_metaldark_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.080_rroverken_belt_0",
-   "mesh": "mesh.080_rroverken_belt_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.080_rroverken_netting_0",
-   "mesh": "mesh.080_rroverken_netting_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.080_rroverken_texbuttons_0",
-   "mesh": "mesh.080_rroverken_texbuttons_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.080_rroverken_texbuttonsplas_0",
-   "mesh": "mesh.080_rroverken_texbuttonsplas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.080_rroverken_texbuttons1_0",
-   "mesh": "mesh.080_rroverken_texbuttons1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.080_rroverken_texbuttons2_0",
-   "mesh": "mesh.080_rroverken_texbuttons2_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.080_rroverken_intglan_0",
-   "mesh": "mesh.080_rroverken_intglan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.080_rroverken_fullblack_0",
-   "mesh": "mesh.080_rroverken_fullblack_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.080_rroverken_plas_0",
-   "mesh": "mesh.080_rroverken_plas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.080_rroverken_texbuttonstail_0",
-   "mesh": "mesh.080_rroverken_texbuttonstail_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.080_rroverken_svet_R_0",
-   "mesh": "mesh.080_rroverken_svet_R_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.080_rroverken_svet_L_0",
-   "mesh": "mesh.080_rroverken_svet_L_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.080_rroverken_svet_R1_0",
-   "mesh": "mesh.080_rroverken_svet_R1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.080_rroverken_svet_L1_0",
-   "mesh": "mesh.080_rroverken_svet_L1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.081",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.081_etk_engine_i6_0",
-   "mesh": "mesh.081_etk_engine_i6_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.082",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.082_etk_engine_i6_0",
-   "mesh": "mesh.082_etk_engine_i6_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.083",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.083_rroverken_hybrid_0",
-   "mesh": "mesh.083_rroverken_hybrid_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.084",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.084_rroverken_hybrid_0",
-   "mesh": "mesh.084_rroverken_hybrid_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.085",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.085_etk800_0",
-   "mesh": "mesh.085_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.086",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.086_etk800_0",
-   "mesh": "mesh.086_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.087",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.087_etk800_0",
-   "mesh": "mesh.087_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.088",
-   "mesh": null,
-   "children": 6
-  },
-  {
-   "name": "mesh.088_rroverken_paint_0",
-   "mesh": "mesh.088_rroverken_paint_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.088_rroverken_chromeb_0",
-   "mesh": "mesh.088_rroverken_chromeb_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.088_rroverken_plas_0",
-   "mesh": "mesh.088_rroverken_plas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.088_rroverken_carpet_0",
-   "mesh": "mesh.088_rroverken_carpet_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.088_rroverken_rubber_0",
-   "mesh": "mesh.088_rroverken_rubber_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.088_rroverken_chrome_0",
-   "mesh": "mesh.088_rroverken_chrome_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.089",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.089_etk800_0",
-   "mesh": "mesh.089_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.090",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.090_rroverken_headgls_0",
-   "mesh": "mesh.090_rroverken_headgls_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.091",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.091_rroverken_headgls_0",
-   "mesh": "mesh.091_rroverken_headgls_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.092",
-   "mesh": null,
-   "children": 6
-  },
-  {
-   "name": "mesh.092_rroverken_headlightmesh_0",
-   "mesh": "mesh.092_rroverken_headlightmesh_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.092_rroverken_headlightgls_0",
-   "mesh": "mesh.092_rroverken_headlightgls_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.092_rroverken_headlightmesh_run_0",
-   "mesh": "mesh.092_rroverken_headlightmesh_run_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.092_rroverken_headlightmesh_low_0",
-   "mesh": "mesh.092_rroverken_headlightmesh_low_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.092_rroverken_headlightmesh_hi_0",
-   "mesh": "mesh.092_rroverken_headlightmesh_hi_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.092_rroverken_headlightmesh_sig_R_0",
-   "mesh": "mesh.092_rroverken_headlightmesh_sig_R_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.093",
-   "mesh": null,
-   "children": 6
-  },
-  {
-   "name": "mesh.093_rroverken_headlightmesh_0",
-   "mesh": "mesh.093_rroverken_headlightmesh_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.093_rroverken_headlightgls_0",
-   "mesh": "mesh.093_rroverken_headlightgls_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.093_rroverken_headlightmesh_run_0",
-   "mesh": "mesh.093_rroverken_headlightmesh_run_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.093_rroverken_headlightmesh_low_0",
-   "mesh": "mesh.093_rroverken_headlightmesh_low_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.093_rroverken_headlightmesh_hi_0",
-   "mesh": "mesh.093_rroverken_headlightmesh_hi_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.093_rroverken_headlightmesh_sig_L_0",
-   "mesh": "mesh.093_rroverken_headlightmesh_sig_L_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.094",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.094_etk_engine_i6_0",
-   "mesh": "mesh.094_etk_engine_i6_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.095",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.095_etk_engine_i6_0",
-   "mesh": "mesh.095_etk_engine_i6_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.096",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.096_etk_engine_i6_0",
-   "mesh": "mesh.096_etk_engine_i6_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.097",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.097_etk_engine_i6_0",
-   "mesh": "mesh.097_etk_engine_i6_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.098",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.098_etk800_0",
-   "mesh": "mesh.098_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.099",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.099_etk800_0",
-   "mesh": "mesh.099_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.100",
-   "mesh": null,
-   "children": 3
-  },
-  {
-   "name": "mesh.100_rroverken_glan_0",
-   "mesh": "mesh.100_rroverken_glan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.100_rroverken_chrome_0",
-   "mesh": "mesh.100_rroverken_chrome_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.100_rroverken_exteriortex_0",
-   "mesh": "mesh.100_rroverken_exteriortex_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.101",
-   "mesh": null,
-   "children": 4
-  },
-  {
-   "name": "mesh.101_rroverken_glan_0",
-   "mesh": "mesh.101_rroverken_glan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.101_rroverken_exteriortex_0",
-   "mesh": "mesh.101_rroverken_exteriortex_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.101_rroverken_chrome_0",
-   "mesh": "mesh.101_rroverken_chrome_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.101_rroverken_chrome_nic_0",
-   "mesh": "mesh.101_rroverken_chrome_nic_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.102",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.102_rroverken_gauges_screen_0",
-   "mesh": "mesh.102_rroverken_gauges_screen_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.103",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.103_rroverken_gauges_screen_0",
-   "mesh": "mesh.103_rroverken_gauges_screen_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.104",
-   "mesh": null,
-   "children": 2
-  },
-  {
-   "name": "mesh.104_rroverken_intaluminum_0",
-   "mesh": "mesh.104_rroverken_intaluminum_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.104_rroverken_rubber_0",
-   "mesh": "mesh.104_rroverken_rubber_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.105",
-   "mesh": null,
-   "children": 2
-  },
-  {
-   "name": "mesh.105_rroverken_intaluminum_0",
-   "mesh": "mesh.105_rroverken_intaluminum_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.105_rroverken_rubber_0",
-   "mesh": "mesh.105_rroverken_rubber_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.106",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.106_etk800_0",
-   "mesh": "mesh.106_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.107",
-   "mesh": null,
-   "children": 2
-  },
-  {
-   "name": "mesh.107_rroverken_plas_0",
-   "mesh": "mesh.107_rroverken_plas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.107_rroverken_paint_0",
-   "mesh": "mesh.107_rroverken_paint_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.108",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.108_rroverken_headtailgls_0",
-   "mesh": "mesh.108_rroverken_headtailgls_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.109",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.109_rroverken_headtailgls_0",
-   "mesh": "mesh.109_rroverken_headtailgls_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.110",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.110_rroverken_headtailgls_0",
-   "mesh": "mesh.110_rroverken_headtailgls_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.111",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.111_rroverken_headtailgls_0",
-   "mesh": "mesh.111_rroverken_headtailgls_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.112",
-   "mesh": null,
-   "children": 2
-  },
-  {
-   "name": "mesh.112_rroverken_chrome_0",
-   "mesh": "mesh.112_rroverken_chrome_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.112_rroverken_dho_0",
-   "mesh": "mesh.112_rroverken_dho_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.113",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.113_rroverken_dho_0",
-   "mesh": "mesh.113_rroverken_dho_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.114",
-   "mesh": null,
-   "children": 2
-  },
-  {
-   "name": "mesh.114_rroverken_chrome_0",
-   "mesh": "mesh.114_rroverken_chrome_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.114_rroverken_dho_0",
-   "mesh": "mesh.114_rroverken_dho_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.115",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.115_rroverken_dho_0",
-   "mesh": "mesh.115_rroverken_dho_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.116",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.116_rroverken_paint_0",
-   "mesh": "mesh.116_rroverken_paint_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.117",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.117_rroverken_paint_0",
-   "mesh": "mesh.117_rroverken_paint_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.118",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.118_etk800_0",
-   "mesh": "mesh.118_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.119",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.119_etk800_0",
-   "mesh": "mesh.119_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.120",
-   "mesh": null,
-   "children": 2
-  },
-  {
-   "name": "mesh.120_etk_engine_i6_0",
-   "mesh": "mesh.120_etk_engine_i6_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.120_bastion_engine_0",
-   "mesh": "mesh.120_bastion_engine_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.121",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.121_etk_engine_i6_0",
-   "mesh": "mesh.121_etk_engine_i6_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.122",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.122_etk800_0",
-   "mesh": "mesh.122_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.123",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.123_etk800_0",
-   "mesh": "mesh.123_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.124",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.124_rroverken_glass_int1_0",
-   "mesh": "mesh.124_rroverken_glass_int1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.125",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.125_rroverken_glass_int_0",
-   "mesh": "mesh.125_rroverken_glass_int_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.126",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.126_rroverken_glass1_0",
-   "mesh": "mesh.126_rroverken_glass1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.127",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.127_rroverken_glass_0",
-   "mesh": "mesh.127_rroverken_glass_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.128",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.128_rroverken_glass_int1_0",
-   "mesh": "mesh.128_rroverken_glass_int1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.129",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.129_rroverken_glass_int_0",
-   "mesh": "mesh.129_rroverken_glass_int_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.130",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.130_rroverken_glass1_0",
-   "mesh": "mesh.130_rroverken_glass1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.131",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.131_rroverken_glass_0",
-   "mesh": "mesh.131_rroverken_glass_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.132",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.132_rroverken_glass_int1_0",
-   "mesh": "mesh.132_rroverken_glass_int1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.133",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.133_rroverken_glass_int_0",
-   "mesh": "mesh.133_rroverken_glass_int_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.134",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.134_rroverken_glass1_0",
-   "mesh": "mesh.134_rroverken_glass1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.135",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.135_rroverken_glass_0",
-   "mesh": "mesh.135_rroverken_glass_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.136",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.136_rroverken_glass_int1_0",
-   "mesh": "mesh.136_rroverken_glass_int1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.137",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.137_rroverken_glass_int_0",
-   "mesh": "mesh.137_rroverken_glass_int_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.138",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.138_rroverken_glass1_0",
-   "mesh": "mesh.138_rroverken_glass1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.139",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.139_rroverken_glass_0",
-   "mesh": "mesh.139_rroverken_glass_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.140",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.140_rroverken_intglan_0",
-   "mesh": "mesh.140_rroverken_intglan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.141",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.141_rroverken_whiteglan_0",
-   "mesh": "mesh.141_rroverken_whiteglan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.142",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.142_rroverken_inserts1_0",
-   "mesh": "mesh.142_rroverken_inserts1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.143",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.143_rroverken_inserts_0",
-   "mesh": "mesh.143_rroverken_inserts_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.144",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.144_rroverken_paint_0",
-   "mesh": "mesh.144_rroverken_paint_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.145",
-   "mesh": null,
-   "children": 15
-  },
-  {
-   "name": "mesh.145_rroverken_texbuttons_0",
-   "mesh": "mesh.145_rroverken_texbuttons_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.145_rroverken_paint_0",
-   "mesh": "mesh.145_rroverken_paint_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.145_rroverken_glan_0",
-   "mesh": "mesh.145_rroverken_glan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.145_rroverken_rubber_0",
-   "mesh": "mesh.145_rroverken_rubber_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.145_rroverken_plas_0",
-   "mesh": "mesh.145_rroverken_plas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.145_rroverken_metaldark_0",
-   "mesh": "mesh.145_rroverken_metaldark_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.145_rroverken_intaluminum_0",
-   "mesh": "mesh.145_rroverken_intaluminum_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.145_rroverken_leather1_0",
-   "mesh": "mesh.145_rroverken_leather1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.145_rroverken_intplas_0",
-   "mesh": "mesh.145_rroverken_intplas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.145_rroverken_doorspeakers_0",
-   "mesh": "mesh.145_rroverken_doorspeakers_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.145_rroverken_texbuttonsplas_0",
-   "mesh": "mesh.145_rroverken_texbuttonsplas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.145_rroverken_stitch_0",
-   "mesh": "mesh.145_rroverken_stitch_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.145_rroverken_intglan_0",
-   "mesh": "mesh.145_rroverken_intglan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.145_rroverken_intsvetzap_0",
-   "mesh": "mesh.145_rroverken_intsvetzap_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.145_rroverken_intplas1_0",
-   "mesh": "mesh.145_rroverken_intplas1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.146",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.146_rroverken_intglan_0",
-   "mesh": "mesh.146_rroverken_intglan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.147",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.147_rroverken_whiteglan_0",
-   "mesh": "mesh.147_rroverken_whiteglan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.148",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.148_rroverken_inserts1_0",
-   "mesh": "mesh.148_rroverken_inserts1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.149",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.149_rroverken_inserts_0",
-   "mesh": "mesh.149_rroverken_inserts_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.150",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.150_rroverken_paint_0",
-   "mesh": "mesh.150_rroverken_paint_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.151",
-   "mesh": null,
-   "children": 15
-  },
-  {
-   "name": "mesh.151_rroverken_texbuttons_0",
-   "mesh": "mesh.151_rroverken_texbuttons_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.151_rroverken_paint_0",
-   "mesh": "mesh.151_rroverken_paint_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.151_rroverken_glan_0",
-   "mesh": "mesh.151_rroverken_glan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.151_rroverken_rubber_0",
-   "mesh": "mesh.151_rroverken_rubber_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.151_rroverken_plas_0",
-   "mesh": "mesh.151_rroverken_plas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.151_rroverken_metaldark_0",
-   "mesh": "mesh.151_rroverken_metaldark_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.151_rroverken_intaluminum_0",
-   "mesh": "mesh.151_rroverken_intaluminum_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.151_rroverken_leather1_0",
-   "mesh": "mesh.151_rroverken_leather1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.151_rroverken_intplas_0",
-   "mesh": "mesh.151_rroverken_intplas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.151_rroverken_stitch_0",
-   "mesh": "mesh.151_rroverken_stitch_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.151_rroverken_doorspeakers_0",
-   "mesh": "mesh.151_rroverken_doorspeakers_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.151_rroverken_texbuttonsplas_0",
-   "mesh": "mesh.151_rroverken_texbuttonsplas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.151_rroverken_intglan_0",
-   "mesh": "mesh.151_rroverken_intglan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.151_rroverken_intsvetzap_0",
-   "mesh": "mesh.151_rroverken_intsvetzap_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.151_rroverken_intplas1_0",
-   "mesh": "mesh.151_rroverken_intplas1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.152",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.152_rroverken_intglan_0",
-   "mesh": "mesh.152_rroverken_intglan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.153",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.153_rroverken_whiteglan_0",
-   "mesh": "mesh.153_rroverken_whiteglan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.154",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.154_rroverken_inserts1_0",
-   "mesh": "mesh.154_rroverken_inserts1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.155",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.155_rroverken_inserts_0",
-   "mesh": "mesh.155_rroverken_inserts_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.156",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.156_rroverken_paint_0",
-   "mesh": "mesh.156_rroverken_paint_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.157",
+   "name": "model_2",
    "mesh": null,
    "children": 5
   },
   {
-   "name": "mesh.157_rroverken_intaluminum_0",
-   "mesh": "mesh.157_rroverken_intaluminum_0",
+   "name": "model_2_Material.010_0",
+   "mesh": "model_2_Material.010_0",
+   "mats": [
+    "Material.010"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.157_rroverken_intplas_0",
-   "mesh": "mesh.157_rroverken_intplas_0",
+   "name": "model_2_Material.010_0",
+   "mesh": "model_2_Material.010_0",
+   "mats": [
+    "Material.010"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.157_rroverken_texbuttonsplas_0",
-   "mesh": "mesh.157_rroverken_texbuttonsplas_0",
+   "name": "model_2_Material.010_0",
+   "mesh": "model_2_Material.010_0",
+   "mats": [
+    "Material.010"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.157_rroverken_texbuttons_0",
-   "mesh": "mesh.157_rroverken_texbuttons_0",
+   "name": "model_2_Material.010_0",
+   "mesh": "model_2_Material.010_0",
+   "mats": [
+    "Material.010"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.157_rroverken_intglan_0",
-   "mesh": "mesh.157_rroverken_intglan_0",
+   "name": "model_2_Material.010_0",
+   "mesh": "model_2_Material.010_0",
+   "mats": [
+    "Material.010"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.158",
+   "name": "model_3",
    "mesh": null,
    "children": 4
   },
   {
-   "name": "mesh.158_rroverken_intaluminum_0",
-   "mesh": "mesh.158_rroverken_intaluminum_0",
+   "name": "model_3_Material.003_0",
+   "mesh": "model_3_Material.003_0",
+   "mats": [
+    "Material.003"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.158_rroverken_intplas_0",
-   "mesh": "mesh.158_rroverken_intplas_0",
+   "name": "model_3_Material.003_0",
+   "mesh": "model_3_Material.003_0",
+   "mats": [
+    "Material.003"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.158_rroverken_texbuttonsplas_0",
-   "mesh": "mesh.158_rroverken_texbuttonsplas_0",
+   "name": "model_3_Material.003_0",
+   "mesh": "model_3_Material.003_0",
+   "mats": [
+    "Material.003"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.158_rroverken_intglan_0",
-   "mesh": "mesh.158_rroverken_intglan_0",
+   "name": "model_3_Material.003_0",
+   "mesh": "model_3_Material.003_0",
+   "mats": [
+    "Material.003"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.159",
+   "name": "model_4",
    "mesh": null,
    "children": 2
   },
   {
-   "name": "mesh.159_rroverken_glan_0",
-   "mesh": "mesh.159_rroverken_glan_0",
+   "name": "model_4__0",
+   "mesh": "model_4__0",
+   "mats": [
+    "model_4__0"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.159_rroverken_chrome_nic_0",
-   "mesh": "mesh.159_rroverken_chrome_nic_0",
+   "name": "model_4__0",
+   "mesh": "model_4__0",
+   "mats": [
+    "model_4__0"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.160",
+   "name": "model_5",
    "mesh": null,
-   "children": 2
+   "children": 3
   },
   {
-   "name": "mesh.160_rroverken_paint_0",
-   "mesh": "mesh.160_rroverken_paint_0",
+   "name": "model_5_Material.013_0",
+   "mesh": "model_5_Material.013_0",
+   "mats": [
+    "Material.013"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.160_rroverken_chrome_0",
-   "mesh": "mesh.160_rroverken_chrome_0",
+   "name": "model_5_Material.013_0",
+   "mesh": "model_5_Material.013_0",
+   "mats": [
+    "Material.013"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.161",
-   "mesh": null,
-   "children": 16
-  },
-  {
-   "name": "mesh.161_rroverken_doorspeakers_0",
-   "mesh": "mesh.161_rroverken_doorspeakers_0",
+   "name": "model_5_Material.013_0",
+   "mesh": "model_5_Material.013_0",
+   "mats": [
+    "Material.013"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.161_rroverken_paint_0",
-   "mesh": "mesh.161_rroverken_paint_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.161_rroverken_glan_0",
-   "mesh": "mesh.161_rroverken_glan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.161_rroverken_rubber_0",
-   "mesh": "mesh.161_rroverken_rubber_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.161_rroverken_plas_0",
-   "mesh": "mesh.161_rroverken_plas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.161_rroverken_intaluminum_0",
-   "mesh": "mesh.161_rroverken_intaluminum_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.161_rroverken_leather1_0",
-   "mesh": "mesh.161_rroverken_leather1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.161_rroverken_intplas_0",
-   "mesh": "mesh.161_rroverken_intplas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.161_rroverken_metaldark_0",
-   "mesh": "mesh.161_rroverken_metaldark_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.161_rroverken_stitch_0",
-   "mesh": "mesh.161_rroverken_stitch_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.161_rroverken_texbuttonsplas_0",
-   "mesh": "mesh.161_rroverken_texbuttonsplas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.161_rroverken_texbuttons_0",
-   "mesh": "mesh.161_rroverken_texbuttons_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.161_rroverken_texbuttons1_0",
-   "mesh": "mesh.161_rroverken_texbuttons1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.161_rroverken_intglan_0",
-   "mesh": "mesh.161_rroverken_intglan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.161_rroverken_intsvetzap_0",
-   "mesh": "mesh.161_rroverken_intsvetzap_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.161_rroverken_intplas1_0",
-   "mesh": "mesh.161_rroverken_intplas1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.162",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.162_rroverken_intglan_0",
-   "mesh": "mesh.162_rroverken_intglan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.163",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.163_rroverken_whiteglan_0",
-   "mesh": "mesh.163_rroverken_whiteglan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.164",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.164_rroverken_inserts1_0",
-   "mesh": "mesh.164_rroverken_inserts1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.165",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.165_rroverken_inserts_0",
-   "mesh": "mesh.165_rroverken_inserts_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.166",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.166_rroverken_paint_0",
-   "mesh": "mesh.166_rroverken_paint_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.167",
+   "name": "model_6",
    "mesh": null,
    "children": 4
   },
   {
-   "name": "mesh.167_rroverken_intaluminum_0",
-   "mesh": "mesh.167_rroverken_intaluminum_0",
+   "name": "model_6_Material.011_0",
+   "mesh": "model_6_Material.011_0",
+   "mats": [
+    "Material.011"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.167_rroverken_intplas_0",
-   "mesh": "mesh.167_rroverken_intplas_0",
+   "name": "model_6_Material.011_0",
+   "mesh": "model_6_Material.011_0",
+   "mats": [
+    "Material.011"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.167_rroverken_texbuttonsplas_0",
-   "mesh": "mesh.167_rroverken_texbuttonsplas_0",
+   "name": "model_6_Material.011_0",
+   "mesh": "model_6_Material.011_0",
+   "mats": [
+    "Material.011"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.167_rroverken_intglan_0",
-   "mesh": "mesh.167_rroverken_intglan_0",
+   "name": "model_6_Material.011_0",
+   "mesh": "model_6_Material.011_0",
+   "mats": [
+    "Material.011"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.168",
+   "name": "model_7",
    "mesh": null,
-   "children": 5
+   "children": 3
   },
   {
-   "name": "mesh.168_rroverken_intaluminum_0",
-   "mesh": "mesh.168_rroverken_intaluminum_0",
+   "name": "model_7_Material.007_0",
+   "mesh": "model_7_Material.007_0",
+   "mats": [
+    "Material.007"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.168_rroverken_intplas_0",
-   "mesh": "mesh.168_rroverken_intplas_0",
+   "name": "model_7_Material.007_0",
+   "mesh": "model_7_Material.007_0",
+   "mats": [
+    "Material.007"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.168_rroverken_texbuttonsplas_0",
-   "mesh": "mesh.168_rroverken_texbuttonsplas_0",
+   "name": "model_7_Material.007_0",
+   "mesh": "model_7_Material.007_0",
+   "mats": [
+    "Material.007"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.168_rroverken_texbuttons_0",
-   "mesh": "mesh.168_rroverken_texbuttons_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.168_rroverken_intglan_0",
-   "mesh": "mesh.168_rroverken_intglan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.169",
+   "name": "model_8",
    "mesh": null,
-   "children": 2
+   "children": 4
   },
   {
-   "name": "mesh.169_rroverken_glan_0",
-   "mesh": "mesh.169_rroverken_glan_0",
+   "name": "model_8_Material.006_0",
+   "mesh": "model_8_Material.006_0",
+   "mats": [
+    "Material.006"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.169_rroverken_chrome_nic_0",
-   "mesh": "mesh.169_rroverken_chrome_nic_0",
+   "name": "model_8_Material.006_0",
+   "mesh": "model_8_Material.006_0",
+   "mats": [
+    "Material.006"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.170",
-   "mesh": null,
-   "children": 2
-  },
-  {
-   "name": "mesh.170_rroverken_paint_0",
-   "mesh": "mesh.170_rroverken_paint_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.170_rroverken_chrome_0",
-   "mesh": "mesh.170_rroverken_chrome_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.171",
-   "mesh": null,
-   "children": 16
-  },
-  {
-   "name": "mesh.171_rroverken_doorspeakers_0",
-   "mesh": "mesh.171_rroverken_doorspeakers_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.171_rroverken_paint_0",
-   "mesh": "mesh.171_rroverken_paint_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.171_rroverken_glan_0",
-   "mesh": "mesh.171_rroverken_glan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.171_rroverken_rubber_0",
-   "mesh": "mesh.171_rroverken_rubber_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.171_rroverken_plas_0",
-   "mesh": "mesh.171_rroverken_plas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.171_rroverken_intaluminum_0",
-   "mesh": "mesh.171_rroverken_intaluminum_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.171_rroverken_leather1_0",
-   "mesh": "mesh.171_rroverken_leather1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.171_rroverken_intplas_0",
-   "mesh": "mesh.171_rroverken_intplas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.171_rroverken_metaldark_0",
-   "mesh": "mesh.171_rroverken_metaldark_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.171_rroverken_stitch_0",
-   "mesh": "mesh.171_rroverken_stitch_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.171_rroverken_texbuttonsplas_0",
-   "mesh": "mesh.171_rroverken_texbuttonsplas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.171_rroverken_texbuttons_0",
-   "mesh": "mesh.171_rroverken_texbuttons_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.171_rroverken_texbuttons1_0",
-   "mesh": "mesh.171_rroverken_texbuttons1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.171_rroverken_intglan_0",
-   "mesh": "mesh.171_rroverken_intglan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.171_rroverken_intsvetzap_0",
-   "mesh": "mesh.171_rroverken_intsvetzap_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.171_rroverken_intplas1_0",
-   "mesh": "mesh.171_rroverken_intplas1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.172",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.172_etk800_0",
-   "mesh": "mesh.172_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.173",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.173_etk800_0",
-   "mesh": "mesh.173_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.174",
-   "mesh": null,
-   "children": 11
-  },
-  {
-   "name": "mesh.174_running_0",
-   "mesh": "mesh.174_running_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.174_battery_0",
-   "mesh": "mesh.174_battery_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.174_checkengine_0",
-   "mesh": "mesh.174_checkengine_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.174_signal_L_0",
-   "mesh": "mesh.174_signal_L_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.174_signal_R_0",
-   "mesh": "mesh.174_signal_R_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.174_parkingbrake_0",
-   "mesh": "mesh.174_parkingbrake_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.174_esc_0",
-   "mesh": "mesh.174_esc_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.174_lowbeam_0",
-   "mesh": "mesh.174_lowbeam_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.174_abs_0",
-   "mesh": "mesh.174_abs_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.174_tcs_0",
-   "mesh": "mesh.174_tcs_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.174_foglight_0",
-   "mesh": "mesh.174_foglight_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.175",
-   "mesh": null,
-   "children": 11
-  },
-  {
-   "name": "mesh.175_running_0",
-   "mesh": "mesh.175_running_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.175_battery_0",
-   "mesh": "mesh.175_battery_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.175_checkengine_0",
-   "mesh": "mesh.175_checkengine_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.175_signal_L_0",
-   "mesh": "mesh.175_signal_L_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.175_signal_R_0",
-   "mesh": "mesh.175_signal_R_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.175_parkingbrake_0",
-   "mesh": "mesh.175_parkingbrake_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.175_esc_0",
-   "mesh": "mesh.175_esc_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.175_lowbeam_0",
-   "mesh": "mesh.175_lowbeam_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.175_abs_0",
-   "mesh": "mesh.175_abs_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.175_tcs_0",
-   "mesh": "mesh.175_tcs_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.175_foglight_0",
-   "mesh": "mesh.175_foglight_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.176",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.176_rroverken_inserts_0",
-   "mesh": "mesh.176_rroverken_inserts_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.177",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.177_rroverken_intglan_0",
-   "mesh": "mesh.177_rroverken_intglan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.178",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.178_rroverken_intglan_0",
-   "mesh": "mesh.178_rroverken_intglan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.179",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.179_rroverken_whiteglan_0",
-   "mesh": "mesh.179_rroverken_whiteglan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.180",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.180_rroverken_whiteglan_0",
-   "mesh": "mesh.180_rroverken_whiteglan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.181",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.181_rroverken_inserts1_0",
-   "mesh": "mesh.181_rroverken_inserts1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.182",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.182_rroverken_inserts1_0",
-   "mesh": "mesh.182_rroverken_inserts1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.183",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.183_rroverken_inserts_0",
-   "mesh": "mesh.183_rroverken_inserts_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.184",
-   "mesh": null,
-   "children": 14
-  },
-  {
-   "name": "mesh.184_rroverken_leather_0",
-   "mesh": "mesh.184_rroverken_leather_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.184_rroverken_intaluminum_0",
-   "mesh": "mesh.184_rroverken_intaluminum_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.184_rroverken_intsvet_0",
-   "mesh": "mesh.184_rroverken_intsvet_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.184_rroverken_intplas_0",
-   "mesh": "mesh.184_rroverken_intplas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.184_rroverken_stitch_0",
-   "mesh": "mesh.184_rroverken_stitch_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.184_rroverken_texbuttonsplas_0",
-   "mesh": "mesh.184_rroverken_texbuttonsplas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.184_rroverken_texbuttons_0",
-   "mesh": "mesh.184_rroverken_texbuttons_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.184_rroverken_bri_0",
-   "mesh": "mesh.184_rroverken_bri_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.184_rroverken_fullblack_0",
-   "mesh": "mesh.184_rroverken_fullblack_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.184_rroverken_texbuttons2_0",
-   "mesh": "mesh.184_rroverken_texbuttons2_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.184_rroverken_intglan_0",
-   "mesh": "mesh.184_rroverken_intglan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.184_rroverken_intsvetzap_0",
-   "mesh": "mesh.184_rroverken_intsvetzap_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.184_rroverken_leather1_0",
-   "mesh": "mesh.184_rroverken_leather1_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.184_rroverken_plas_0",
-   "mesh": "mesh.184_rroverken_plas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.185",
-   "mesh": null,
-   "children": 14
-  },
-  {
-   "name": "mesh.185_rroverken_leather_0",
-   "mesh": "mesh.185_rroverken_leather_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.185_rroverken_intaluminum_0",
-   "mesh": "mesh.185_rroverken_intaluminum_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.185_rroverken_intsvet_0",
-   "mesh": "mesh.185_rroverken_intsvet_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.185_rroverken_intplas_0",
-   "mesh": "mesh.185_rroverken_intplas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.185_rroverken_stitch_0",
-   "mesh": "mesh.185_rroverken_stitch_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.185_rroverken_texbuttonsplas_0",
-   "mesh": "mesh.185_rroverken_texbuttonsplas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.185_rroverken_texbuttons_0",
-   "mesh": "mesh.185_rroverken_texbuttons_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.185_rroverken_bri_0",
-   "mesh": "mesh.185_rroverken_bri_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.185_rroverken_fullblack_0",
-   "mesh": "mesh.185_rroverken_fullblack_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.185_rroverken_texbuttons2_0",
-   "mesh": "mesh.185_rroverken_texbuttons2_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.185_rroverken_intglan_0",
-   "mesh": "mesh.185_rroverken_intglan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.185_rroverken_intsvetzap_0",
-   "mesh": "mesh.185_rroverken_intsvetzap_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.185_rroverken_leather1_0",
-   "mesh": "mesh.185_rroverken_leather1_0",
+   "name": "model_8_Material.006_0",
+   "mesh": "model_8_Material.006_0",
+   "mats": [
+    "Material.006"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.185_rroverken_plas_0",
-   "mesh": "mesh.185_rroverken_plas_0",
+   "name": "model_8_Material.006_0",
+   "mesh": "model_8_Material.006_0",
+   "mats": [
+    "Material.006"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.186",
+   "name": "model_9",
    "mesh": null,
    "children": 2
   },
   {
-   "name": "mesh.186_rroverken_chromeb_0",
-   "mesh": "mesh.186_rroverken_chromeb_0",
+   "name": "model_9_Material.008_0",
+   "mesh": "model_9_Material.008_0",
+   "mats": [
+    "Material.008"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.186_rroverken_calip_0",
-   "mesh": "mesh.186_rroverken_calip_0",
+   "name": "model_9_Material.008_0",
+   "mesh": "model_9_Material.008_0",
+   "mats": [
+    "Material.008"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.187",
+   "name": "model_10",
+   "mesh": null,
+   "children": 2
+  },
+  {
+   "name": "model_10_Material.012_0",
+   "mesh": "model_10_Material.012_0",
+   "mats": [
+    "Material.012"
+   ],
+   "children": 0
+  },
+  {
+   "name": "model_10_Material.012_0",
+   "mesh": "model_10_Material.012_0",
+   "mats": [
+    "Material.012"
+   ],
+   "children": 0
+  },
+  {
+   "name": "model_11",
    "mesh": null,
    "children": 1
   },
   {
-   "name": "mesh.187_rroverken_calip_0",
-   "mesh": "mesh.187_rroverken_calip_0",
+   "name": "model_11_Material.017_0",
+   "mesh": "model_11_Material.017_0",
+   "mats": [
+    "Material.017"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.188",
+   "name": "model_12",
    "mesh": null,
    "children": 1
   },
   {
-   "name": "mesh.188_etk800_0",
-   "mesh": "mesh.188_etk800_0",
+   "name": "model_12_Material.009_0",
+   "mesh": "model_12_Material.009_0",
+   "mats": [
+    "Material.009"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.189",
+   "name": "model_13",
+   "mesh": null,
+   "children": 2
+  },
+  {
+   "name": "model_13_Material.004_0",
+   "mesh": "model_13_Material.004_0",
+   "mats": [
+    "Material.004"
+   ],
+   "children": 0
+  },
+  {
+   "name": "model_13_Material.004_0",
+   "mesh": "model_13_Material.004_0",
+   "mats": [
+    "Material.004"
+   ],
+   "children": 0
+  },
+  {
+   "name": "model_14",
+   "mesh": null,
+   "children": 2
+  },
+  {
+   "name": "model_14_Material.016_0",
+   "mesh": "model_14_Material.016_0",
+   "mats": [
+    "Material.016"
+   ],
+   "children": 0
+  },
+  {
+   "name": "model_14_Material.016_0",
+   "mesh": "model_14_Material.016_0",
+   "mats": [
+    "Material.016"
+   ],
+   "children": 0
+  },
+  {
+   "name": "model_15",
+   "mesh": null,
+   "children": 2
+  },
+  {
+   "name": "model_15_Material.016_0",
+   "mesh": "model_15_Material.016_0",
+   "mats": [
+    "Material.016"
+   ],
+   "children": 0
+  },
+  {
+   "name": "model_15_Material.016_0",
+   "mesh": "model_15_Material.016_0",
+   "mats": [
+    "Material.016"
+   ],
+   "children": 0
+  },
+  {
+   "name": "model_16",
+   "mesh": null,
+   "children": 2
+  },
+  {
+   "name": "model_16_Material.016_0",
+   "mesh": "model_16_Material.016_0",
+   "mats": [
+    "Material.016"
+   ],
+   "children": 0
+  },
+  {
+   "name": "model_16_Material.016_0",
+   "mesh": "model_16_Material.016_0",
+   "mats": [
+    "Material.016"
+   ],
+   "children": 0
+  },
+  {
+   "name": "model_17",
+   "mesh": null,
+   "children": 2
+  },
+  {
+   "name": "model_17_Material.016_0",
+   "mesh": "model_17_Material.016_0",
+   "mats": [
+    "Material.016"
+   ],
+   "children": 0
+  },
+  {
+   "name": "model_17_Material.016_0",
+   "mesh": "model_17_Material.016_0",
+   "mats": [
+    "Material.016"
+   ],
+   "children": 0
+  },
+  {
+   "name": "model_18",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "model_18_Material.018_0",
+   "mesh": "model_18_Material.018_0",
+   "mats": [
+    "Material.018"
+   ],
+   "children": 0
+  },
+  {
+   "name": "model_24",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "model_24_Material.019_0",
+   "mesh": "model_24_Material.019_0",
+   "mats": [
+    "Material.019"
+   ],
+   "children": 0
+  },
+  {
+   "name": "model_28",
+   "mesh": null,
+   "children": 8
+  },
+  {
+   "name": "model_28_Material.002_0",
+   "mesh": "model_28_Material.002_0",
+   "mats": [
+    "Material.002"
+   ],
+   "children": 0
+  },
+  {
+   "name": "model_28_Material.002_0",
+   "mesh": "model_28_Material.002_0",
+   "mats": [
+    "Material.002"
+   ],
+   "children": 0
+  },
+  {
+   "name": "model_28_Material.002_0",
+   "mesh": "model_28_Material.002_0",
+   "mats": [
+    "Material.002"
+   ],
+   "children": 0
+  },
+  {
+   "name": "model_28_Material.002_0",
+   "mesh": "model_28_Material.002_0",
+   "mats": [
+    "Material.002"
+   ],
+   "children": 0
+  },
+  {
+   "name": "model_28_Material.002_0",
+   "mesh": "model_28_Material.002_0",
+   "mats": [
+    "Material.002"
+   ],
+   "children": 0
+  },
+  {
+   "name": "model_28_Material.002_0",
+   "mesh": "model_28_Material.002_0",
+   "mats": [
+    "Material.002"
+   ],
+   "children": 0
+  },
+  {
+   "name": "model_28_Material.002_0",
+   "mesh": "model_28_Material.002_0",
+   "mats": [
+    "Material.002"
+   ],
+   "children": 0
+  },
+  {
+   "name": "model_28_Material.002_0",
+   "mesh": "model_28_Material.002_0",
+   "mats": [
+    "Material.002"
+   ],
+   "children": 0
+  },
+  {
+   "name": "model_32",
    "mesh": null,
    "children": 6
   },
   {
-   "name": "mesh.189_rroverken_glan_0",
-   "mesh": "mesh.189_rroverken_glan_0",
+   "name": "model_32_Material.001_0",
+   "mesh": "model_32_Material.001_0",
+   "mats": [
+    "Material.001"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.189_rroverken_plas_0",
-   "mesh": "mesh.189_rroverken_plas_0",
+   "name": "model_32_Material.001_0",
+   "mesh": "model_32_Material.001_0",
+   "mats": [
+    "Material.001"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.189_rroverken_metaldark_0",
-   "mesh": "mesh.189_rroverken_metaldark_0",
+   "name": "model_32_Material.001_0",
+   "mesh": "model_32_Material.001_0",
+   "mats": [
+    "Material.001"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.189_rroverken_headtailgls_0",
-   "mesh": "mesh.189_rroverken_headtailgls_0",
+   "name": "model_32_Material.001_0",
+   "mesh": "model_32_Material.001_0",
+   "mats": [
+    "Material.001"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.189_rroverken_bumprear_0",
-   "mesh": "mesh.189_rroverken_bumprear_0",
+   "name": "model_32_Material.001_0",
+   "mesh": "model_32_Material.001_0",
+   "mats": [
+    "Material.001"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.189_rroverken_bumprear_rev_0",
-   "mesh": "mesh.189_rroverken_bumprear_rev_0",
+   "name": "model_32_Material.001_0",
+   "mesh": "model_32_Material.001_0",
+   "mats": [
+    "Material.001"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.190",
+   "name": "model_33",
    "mesh": null,
    "children": 1
   },
   {
-   "name": "mesh.190_etk800_extra_0",
-   "mesh": "mesh.190_etk800_extra_0",
+   "name": "model_33_Material.020_0",
+   "mesh": "model_33_Material.020_0",
+   "mats": [
+    "Material.020"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.191",
+   "name": "model_1.001",
    "mesh": null,
    "children": 4
   },
   {
-   "name": "mesh.191_rroverken_plas_0",
-   "mesh": "mesh.191_rroverken_plas_0",
+   "name": "model_1.001_Material.014_0",
+   "mesh": "model_1.001_Material.014_0",
+   "mats": [
+    "Material.014"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.191_rroverken_chrome_0",
-   "mesh": "mesh.191_rroverken_chrome_0",
+   "name": "model_1.001_Material.014_0",
+   "mesh": "model_1.001_Material.014_0",
+   "mats": [
+    "Material.014"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.191_rroverken_glan_0",
-   "mesh": "mesh.191_rroverken_glan_0",
+   "name": "model_1.001_Material.014_0",
+   "mesh": "model_1.001_Material.014_0",
+   "mats": [
+    "Material.014"
+   ],
    "children": 0
   },
   {
-   "name": "mesh.191_rroverken_paint_0",
-   "mesh": "mesh.191_rroverken_paint_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.192",
-   "mesh": null,
-   "children": 7
-  },
-  {
-   "name": "mesh.192_rroverken_paint_0",
-   "mesh": "mesh.192_rroverken_paint_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.192_rroverken_glan_0",
-   "mesh": "mesh.192_rroverken_glan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.192_rroverken_plas_0",
-   "mesh": "mesh.192_rroverken_plas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.192_rroverken_chromeb_0",
-   "mesh": "mesh.192_rroverken_chromeb_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.192_rroverken_exteriortex_0",
-   "mesh": "mesh.192_rroverken_exteriortex_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.192_rroverken_chrome_0",
-   "mesh": "mesh.192_rroverken_chrome_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.192_rroverken_chrome_nic_0",
-   "mesh": "mesh.192_rroverken_chrome_nic_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.193",
-   "mesh": null,
-   "children": 2
-  },
-  {
-   "name": "mesh.193_rroverken_intaluminum_0",
-   "mesh": "mesh.193_rroverken_intaluminum_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.193_rroverken_rubber_0",
-   "mesh": "mesh.193_rroverken_rubber_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.194",
-   "mesh": null,
-   "children": 2
-  },
-  {
-   "name": "mesh.194_rroverken_intaluminum_0",
-   "mesh": "mesh.194_rroverken_intaluminum_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.194_rroverken_rubber_0",
-   "mesh": "mesh.194_rroverken_rubber_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.195",
-   "mesh": null,
-   "children": 1
-  },
-  {
-   "name": "mesh.195_rroverken_brembo_0",
-   "mesh": "mesh.195_rroverken_brembo_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.196",
-   "mesh": null,
-   "children": 2
-  },
-  {
-   "name": "mesh.196_etk800_0",
-   "mesh": "mesh.196_etk800_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.196_rroverken_plas_0",
-   "mesh": "mesh.196_rroverken_plas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.197",
-   "mesh": null,
-   "children": 10
-  },
-  {
-   "name": "mesh.197_rroverken_paint_0",
-   "mesh": "mesh.197_rroverken_paint_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.197_rroverken_glan_0",
-   "mesh": "mesh.197_rroverken_glan_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.197_rroverken_plas_0",
-   "mesh": "mesh.197_rroverken_plas_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.197_rroverken_metaldark_0",
-   "mesh": "mesh.197_rroverken_metaldark_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.197_rroverken_rubber_0",
-   "mesh": "mesh.197_rroverken_rubber_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.197_rroverken_chrome_0",
-   "mesh": "mesh.197_rroverken_chrome_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.197_rroverken_engine_0",
-   "mesh": "mesh.197_rroverken_engine_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.197_rroverken_engine_0",
-   "mesh": "mesh.197_rroverken_engine_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.197_rroverken_exteriortex_0",
-   "mesh": "mesh.197_rroverken_exteriortex_0",
-   "children": 0
-  },
-  {
-   "name": "mesh.197_rroverken_fullblack_0",
-   "mesh": "mesh.197_rroverken_fullblack_0",
+   "name": "model_1.001_Material.014_0",
+   "mesh": "model_1.001_Material.014_0",
+   "mats": [
+    "Material.014"
+   ],
    "children": 0
   }
  ]

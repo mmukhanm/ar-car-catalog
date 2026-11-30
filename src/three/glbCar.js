@@ -79,7 +79,7 @@ const pip = (x, y, poly) => {
  *  parts: { doorFL: [имена узлов], ... } — если детали уже отдельные узлы в модели.
  */
 export async function loadGlbCar(car, cfg, onProgress) {
-  const gltf = await new Promise((res, rej) => loader.load(cfg.file, res, (e) => e.total && onProgress?.(e.loaded / e.total), rej));
+  const gltf = await new Promise((res, rej) => loader.load(cfg.file + (cfg.v ? `?v=${cfg.v}` : ''), res, (e) => e.total && onProgress?.(e.loaded / e.total), rej));
   const src = gltf.scene;
   // лишние объекты (подставки, фон, дубли)
   if (cfg.drop?.length) {

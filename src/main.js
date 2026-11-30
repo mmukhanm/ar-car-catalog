@@ -48,7 +48,7 @@ async function renderThumb(car, el) {
 
 let creditsP = null;
 export function loadCredits() {
-  creditsP ??= fetch('./photos/credits.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
+  creditsP ??= fetch(`./photos/credits.json?v=${__BUILD__}`).then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
   return creditsP;
 }
 
@@ -64,9 +64,9 @@ async function ensureStage() {
 }
 
 let modelIndexP = null;
-const modelIndex = () => (modelIndexP ??= fetch('./models/index.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({})));
+const modelIndex = () => (modelIndexP ??= fetch(`./models/index.json?v=${__BUILD__}`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : {})).catch(() => ({})));
 let modelCreditsP = null;
-const modelCredits = () => (modelCreditsP ??= fetch('./models/credits.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({})));
+const modelCredits = () => (modelCreditsP ??= fetch(`./models/credits.json?v=${__BUILD__}`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : {})).catch(() => ({})));
 
 // Реальная GLB-модель, если она есть, иначе — процедурная
 function getModel(id) {
@@ -379,7 +379,14 @@ if (startId) {
 } else setScreen('catalog');
 
 if ('serviceWorker' in navigator && import.meta.env.PROD && location.protocol === 'https:') {
-  navigator.serviceWorker.register('./sw.js').catch(() => {});
+  // При обновлении сайта новый service worker сразу берёт управление — перезагружаем страницу один раз,
+  // чтобы на телефоне не оставались старые файлы из кэша
+  const hadController = !!navigator.serviceWorker.controller;
+  let reloaded = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (hadController && !reloaded) { reloaded = true; location.reload(); }
+  });
+  navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' }).then((r) => r.update()).catch(() => {});
 }
 
 // Для скрипта экспорта постера (headless Chrome)

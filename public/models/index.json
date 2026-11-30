@@ -1,6 +1,7 @@
 {
  "elantra": {
   "file": "models/elantra.glb",
+  "v": "fe9882-1",
   "rotY": 0,
   "paint": [
    "HHyundai_ElantraNRewardRecycled_2022Paint_Material1"
@@ -105,6 +106,7 @@
  },
  "sonata": {
   "file": "models/sonata.glb",
+  "v": "e61e68-1",
   "rotY": 180,
   "mats": {
    "Material_2125738062": "paint",
@@ -226,6 +228,7 @@
  },
  "k5": {
   "file": "models/k5.glb",
+  "v": "1fa025-1",
   "rotY": 180,
   "parts": {
    "doorFL": "^door_dside_f",
@@ -239,6 +242,7 @@
  },
  "camry": {
   "file": "models/camry.glb",
+  "v": "98c70e-1",
   "rotY": 180,
   "paint": [
    "BODY.001"
@@ -356,6 +360,7 @@
  },
  "mufasa": {
   "file": "models/mufasa.glb",
+  "v": "fb43aa-1",
   "rotY": 0,
   "paint": [
    "CQ_Material"
@@ -469,6 +474,7 @@
  },
  "tucson": {
   "file": "models/tucson.glb",
+  "v": "d47560-1",
   "rotY": 0,
   "paint": [
    "tucsonMI_1402060001_008"
@@ -494,6 +500,7 @@
  },
  "sportage": {
   "file": "models/sportage.glb",
+  "v": "87c656-1",
   "rotY": 0,
   "drop": [
    "Object_119",
@@ -625,6 +632,7 @@
  },
  "seltos": {
   "file": "models/seltos.glb",
+  "v": "00288c-1",
   "rotY": 0,
   "cut": {
    "doorF": [
@@ -727,6 +735,7 @@
  },
  "prado": {
   "file": "models/prado.glb",
+  "v": "d314eb-1",
   "rotY": 0,
   "renormal": [
    "WorldGridMaterial.045",
@@ -836,6 +845,7 @@
  },
  "lx600": {
   "file": "models/lx600.glb",
+  "v": "378068-1",
   "rotY": 0,
   "cut": {
    "doorF": [
@@ -942,6 +952,7 @@
  },
  "rangerover": {
   "file": "models/rangerover.glb",
+  "v": "69710b-2",
   "rotY": 0,
   "reweld": true,
   "paint": [

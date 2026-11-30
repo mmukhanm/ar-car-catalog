@@ -204,7 +204,7 @@ export class Stage {
   }
 
   _frame() {
-    const dt = Math.min(this.clock.getDelta(), 0.1);
+    const dt = Math.min(this.clock.getDelta(), 0.25); // на медленных телефонах анимация не должна «залипать»
     holoUniforms.uTime.value += dt;
     this.model?.update(dt);
     if (this.base) this.base.userData.update(dt);

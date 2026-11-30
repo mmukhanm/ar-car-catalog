@@ -72,7 +72,7 @@ function writeIndex() {
   for (const [id, c] of Object.entries(cfg)) {
     if (!fs.existsSync(`public/models/${id}.glb`)) continue;
     const { uid, rev, note, ...rest } = c;
-    idx[id] = { file: `models/${id}.glb`, rotY: 0, ...rest };
+    idx[id] = { file: `models/${id}.glb`, v: (credits[id]?.uid || '').slice(0, 6) + '-' + (credits[id]?.rev || 0), rotY: 0, ...rest };
     if (credits[id] && note) credits[id].note = note;
   }
   fs.writeFileSync('public/models/index.json', JSON.stringify(idx, null, 1));

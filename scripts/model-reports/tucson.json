@@ -1,0 +1,1750 @@
+{
+ "tris": 406226,
+ "nodes": [
+  {
+   "name": "Sketchfab_model",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "root",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "GLTF_SceneRootNode",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Sketchfab_model_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "FIANL_MODEL_25H.fbx_1",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "RootNode_2",
+   "mesh": null,
+   "children": 93
+  },
+  {
+   "name": "tucson:SK_Body_Bones_101_001_SK_Body_Bones_101_MI_Exhaust1_3",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Body_Bones_101_001_SK_Body_Bones_101_MI_Exhaust1_tucson:MI_Cabin1_0_4",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_8",
+   "mesh": "Object_0",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Body_Bones_101_001_SK_Body_Bones_101_MI_Exhaust2_5",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Body_Bones_101_001_SK_Body_Bones_101_MI_Exhaust2_stitch_0_6",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_11",
+   "mesh": "Object_1",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Body_Bones_101_001_SK_Body_Bones_101_MI_Exhaust3_7",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Body_Bones_101_001_SK_Body_Bones_101_MI_Exhaust3_tucson:MI_Cabin_Leather_C1_0_8",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_14",
+   "mesh": "Object_2",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Body_Bones_101_001_SK_Body_Bones_101_MI_Exhaust4_9",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Body_Bones_101_001_SK_Body_Bones_101_MI_Exhaust4_tucson:MI_Cabin_A1_0_10",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_17",
+   "mesh": "Object_3",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_BL_101_001_SK_Door_BL_101_MI_1402060001_11",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_BL_101_001_SK_Door_BL_101_MI_1402060001_tucson:MI_1402060001_008_0_12",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_20",
+   "mesh": "Object_4",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_BL_101_001_SK_Door_BL_101_MI_1402060003_13",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_BL_101_001_SK_Door_BL_101_MI_1402060003_interior_color_0_14",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_23",
+   "mesh": "Object_5",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_BL_101_001_SK_Door_BL_101_MI_1402060004_15",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_BL_101_001_SK_Door_BL_101_MI_1402060004_stitch_0_16",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_26",
+   "mesh": "Object_6",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_BL_101_001_SK_Door_BL_101_MI_1402060005_17",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_BL_101_001_SK_Door_BL_101_MI_1402060005_tucson:MI_Cabin1_0_18",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_29",
+   "mesh": "Object_7",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_BL_101_001_SK_Door_BL_101_MI_1402060006_19",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_BL_101_001_SK_Door_BL_101_MI_1402060006_tucson:MI_Cabin_Grid_A1_0_20",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_32",
+   "mesh": "Object_8",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_BL_101_001_SK_Door_BL_101_MI_1402060008_21",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_BL_101_001_SK_Door_BL_101_MI_1402060008_tucson:MI_Cabin_Leather_D1_0_22",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_35",
+   "mesh": "Object_9",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_BR_101_001_SK_Door_BR_101_MI_Exhaust_003_23",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_BR_101_001_SK_Door_BR_101_MI_Exhaust_003_tucson:MI_1402060001_008_0_24",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_38",
+   "mesh": "Object_10",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_BR_101_001_SK_Door_BR_101_MI_Exhaust_004_25",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_BR_101_001_SK_Door_BR_101_MI_Exhaust_004_interior_color_0_26",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_41",
+   "mesh": "Object_11",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_BR_101_001_SK_Door_BR_101_MI_Exhaust_005_27",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_BR_101_001_SK_Door_BR_101_MI_Exhaust_005_stitch_0_28",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_44",
+   "mesh": "Object_12",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_BR_101_001_SK_Door_BR_101_MI_Exhaust_006_29",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_BR_101_001_SK_Door_BR_101_MI_Exhaust_006_tucson:MI_Cabin1_0_30",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_47",
+   "mesh": "Object_13",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_BR_101_001_SK_Door_BR_101_MI_Exhaust_007_31",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_BR_101_001_SK_Door_BR_101_MI_Exhaust_007_tucson:MI_Cabin_Grid_A1_0_32",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_50",
+   "mesh": "Object_14",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_BR_101_001_SK_Door_BR_101_MI_Exhaust_010_33",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_BR_101_001_SK_Door_BR_101_MI_Exhaust_010_tucson:MI_Cabin_Leather_D1_0_34",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_53",
+   "mesh": "Object_15",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_FL_101_001_SK_Door_FL_101_MI_Cabin_Leather_A_003_35",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_FL_101_001_SK_Door_FL_101_MI_Cabin_Leather_A_003_stitch_0_36",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_56",
+   "mesh": "Object_16",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_FL_101_001_SK_Door_FL_101_MI_Cabin_Leather_A_004_37",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_FL_101_001_SK_Door_FL_101_MI_Cabin_Leather_A_004_tucson:MI_Cabin1_0_38",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_59",
+   "mesh": "Object_17",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_FL_101_001_SK_Door_FL_101_MI_Cabin_Leather_A_005_39",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_FL_101_001_SK_Door_FL_101_MI_Cabin_Leather_A_005_tucson:MI_1402060001_008_0_40",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_62",
+   "mesh": "Object_18",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_FL_101_001_SK_Door_FL_101_MI_Cabin_Leather_A_007_41",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_FL_101_001_SK_Door_FL_101_MI_Cabin_Leather_A_007_interior_color_0_42",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_65",
+   "mesh": "Object_19",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_FL_101_001_SK_Door_FL_101_MI_Cabin_Leather_A_008_43",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_FL_101_001_SK_Door_FL_101_MI_Cabin_Leather_A_008_tucson:MI_Cabin_Grid_A1_0_44",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_68",
+   "mesh": "Object_20",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_FL_101_001_SK_Door_FL_101_MI_Cabin_Leather_A_009_45",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_FL_101_001_SK_Door_FL_101_MI_Cabin_Leather_A_009_tucson:MI_Cabin_A1_0_46",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_71",
+   "mesh": "Object_21",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_FL_101_001_SK_Door_FL_101_MI_Cabin_Leather_A_012_47",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_FL_101_001_SK_Door_FL_101_MI_Cabin_Leather_A_012_tucson:MI_Cabin_Leather_D1_0_48",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_74",
+   "mesh": "Object_22",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_FR_101_001_SK_Door_FR_101_MI_Exhaust_005_49",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_FR_101_001_SK_Door_FR_101_MI_Exhaust_005_tucson:MI_1402060001_008_0_50",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_77",
+   "mesh": "Object_23",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_FR_101_001_SK_Door_FR_101_MI_Exhaust_006_51",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_FR_101_001_SK_Door_FR_101_MI_Exhaust_006_stitch_0_52",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_80",
+   "mesh": "Object_24",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_FR_101_001_SK_Door_FR_101_MI_Exhaust_007_53",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_FR_101_001_SK_Door_FR_101_MI_Exhaust_007_tucson:MI_Cabin_A1_0_54",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_83",
+   "mesh": "Object_25",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_FR_101_001_SK_Door_FR_101_MI_Exhaust_008_55",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_FR_101_001_SK_Door_FR_101_MI_Exhaust_008_interior_color_0_56",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_86",
+   "mesh": "Object_26",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_FR_101_001_SK_Door_FR_101_MI_Exhaust_009_57",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_FR_101_001_SK_Door_FR_101_MI_Exhaust_009_tucson:MI_Cabin_Grid_A1_0_58",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_89",
+   "mesh": "Object_27",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_FR_101_001_SK_Door_FR_101_MI_Exhaust_012_59",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_FR_101_001_SK_Door_FR_101_MI_Exhaust_012_tucson:MI_Cabin_Leather_D1_0_60",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_92",
+   "mesh": "Object_28",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Hood_101_001_SK_Hood_101_MI_1402060001_004_61",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Hood_101_001_SK_Hood_101_MI_1402060001_004_tucson:MI_1402060001_008_0_62",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_95",
+   "mesh": "Object_29",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Hood_101_001_SK_Hood_101_MI_1402060001_005_63",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Hood_101_001_SK_Hood_101_MI_1402060001_005_tucson:MI_Engine_Plastic_A1_0_64",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_98",
+   "mesh": "Object_30",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Trunk_101_001_SK_Trunk_101_MI_Cabin_005_65",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Trunk_101_001_SK_Trunk_101_MI_Cabin_005_tucson:MI_Glass1_0_66",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_101",
+   "mesh": "Object_31",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Trunk_101_001_SK_Trunk_101_MI_Cabin_006_67",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Trunk_101_001_SK_Trunk_101_MI_Cabin_006_tucson:MI_Glass1_0_68",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_104",
+   "mesh": "Object_32",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Trunk_101_001_SK_Trunk_101_MI_Cabin_007_69",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Trunk_101_001_SK_Trunk_101_MI_Cabin_007_red_glass_0_70",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_107",
+   "mesh": "Object_33",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Trunk_101_001_SK_Trunk_101_MI_Cabin_009_71",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Trunk_101_001_SK_Trunk_101_MI_Cabin_009_tucson:MI_1402060001_008_0_72",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_110",
+   "mesh": "Object_34",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Trunk_101_001_SK_Trunk_101_MI_Cabin_010_73",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Trunk_101_001_SK_Trunk_101_MI_Cabin_010_tucson:MI_Light1_0_74",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_113",
+   "mesh": "Object_35",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Body_101_SM_Body_101_MI_Cabin_Plastic_A_75",
+   "mesh": null,
+   "children": 17
+  },
+  {
+   "name": "tucson:SM_Body_101_SM_Body_101_MI_Cabin_Plastic_A_tucson:MI_Cabin_Plastic_A1_0_76",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_116",
+   "mesh": "Object_36",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Body_101_SM_Body_101_MI_Cabin_Plastic_A_tucson:MI_Dashboard1_0_77",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_118",
+   "mesh": "Object_37",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Body_101_SM_Body_101_MI_Cabin_Plastic_A_seats_0_78",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_120",
+   "mesh": "Object_38",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Body_101_SM_Body_101_MI_Cabin_Plastic_A_phong3_0_79",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_122",
+   "mesh": "Object_39",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Body_101_SM_Body_101_MI_Cabin_Plastic_A_tucson:MI_Exhaust1_0_80",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_124",
+   "mesh": "Object_40",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Body_101_SM_Body_101_MI_Cabin_Plastic_A_tucson:MI_1402060001_008_0_81",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_126",
+   "mesh": "Object_41",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Body_101_SM_Body_101_MI_Cabin_Plastic_A_tucson:MI_Cabin_Cloth_A1_0_82",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_128",
+   "mesh": "Object_42",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Body_101_SM_Body_101_MI_Cabin_Plastic_A_tucson:MI_Cabin_Carpet_A1_0_83",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_130",
+   "mesh": "Object_43",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Body_101_SM_Body_101_MI_Cabin_Plastic_A_tucson:MI_Cabin_Leather_A1_0_84",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_132",
+   "mesh": "Object_44",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Body_101_SM_Body_101_MI_Cabin_Plastic_A_stitch_0_85",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_134",
+   "mesh": "Object_45",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Body_101_SM_Body_101_MI_Cabin_Plastic_A_tucson:MI_Cabin1_0_86",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_136",
+   "mesh": "Object_46",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Body_101_SM_Body_101_MI_Cabin_Plastic_A_tucson:MI_Cabin_A1_0_87",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_138",
+   "mesh": "Object_47",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Body_101_SM_Body_101_MI_Cabin_Plastic_A_interior_color_0_88",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_140",
+   "mesh": "Object_48",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Body_101_SM_Body_101_MI_Cabin_Plastic_A_tucson:MI_Cabin_Grid_A1_0_89",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_142",
+   "mesh": "Object_49",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Body_101_SM_Body_101_MI_Cabin_Plastic_A_tucson:MI_Mirror_002_0_90",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_144",
+   "mesh": "Object_50",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Body_101_SM_Body_101_MI_Cabin_Plastic_A_tucson:MI_Suspension1_0_91",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_146",
+   "mesh": "Object_51",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Body_101_SM_Body_101_MI_Cabin_Plastic_A_tucson:MI_Glass1_0_92",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_148",
+   "mesh": "Object_52",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Bumper_B_101_SM_Bumper_B_101_MI_Exhaust_009_93",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SM_Bumper_B_101_SM_Bumper_B_101_MI_Exhaust_009_tucson:MI_Exhaust1_0_94",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_151",
+   "mesh": "Object_53",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Bumper_B_101_SM_Bumper_B_101_MI_Exhaust_010_95",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SM_Bumper_B_101_SM_Bumper_B_101_MI_Exhaust_010_tucson:MI_Light1_0_96",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_154",
+   "mesh": "Object_54",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Bumper_B_101_SM_Bumper_B_101_MI_Exhaust_011_97",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SM_Bumper_B_101_SM_Bumper_B_101_MI_Exhaust_011_tucson:MI_Glass_Light1_0_98",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_157",
+   "mesh": "Object_55",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Bumper_F_101_SM_Bumper_F_101_MI_Exhaust_010_99",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SM_Bumper_F_101_SM_Bumper_F_101_MI_Exhaust_010_tucson:MI_Exhaust1_0_100",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_160",
+   "mesh": "Object_56",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Bumper_F_101_SM_Bumper_F_101_MI_Exhaust_011_101",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SM_Bumper_F_101_SM_Bumper_F_101_MI_Exhaust_011_tucson:MI_1402060001_008_0_102",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_163",
+   "mesh": "Object_57",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Engine_101_SM_Engine_101_MI_Engine_103",
+   "mesh": null,
+   "children": 5
+  },
+  {
+   "name": "tucson:SM_Engine_101_SM_Engine_101_MI_Engine_tucson:MI_Engine1_0_104",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_166",
+   "mesh": "Object_58",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Engine_101_SM_Engine_101_MI_Engine_tucson:MI_Engine_Plastic_A1_0_105",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_168",
+   "mesh": "Object_59",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Engine_101_SM_Engine_101_MI_Engine_tucson:MI_1402060001_008_0_106",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_170",
+   "mesh": "Object_60",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Engine_101_SM_Engine_101_MI_Engine_tucson:MI_Engine_Cloth_A1_0_107",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_172",
+   "mesh": "Object_61",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Engine_101_SM_Engine_101_MI_Engine_tucson:MI_Engine_A1_0_108",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_174",
+   "mesh": "Object_62",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Fender_B_101_SM_Fender_B_101_MI_Light_002_109",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SM_Fender_B_101_SM_Fender_B_101_MI_Light_002_tucson:MI_Light1_0_110",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_177",
+   "mesh": "Object_63",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Fender_B_101_SM_Fender_B_101_MI_Light_003_111",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SM_Fender_B_101_SM_Fender_B_101_MI_Light_003_tucson:MI_1402060001_008_0_112",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_180",
+   "mesh": "Object_64",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Fender_B_101_SM_Fender_B_101_MI_Light_004_113",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SM_Fender_B_101_SM_Fender_B_101_MI_Light_004_tucson:MI_Exhaust1_0_114",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_183",
+   "mesh": "Object_65",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Fender_B_101_SM_Fender_B_101_MI_Light_005_115",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SM_Fender_B_101_SM_Fender_B_101_MI_Light_005_red_glass_0_116",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_186",
+   "mesh": "Object_66",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Fender_F_101_SM_Fender_F_101_MI_Exhaust_012_117",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SM_Fender_F_101_SM_Fender_F_101_MI_Exhaust_012_tucson:MI_Exhaust1_0_118",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_189",
+   "mesh": "Object_67",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Fender_F_101_SM_Fender_F_101_MI_Exhaust_013_119",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SM_Fender_F_101_SM_Fender_F_101_MI_Exhaust_013_tucson:MI_1402060001_008_0_120",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_192",
+   "mesh": "Object_68",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Fender_F_101_SM_Fender_F_101_MI_Exhaust_014_121",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SM_Fender_F_101_SM_Fender_F_101_MI_Exhaust_014_tucson:MI_Light1_0_122",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_195",
+   "mesh": "Object_69",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Fender_F_101_SM_Fender_F_101_MI_Exhaust_015_123",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SM_Fender_F_101_SM_Fender_F_101_MI_Exhaust_015_oraange_glass_0_124",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_198",
+   "mesh": "Object_70",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Light_B_101_SM_Light_B_101_MI_Glass_Light_004_125",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SM_Light_B_101_SM_Light_B_101_MI_Glass_Light_004_red_glass_0_126",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_201",
+   "mesh": "Object_71",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Light_B_101_SM_Light_B_101_MI_Glass_Light_005_127",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SM_Light_B_101_SM_Light_B_101_MI_Glass_Light_005_tucson:MI_Light1_0_128",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_204",
+   "mesh": "Object_72",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Light_F_101_SM_Light_F_101_MI_Light_005_129",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SM_Light_F_101_SM_Light_F_101_MI_Light_005_tucson:MI_Light1_0_130",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_207",
+   "mesh": "Object_73",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Light_F_101_SM_Light_F_101_MI_Light_006_131",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SM_Light_F_101_SM_Light_F_101_MI_Light_006_tucson:MI_Glass_Light1_0_132",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_210",
+   "mesh": "Object_74",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Roof_101_SM_Roof_101_MI_1402060001_012_133",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SM_Roof_101_SM_Roof_101_MI_1402060001_012_tucson:MI_1402060001_008_0_134",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_213",
+   "mesh": "Object_75",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Roof_101_SM_Roof_101_MI_1402060001_013_135",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SM_Roof_101_SM_Roof_101_MI_1402060001_013_tucson:MI_Exhaust1_0_136",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_216",
+   "mesh": "Object_76",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Roof_101_SM_Roof_101_MI_1402060001_014_137",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SM_Roof_101_SM_Roof_101_MI_1402060001_014_tucson:MI_Glass_012_0_138",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_219",
+   "mesh": "Object_77",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_Roof_101_SM_Roof_101_MI_1402060001_015_139",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SM_Roof_101_SM_Roof_101_MI_1402060001_015_tucson:MI_Glass_012_0_140",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_222",
+   "mesh": "Object_78",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_SideMirror_L_101_SM_SideMirror_L_101_MI_Light_006_141",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SM_SideMirror_L_101_SM_SideMirror_L_101_MI_Light_006_tucson:MI_Light1_0_142",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_225",
+   "mesh": "Object_79",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_SideMirror_L_101_SM_SideMirror_L_101_MI_Light_007_143",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SM_SideMirror_L_101_SM_SideMirror_L_101_MI_Light_007_tucson:MI_1402060001_008_0_144",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_228",
+   "mesh": "Object_80",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_SideMirror_L_101_SM_SideMirror_L_101_MI_Light_008_145",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SM_SideMirror_L_101_SM_SideMirror_L_101_MI_Light_008_tucson:MI_Exhaust1_0_146",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_231",
+   "mesh": "Object_81",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_SideMirror_L_101_SM_SideMirror_L_101_MI_Light_009_147",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SM_SideMirror_L_101_SM_SideMirror_L_101_MI_Light_009_tucson:MI_Glass_Light1_0_148",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_234",
+   "mesh": "Object_82",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_SideMirror_L_101_SM_SideMirror_L_101_MI_Light_010_149",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SM_SideMirror_L_101_SM_SideMirror_L_101_MI_Light_010_tucson:MI_Mirror_002_0_150",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_237",
+   "mesh": "Object_83",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_SideMirror_R_101_SM_SideMirror_R_101_MI_Glass_Light_007_151",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SM_SideMirror_R_101_SM_SideMirror_R_101_MI_Glass_Light_007_tucson:MI_Glass_Light1_0_152",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_240",
+   "mesh": "Object_84",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_SideMirror_R_101_SM_SideMirror_R_101_MI_Glass_Light_008_153",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SM_SideMirror_R_101_SM_SideMirror_R_101_MI_Glass_Light_008_tucson:MI_1402060001_008_0_154",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_243",
+   "mesh": "Object_85",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_SideMirror_R_101_SM_SideMirror_R_101_MI_Glass_Light_009_155",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SM_SideMirror_R_101_SM_SideMirror_R_101_MI_Glass_Light_009_tucson:MI_Exhaust1_0_156",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_246",
+   "mesh": "Object_86",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_SideMirror_R_101_SM_SideMirror_R_101_MI_Glass_Light_010_157",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SM_SideMirror_R_101_SM_SideMirror_R_101_MI_Glass_Light_010_tucson:MI_Mirror_002_0_158",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_249",
+   "mesh": "Object_87",
+   "children": 0
+  },
+  {
+   "name": "tucson:SM_SideMirror_R_101_SM_SideMirror_R_101_MI_Glass_Light_011_159",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SM_SideMirror_R_101_SM_SideMirror_R_101_MI_Glass_Light_011_tucson:MI_Light1_0_160",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_252",
+   "mesh": "Object_88",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Body_Bones_101_001_SK_Body_Bones_101_MI_Exhaust5_161",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Body_Bones_101_001_SK_Body_Bones_101_MI_Exhaust5_tucson:MI_Exhaust1_0_162",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_255",
+   "mesh": "Object_89",
+   "children": 0
+  },
+  {
+   "name": "tucson:Ani_Wheel_Caliper_FL9_163",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:Ani_Wheel_Caliper_FL9_tucson:MI_ChangeA_Brake1_0_164",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_258",
+   "mesh": "Object_90",
+   "children": 0
+  },
+  {
+   "name": "tucson:Ani_Wheel_Caliper_FR10_165",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:Ani_Wheel_Caliper_FR10_tucson:MI_ChangeA_Brake1_0_166",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_261",
+   "mesh": "Object_91",
+   "children": 0
+  },
+  {
+   "name": "tucson:Ani_Wheel_Caliper_BL9_167",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:Ani_Wheel_Caliper_BL9_tucson:MI_ChangeA_Brake1_0_168",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_264",
+   "mesh": "Object_92",
+   "children": 0
+  },
+  {
+   "name": "tucson:Ani_Wheel_Caliper_BR8_______169",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:Ani_Wheel_Caliper_BR8_______tucson:MI_ChangeA_Brake1_0_170",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_267",
+   "mesh": "Object_93",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Brake_101_001_SK_Brake_101_MI_ChangeA_Brake1_171",
+   "mesh": null,
+   "children": 4
+  },
+  {
+   "name": "tucson:SK_Brake_101_001_SK_Brake_101_MI_ChangeA_Brake1_tucson:MI_ChangeA_Brake1_0_172",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_270",
+   "mesh": "Object_94",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Brake_101_001_SK_Brake_101_MI_ChangeA_Brake1_rim_C1_0_173",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_272",
+   "mesh": "Object_95",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Brake_101_001_SK_Brake_101_MI_ChangeA_Brake1_tucson:dummy_material_1_0_174",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_274",
+   "mesh": "Object_96",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Brake_101_001_SK_Brake_101_MI_ChangeA_Brake1_rim_C2_0_175",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_276",
+   "mesh": "Object_97",
+   "children": 0
+  },
+  {
+   "name": "tucson:Ani_Disc_Scale_BL6_176",
+   "mesh": null,
+   "children": 4
+  },
+  {
+   "name": "tucson:Ani_Disc_Scale_BL6_tucson:MI_ChangeA_Brake1_0_177",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_279",
+   "mesh": "Object_98",
+   "children": 0
+  },
+  {
+   "name": "tucson:Ani_Disc_Scale_BL6_rim_C1_0_178",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_281",
+   "mesh": "Object_99",
+   "children": 0
+  },
+  {
+   "name": "tucson:Ani_Disc_Scale_BL6_rim_C2_0_179",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_283",
+   "mesh": "Object_100",
+   "children": 0
+  },
+  {
+   "name": "tucson:Ani_Disc_Scale_BL6_tucson:dummy_material_1_0_180",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_285",
+   "mesh": "Object_101",
+   "children": 0
+  },
+  {
+   "name": "tucson:Ani_Disc_Scale_FR5_181",
+   "mesh": null,
+   "children": 4
+  },
+  {
+   "name": "tucson:Ani_Disc_Scale_FR5_tucson:MI_ChangeA_Brake1_0_182",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_288",
+   "mesh": "Object_102",
+   "children": 0
+  },
+  {
+   "name": "tucson:Ani_Disc_Scale_FR5_rim_C1_0_183",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_290",
+   "mesh": "Object_103",
+   "children": 0
+  },
+  {
+   "name": "tucson:Ani_Disc_Scale_FR5_rim_C2_0_184",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_292",
+   "mesh": "Object_104",
+   "children": 0
+  },
+  {
+   "name": "tucson:Ani_Disc_Scale_FR5_tucson:dummy_material_1_0_185",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_294",
+   "mesh": "Object_105",
+   "children": 0
+  },
+  {
+   "name": "tucson:Ani_Disc_Scale_FL6_186",
+   "mesh": null,
+   "children": 4
+  },
+  {
+   "name": "tucson:Ani_Disc_Scale_FL6_tucson:MI_ChangeA_Brake1_0_187",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_297",
+   "mesh": "Object_106",
+   "children": 0
+  },
+  {
+   "name": "tucson:Ani_Disc_Scale_FL6_rim_C1_0_188",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_299",
+   "mesh": "Object_107",
+   "children": 0
+  },
+  {
+   "name": "tucson:Ani_Disc_Scale_FL6_rim_C2_0_189",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_301",
+   "mesh": "Object_108",
+   "children": 0
+  },
+  {
+   "name": "tucson:Ani_Disc_Scale_FL6_tucson:dummy_material_1_0_190",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_303",
+   "mesh": "Object_109",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_BL_101_001_SK_Door_BL_101_MI_1402060010_191",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_BL_101_001_SK_Door_BL_101_MI_1402060010_tucson:MI_Exhaust1_0_192",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_306",
+   "mesh": "Object_110",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_BL_101_001_SK_Door_BL_101_MI_1402060011_193",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_BL_101_001_SK_Door_BL_101_MI_1402060011_tucson:MI_Glass1_0_194",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_309",
+   "mesh": "Object_111",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_BL_101_001_SK_Door_BL_101_MI_1402060012_195",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_BL_101_001_SK_Door_BL_101_MI_1402060012_tucson:MI_Glass1_0_196",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_312",
+   "mesh": "Object_112",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_BR_101_001_SK_Door_BR_101_MI_Exhaust_011_197",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_BR_101_001_SK_Door_BR_101_MI_Exhaust_011_tucson:MI_Exhaust1_0_198",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_315",
+   "mesh": "Object_113",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_BR_101_001_SK_Door_BR_101_MI_Exhaust_012_199",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_BR_101_001_SK_Door_BR_101_MI_Exhaust_012_tucson:MI_Glass1_0_200",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_318",
+   "mesh": "Object_114",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_FL_101_001_SK_Door_FL_101_MI_Cabin_Leather_A_013_201",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_FL_101_001_SK_Door_FL_101_MI_Cabin_Leather_A_013_tucson:MI_Exhaust1_0_202",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_321",
+   "mesh": "Object_115",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_FL_101_001_SK_Door_FL_101_MI_Cabin_Leather_A_014_203",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_FL_101_001_SK_Door_FL_101_MI_Cabin_Leather_A_014_tucson:MI_Glass1_0_204",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_324",
+   "mesh": "Object_116",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_FR_101_001_SK_Door_FR_101_MI_Exhaust_013_205",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_FR_101_001_SK_Door_FR_101_MI_Exhaust_013_tucson:MI_Exhaust1_0_206",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_327",
+   "mesh": "Object_117",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Door_FR_101_001_SK_Door_FR_101_MI_Exhaust_014_207",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Door_FR_101_001_SK_Door_FR_101_MI_Exhaust_014_tucson:MI_Glass1_0_208",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_330",
+   "mesh": "Object_118",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Exhaust_101_001_SK_Exhaust_101_MI_Exhaust_006_209",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Exhaust_101_001_SK_Exhaust_101_MI_Exhaust_006_tucson:MI_Exhaust1_0_210",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_333",
+   "mesh": "Object_119",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Hood_101_001_SK_Hood_101_MI_1402060001_008_211",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Hood_101_001_SK_Hood_101_MI_1402060001_008_tucson:MI_Exhaust1_0_212",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_336",
+   "mesh": "Object_120",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Hood_101_001_SK_Hood_101_MI_1402060001_009_213",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Hood_101_001_SK_Hood_101_MI_1402060001_009_tucson:MI_1402060001_008_0_214",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_339",
+   "mesh": "Object_121",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Suspension_101_001_SK_Suspension_101_MI_Suspension1_215",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Suspension_101_001_SK_Suspension_101_MI_Suspension1_tucson:MI_Suspension1_0_216",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_342",
+   "mesh": "Object_122",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Trunk_101_001_SK_Trunk_101_MI_Cabin_011_217",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Trunk_101_001_SK_Trunk_101_MI_Cabin_011_tucson:MI_Cabin1_0_218",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_345",
+   "mesh": "Object_123",
+   "children": 0
+  },
+  {
+   "name": "tucson:SK_Trunk_101_001_SK_Trunk_101_MI_Cabin_012_219",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "tucson:SK_Trunk_101_001_SK_Trunk_101_MI_Cabin_012_tucson:MI_Exhaust1_0_220",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_348",
+   "mesh": "Object_124",
+   "children": 0
+  }
+ ]
+}

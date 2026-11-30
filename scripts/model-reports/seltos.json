@@ -1,0 +1,85 @@
+{
+ "tris": 1498058,
+ "nodes": [
+  {
+   "name": "Sketchfab_model",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "ffe7c19168413b804022f45ae0be8e9f.obj.cleaner.materialmerger.gles",
+   "mesh": null,
+   "children": 14
+  },
+  {
+   "name": "Object_2",
+   "mesh": "Object_0",
+   "children": 0
+  },
+  {
+   "name": "Object_3",
+   "mesh": "Object_1",
+   "children": 0
+  },
+  {
+   "name": "Object_4",
+   "mesh": "Object_2",
+   "children": 0
+  },
+  {
+   "name": "Object_5",
+   "mesh": "Object_3",
+   "children": 0
+  },
+  {
+   "name": "Object_6",
+   "mesh": "Object_4",
+   "children": 0
+  },
+  {
+   "name": "Object_7",
+   "mesh": "Object_5",
+   "children": 0
+  },
+  {
+   "name": "Object_8",
+   "mesh": "Object_6",
+   "children": 0
+  },
+  {
+   "name": "Object_9",
+   "mesh": "Object_7",
+   "children": 0
+  },
+  {
+   "name": "Object_10",
+   "mesh": "Object_8",
+   "children": 0
+  },
+  {
+   "name": "Object_11",
+   "mesh": "Object_9",
+   "children": 0
+  },
+  {
+   "name": "Object_12",
+   "mesh": "Object_10",
+   "children": 0
+  },
+  {
+   "name": "Object_13",
+   "mesh": "Object_11",
+   "children": 0
+  },
+  {
+   "name": "Object_14",
+   "mesh": "Object_12",
+   "children": 0
+  },
+  {
+   "name": "Object_15",
+   "mesh": "Object_13",
+   "children": 0
+  }
+ ]
+}

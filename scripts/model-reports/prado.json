@@ -1,0 +1,1645 @@
+{
+ "tris": 858317,
+ "nodes": [
+  {
+   "name": "Sketchfab_model",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Toyota Land Cruiser 250.FBX",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "RootNode",
+   "mesh": null,
+   "children": 140
+  },
+  {
+   "name": "Plane.112",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.112_Material #2125701618_0",
+   "mesh": "Plane.112_Material #2125701618_0",
+   "children": 0
+  },
+  {
+   "name": "glass.001",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "glass.001_Material #2125682976_0",
+   "mesh": "glass.001_Material #2125682976_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.122",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.122_Material #13422_0",
+   "mesh": "Plane.122_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "body_1.001",
+   "mesh": null,
+   "children": 2
+  },
+  {
+   "name": "body_1.001_Material #2125710880_0",
+   "mesh": "body_1.001_Material #2125710880_0",
+   "children": 0
+  },
+  {
+   "name": "body_1.001_Material #2125701618_0",
+   "mesh": "body_1.001_Material #2125701618_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.001",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.001_Material #2125710880_0",
+   "mesh": "door_all.001_Material #2125710880_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.015",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.015_Material #13422_0",
+   "mesh": "Plane.015_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.049",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.049_Material #13422_0",
+   "mesh": "Plane.049_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.062",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.062_Material #2125710880_0",
+   "mesh": "Plane.062_Material #2125710880_0",
+   "children": 0
+  },
+  {
+   "name": "back_cleaners.002",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "back_cleaners.002_Material #13422_0",
+   "mesh": "back_cleaners.002_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.025",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.025_Material #13422_0",
+   "mesh": "Plane.025_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.029",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.029_Carpaint Simple Ruby_0",
+   "mesh": "Plane.029_Carpaint Simple Ruby_0",
+   "children": 0
+  },
+  {
+   "name": "plastic.001",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "plastic.001_Material #13422_0",
+   "mesh": "plastic.001_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.002",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.002_Material #13422_0",
+   "mesh": "Plane.002_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.030",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.030_Carpaint Simple Ruby_0",
+   "mesh": "Plane.030_Carpaint Simple Ruby_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.078",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.078_Carpaint Simple Ruby_0",
+   "mesh": "Plane.078_Carpaint Simple Ruby_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.031",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.031_Carpaint Simple Ruby_0",
+   "mesh": "Plane.031_Carpaint Simple Ruby_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.054",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.054_steel2_0",
+   "mesh": "Plane.054_steel2_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.016",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.016_Material #13422_0",
+   "mesh": "Plane.016_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.060",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.060_mirror_0",
+   "mesh": "Plane.060_mirror_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.017",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.017_Carpaint Simple Ruby_0",
+   "mesh": "Plane.017_Carpaint Simple Ruby_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.056",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.056_Material #13422_0",
+   "mesh": "Plane.056_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "windshield wiper",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "windshield wiper_Material #13422_0",
+   "mesh": "windshield wiper_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "glass.002",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "glass.002_Material #13422_0",
+   "mesh": "glass.002_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.002",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.002_Material #2125710880_0",
+   "mesh": "door_all.002_Material #2125710880_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.003",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.003_Material #2125710880_0",
+   "mesh": "door_all.003_Material #2125710880_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.004",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.004_Material #2125710880_0",
+   "mesh": "door_all.004_Material #2125710880_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.005",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.005_Material #2125706558_0",
+   "mesh": "door_all.005_Material #2125706558_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.006",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.006_Material #2125706558_0",
+   "mesh": "door_all.006_Material #2125706558_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.007",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.007_Carpaint Simple Ruby_0",
+   "mesh": "door_all.007_Carpaint Simple Ruby_0",
+   "children": 0
+  },
+  {
+   "name": "Plane",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane_Carpaint Simple Ruby_0",
+   "mesh": "Plane_Carpaint Simple Ruby_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.008",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.008_Material #13422_0",
+   "mesh": "door_all.008_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.009",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.009_Material #13422_0",
+   "mesh": "door_all.009_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.001",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.001_Carpaint Simple Ruby_0",
+   "mesh": "Plane.001_Carpaint Simple Ruby_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.010",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.010_Carpaint Simple Ruby_0",
+   "mesh": "door_all.010_Carpaint Simple Ruby_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.011",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.011_Material #13422_0",
+   "mesh": "door_all.011_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.013",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.013_Material #13422_0",
+   "mesh": "door_all.013_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.014",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.014_Material #13422_0",
+   "mesh": "door_all.014_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.015",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.015_Material #2125706558_0",
+   "mesh": "door_all.015_Material #2125706558_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.016",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.016_Carpaint Simple Ruby_0",
+   "mesh": "door_all.016_Carpaint Simple Ruby_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.017",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.017_Material #13422_0",
+   "mesh": "door_all.017_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.003",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.003_Material #2125706558_0",
+   "mesh": "Plane.003_Material #2125706558_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.019",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.019_Carpaint Simple Ruby_0",
+   "mesh": "door_all.019_Carpaint Simple Ruby_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.020",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.020_Material #13422_0",
+   "mesh": "door_all.020_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.021",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.021_mirror_0",
+   "mesh": "door_all.021_mirror_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.012",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.012_Material #13422_0",
+   "mesh": "door_all.012_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.041",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.041_glasss2222_0",
+   "mesh": "door_all.041_glasss2222_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.042",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_97",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.042_Material #13422_0",
+   "mesh": "door_all.042_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.043",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.043_Material #13422_0",
+   "mesh": "door_all.043_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.044",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.044_Material #2125706558_0",
+   "mesh": "door_all.044_Material #2125706558_0",
+   "children": 0
+  },
+  {
+   "name": "Circle",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Circle_Material #2125710880_0",
+   "mesh": "Circle_Material #2125710880_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.004",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.004_Material #13422_0",
+   "mesh": "Plane.004_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.007",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.007_Material #13422_0",
+   "mesh": "Plane.007_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.006",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.006_Material #13422_0",
+   "mesh": "Plane.006_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.008",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.008_Material #2125710880_0",
+   "mesh": "Plane.008_Material #2125710880_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.009",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.009_Material #2125710880_0",
+   "mesh": "Plane.009_Material #2125710880_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.011",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.011_Material #2125706558_0",
+   "mesh": "Plane.011_Material #2125706558_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.012",
+   "mesh": null,
+   "children": 2
+  },
+  {
+   "name": "Plane.012_Material #2125706558_0",
+   "mesh": "Plane.012_Material #2125706558_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.012_Material #13422_0",
+   "mesh": "Plane.012_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.014",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.014_Carpaint Simple Ruby_0",
+   "mesh": "Plane.014_Carpaint Simple Ruby_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.018",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.018_Material #2125716590_0",
+   "mesh": "Plane.018_Material #2125716590_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.010",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.010_glasss2222_0",
+   "mesh": "Plane.010_glasss2222_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.019",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.019_Material #13422_0",
+   "mesh": "Plane.019_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.020",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.020_steel2_0",
+   "mesh": "Plane.020_steel2_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.021",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.021_red2_0",
+   "mesh": "Plane.021_red2_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.023",
+   "mesh": null,
+   "children": 2
+  },
+  {
+   "name": "Plane.023_red_0",
+   "mesh": "Plane.023_red_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.023_Red_Light_0",
+   "mesh": "Plane.023_Red_Light_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.026",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.026_Material #13422_0",
+   "mesh": "Plane.026_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "Circle.001",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Circle.001_Material #13422_0",
+   "mesh": "Circle.001_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "Cylinder",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Cylinder_Material #13422_0",
+   "mesh": "Cylinder_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.024",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.024_Carpaint Simple Ruby_0",
+   "mesh": "Plane.024_Carpaint Simple Ruby_0",
+   "children": 0
+  },
+  {
+   "name": "plastic.002",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "plastic.002_Material #13422_0",
+   "mesh": "plastic.002_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.034",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.034_Material #2125706558_0",
+   "mesh": "Plane.034_Material #2125706558_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.035",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.035_Material #13422_0",
+   "mesh": "Plane.035_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "roof.002",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "roof.002_Material #2125701618_0",
+   "mesh": "roof.002_Material #2125701618_0",
+   "children": 0
+  },
+  {
+   "name": "glass.005",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "glass.005_Material #2125701618_0",
+   "mesh": "glass.005_Material #2125701618_0",
+   "children": 0
+  },
+  {
+   "name": "glass.006",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "glass.006_Material #2125701618_0",
+   "mesh": "glass.006_Material #2125701618_0",
+   "children": 0
+  },
+  {
+   "name": "glass.008",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "glass.008_Material #2125716590_0",
+   "mesh": "glass.008_Material #2125716590_0",
+   "children": 0
+  },
+  {
+   "name": "Cube",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Cube_Material #2125701618_0",
+   "mesh": "Cube_Material #2125701618_0",
+   "children": 0
+  },
+  {
+   "name": "Cube.001",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Cube.001_Carpaint Simple Ruby_0",
+   "mesh": "Cube.001_Carpaint Simple Ruby_0",
+   "children": 0
+  },
+  {
+   "name": "glass.007",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "glass.007_red_0",
+   "mesh": "glass.007_red_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.032",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.032_Material #13422_0",
+   "mesh": "Plane.032_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "glass.003",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "glass.003_Material #2125682976_0",
+   "mesh": "glass.003_Material #2125682976_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.018",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.018_2716590_0",
+   "mesh": "door_all.018_2716590_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.040",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.040_glasss2222_0",
+   "mesh": "door_all.040_glasss2222_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.038",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.038_lightt_0",
+   "mesh": "door_all.038_lightt_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.037",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.037_Carpaint Simple Ruby_0",
+   "mesh": "door_all.037_Carpaint Simple Ruby_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.036",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.036_Carpaint Simple Ruby_0",
+   "mesh": "door_all.036_Carpaint Simple Ruby_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.039",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.039_Material #2125707982_0",
+   "mesh": "door_all.039_Material #2125707982_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.035",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.035_Material #2125707982_0",
+   "mesh": "door_all.035_Material #2125707982_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.068",
+   "mesh": null,
+   "children": 2
+  },
+  {
+   "name": "Plane.068_Material #13422_0",
+   "mesh": "Plane.068_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.068_Material #2125706558_0",
+   "mesh": "Plane.068_Material #2125706558_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.023",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.023_Material #13422_0",
+   "mesh": "door_all.023_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.022",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.022_lightt_0",
+   "mesh": "door_all.022_lightt_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.024",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.024_Carpaint Simple Ruby_0",
+   "mesh": "door_all.024_Carpaint Simple Ruby_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.025",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.025_Material #13422_0",
+   "mesh": "door_all.025_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.026",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.026_Material #13422_0",
+   "mesh": "door_all.026_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.027",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.027_Material #13422_0",
+   "mesh": "door_all.027_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.028",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.028_Material #13422_0",
+   "mesh": "door_all.028_Material #13422_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.030",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.030_Carpaint Simple Ruby_0",
+   "mesh": "door_all.030_Carpaint Simple Ruby_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.031",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.031_mirror_0",
+   "mesh": "door_all.031_mirror_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.032",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.032_Carpaint Simple Ruby_0",
+   "mesh": "door_all.032_Carpaint Simple Ruby_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.033",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.033_glasss2222_0",
+   "mesh": "door_all.033_glasss2222_0",
+   "children": 0
+  },
+  {
+   "name": "door_all.056",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "door_all.056_Material #2125706558_0",
+   "mesh": "door_all.056_Material #2125706558_0",
+   "children": 0
+  },
+  {
+   "name": "123.003",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_209",
+   "mesh": null,
+   "children": 3
+  },
+  {
+   "name": "123.003_Rubber Rough_0",
+   "mesh": "123.003_Rubber Rough_0",
+   "children": 0
+  },
+  {
+   "name": "123.003_Rubber Rough_0",
+   "mesh": "123.003_Rubber Rough_0",
+   "children": 0
+  },
+  {
+   "name": "123.003_Rubber Rough222_0",
+   "mesh": "123.003_Rubber Rough222_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.013",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_214",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.013_Carpaint Simple Ruby_0",
+   "mesh": "Plane.013_Carpaint Simple Ruby_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.022",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_217",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.022_Carpaint Simple Ruby_0",
+   "mesh": "Plane.022_Carpaint Simple Ruby_0",
+   "children": 0
+  },
+  {
+   "name": "screw back",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_220",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "screw back_Carpaint Simple Ruby_0",
+   "mesh": "screw back_Carpaint Simple Ruby_0",
+   "children": 0
+  },
+  {
+   "name": "Circle.009",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_223",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Circle.009_steel2_0",
+   "mesh": "Circle.009_steel2_0",
+   "children": 0
+  },
+  {
+   "name": "123.004",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_226",
+   "mesh": null,
+   "children": 3
+  },
+  {
+   "name": "123.004_Rubber Rough_0",
+   "mesh": "123.004_Rubber Rough_0",
+   "children": 0
+  },
+  {
+   "name": "123.004_Rubber Rough_0",
+   "mesh": "123.004_Rubber Rough_0",
+   "children": 0
+  },
+  {
+   "name": "123.004_Rubber Rough222_0",
+   "mesh": "123.004_Rubber Rough222_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.123",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_231",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.123_Carpaint Simple Ruby_0",
+   "mesh": "Plane.123_Carpaint Simple Ruby_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.124",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_234",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.124_Carpaint Simple Ruby_0",
+   "mesh": "Plane.124_Carpaint Simple Ruby_0",
+   "children": 0
+  },
+  {
+   "name": "screw back001",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_237",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "screw back001_Carpaint Simple Ruby_0",
+   "mesh": "screw back001_Carpaint Simple Ruby_0",
+   "children": 0
+  },
+  {
+   "name": "Circle.016",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_240",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Circle.016_steel2_0",
+   "mesh": "Circle.016_steel2_0",
+   "children": 0
+  },
+  {
+   "name": "123.005",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_243",
+   "mesh": null,
+   "children": 3
+  },
+  {
+   "name": "123.005_Rubber Rough_0",
+   "mesh": "123.005_Rubber Rough_0",
+   "children": 0
+  },
+  {
+   "name": "123.005_Rubber Rough_0",
+   "mesh": "123.005_Rubber Rough_0",
+   "children": 0
+  },
+  {
+   "name": "123.005_Rubber Rough222_0",
+   "mesh": "123.005_Rubber Rough222_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.125",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_248",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.125_Carpaint Simple Ruby_0",
+   "mesh": "Plane.125_Carpaint Simple Ruby_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.126",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_251",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.126_Carpaint Simple Ruby_0",
+   "mesh": "Plane.126_Carpaint Simple Ruby_0",
+   "children": 0
+  },
+  {
+   "name": "screw back002",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_254",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "screw back002_Carpaint Simple Ruby_0",
+   "mesh": "screw back002_Carpaint Simple Ruby_0",
+   "children": 0
+  },
+  {
+   "name": "Circle.017",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_257",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Circle.017_steel2_0",
+   "mesh": "Circle.017_steel2_0",
+   "children": 0
+  },
+  {
+   "name": "123.006",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_260",
+   "mesh": null,
+   "children": 3
+  },
+  {
+   "name": "123.006_Rubber Rough_0",
+   "mesh": "123.006_Rubber Rough_0",
+   "children": 0
+  },
+  {
+   "name": "123.006_Rubber Rough_0",
+   "mesh": "123.006_Rubber Rough_0",
+   "children": 0
+  },
+  {
+   "name": "123.006_Rubber Rough222_0",
+   "mesh": "123.006_Rubber Rough222_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.127",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_265",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.127_Carpaint Simple Ruby_0",
+   "mesh": "Plane.127_Carpaint Simple Ruby_0",
+   "children": 0
+  },
+  {
+   "name": "Plane.128",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_268",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Plane.128_Carpaint Simple Ruby_0",
+   "mesh": "Plane.128_Carpaint Simple Ruby_0",
+   "children": 0
+  },
+  {
+   "name": "screw back003",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_271",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "screw back003_Carpaint Simple Ruby_0",
+   "mesh": "screw back003_Carpaint Simple Ruby_0",
+   "children": 0
+  },
+  {
+   "name": "Circle.018",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_274",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Circle.018_steel2_0",
+   "mesh": "Circle.018_steel2_0",
+   "children": 0
+  },
+  {
+   "name": "Object_11",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_277",
+   "mesh": null,
+   "children": 2
+  },
+  {
+   "name": "Object_11_black_0",
+   "mesh": "Object_11_black_0",
+   "children": 0
+  },
+  {
+   "name": "Object_11_04 - Default_0",
+   "mesh": "Object_11_04 - Default_0",
+   "children": 0
+  },
+  {
+   "name": "Object_12",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_281",
+   "mesh": null,
+   "children": 2
+  },
+  {
+   "name": "Object_12_black_0",
+   "mesh": "Object_12_black_0",
+   "children": 0
+  },
+  {
+   "name": "Object_12_04 - Default_0",
+   "mesh": "Object_12_04 - Default_0",
+   "children": 0
+  },
+  {
+   "name": "Cylinder002",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Cylinder002_Material #2125724154_0",
+   "mesh": "Cylinder002_Material #2125724154_0",
+   "children": 0
+  },
+  {
+   "name": "Line001",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Line001_Material #2125724152_0",
+   "mesh": "Line001_Material #2125724152_0",
+   "children": 0
+  },
+  {
+   "name": "Object430",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object430_Material #2125724153_0",
+   "mesh": "Object430_Material #2125724153_0",
+   "children": 0
+  },
+  {
+   "name": "Line002",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Line002_Material #2125724152_0",
+   "mesh": "Line002_Material #2125724152_0",
+   "children": 0
+  },
+  {
+   "name": "Cylinder001",
+   "mesh": null,
+   "children": 3
+  },
+  {
+   "name": "Cylinder001_black222_0",
+   "mesh": "Cylinder001_black222_0",
+   "children": 0
+  },
+  {
+   "name": "Cylinder001_Iron Clean Distorted_0",
+   "mesh": "Cylinder001_Iron Clean Distorted_0",
+   "children": 0
+  },
+  {
+   "name": "Cylinder001_Material #2125724154_0",
+   "mesh": "Cylinder001_Material #2125724154_0",
+   "children": 0
+  },
+  {
+   "name": "Cylinder001",
+   "mesh": null,
+   "children": 3
+  },
+  {
+   "name": "Cylinder001_black222_0",
+   "mesh": "Cylinder001_black222_0",
+   "children": 0
+  },
+  {
+   "name": "Cylinder001_Iron Clean Distorted_0",
+   "mesh": "Cylinder001_Iron Clean Distorted_0",
+   "children": 0
+  },
+  {
+   "name": "Cylinder001_black_0",
+   "mesh": "Cylinder001_black_0",
+   "children": 0
+  },
+  {
+   "name": "Object430",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object430_black_0",
+   "mesh": "Object430_black_0",
+   "children": 0
+  },
+  {
+   "name": "Flange001",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Flange001_black_0",
+   "mesh": "Flange001_black_0",
+   "children": 0
+  },
+  {
+   "name": "Line005",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Line005_Material #111_0",
+   "mesh": "Line005_Material #111_0",
+   "children": 0
+  },
+  {
+   "name": "Cylinder005",
+   "mesh": null,
+   "children": 3
+  },
+  {
+   "name": "Cylinder005_black222_0",
+   "mesh": "Cylinder005_black222_0",
+   "children": 0
+  },
+  {
+   "name": "Cylinder005_Iron Clean Distorted_0",
+   "mesh": "Cylinder005_Iron Clean Distorted_0",
+   "children": 0
+  },
+  {
+   "name": "Cylinder005_black_0",
+   "mesh": "Cylinder005_black_0",
+   "children": 0
+  },
+  {
+   "name": "Object433",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object433_black_0",
+   "mesh": "Object433_black_0",
+   "children": 0
+  },
+  {
+   "name": "Line009",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Line009_Material #111_0",
+   "mesh": "Line009_Material #111_0",
+   "children": 0
+  },
+  {
+   "name": "Flange003",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Flange003_black_0",
+   "mesh": "Flange003_black_0",
+   "children": 0
+  },
+  {
+   "name": "Cylinder006",
+   "mesh": null,
+   "children": 3
+  },
+  {
+   "name": "Cylinder006_black222_0",
+   "mesh": "Cylinder006_black222_0",
+   "children": 0
+  },
+  {
+   "name": "Cylinder006_Iron Clean Distorted_0",
+   "mesh": "Cylinder006_Iron Clean Distorted_0",
+   "children": 0
+  },
+  {
+   "name": "Cylinder006_Material #2125724154_0",
+   "mesh": "Cylinder006_Material #2125724154_0",
+   "children": 0
+  },
+  {
+   "name": "Cylinder007",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Cylinder007_Material #2125724154_0",
+   "mesh": "Cylinder007_Material #2125724154_0",
+   "children": 0
+  },
+  {
+   "name": "Line010",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Line010_Material #2125724152_0",
+   "mesh": "Line010_Material #2125724152_0",
+   "children": 0
+  },
+  {
+   "name": "Object434",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object434_Material #2125724153_0",
+   "mesh": "Object434_Material #2125724153_0",
+   "children": 0
+  },
+  {
+   "name": "Line011",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Line011_Material #2125724152_0",
+   "mesh": "Line011_Material #2125724152_0",
+   "children": 0
+  }
+ ]
+}

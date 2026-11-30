@@ -1,0 +1,1225 @@
+{
+ "tris": 294721,
+ "nodes": [
+  {
+   "name": "Sketchfab_model",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "root",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "GLTF_SceneRootNode",
+   "mesh": null,
+   "children": 7
+  },
+  {
+   "name": "chassis_0",
+   "mesh": null,
+   "children": 75
+  },
+  {
+   "name": "Object_4",
+   "mesh": "Object_0",
+   "children": 0
+  },
+  {
+   "name": "bodyshell_1",
+   "mesh": null,
+   "children": 6
+  },
+  {
+   "name": "Object_6",
+   "mesh": "Object_1",
+   "children": 0
+  },
+  {
+   "name": "interior_2",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_8",
+   "mesh": "Object_2",
+   "children": 0
+  },
+  {
+   "name": "interior.001_3",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_10",
+   "mesh": "Object_3",
+   "children": 0
+  },
+  {
+   "name": "interior.002_4",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_12",
+   "mesh": "Object_4",
+   "children": 0
+  },
+  {
+   "name": "interior.003_5",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_14",
+   "mesh": "Object_5",
+   "children": 0
+  },
+  {
+   "name": "misc_c_6",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_16",
+   "mesh": "Object_6",
+   "children": 0
+  },
+  {
+   "name": "bodyshell.001_7",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_18",
+   "mesh": "Object_7",
+   "children": 0
+  },
+  {
+   "name": "bodyshell.002_8",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_20",
+   "mesh": "Object_8",
+   "children": 0
+  },
+  {
+   "name": "bodyshell.003_9",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_22",
+   "mesh": "Object_9",
+   "children": 0
+  },
+  {
+   "name": "bonnet_10",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_24",
+   "mesh": "Object_10",
+   "children": 0
+  },
+  {
+   "name": "bonnet.001_12",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_26",
+   "mesh": "Object_11",
+   "children": 0
+  },
+  {
+   "name": "bonnet.002_13",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_28",
+   "mesh": "Object_12",
+   "children": 0
+  },
+  {
+   "name": "boot_14",
+   "mesh": null,
+   "children": 7
+  },
+  {
+   "name": "Object_30",
+   "mesh": "Object_13",
+   "children": 0
+  },
+  {
+   "name": "boorstuff_15",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_32",
+   "mesh": "Object_14",
+   "children": 0
+  },
+  {
+   "name": "boorstuff.001_16",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_34",
+   "mesh": "Object_15",
+   "children": 0
+  },
+  {
+   "name": "brakelight_r_17",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_36",
+   "mesh": "Object_16",
+   "children": 0
+  },
+  {
+   "name": "reversinglight_l_21",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_38",
+   "mesh": "Object_17",
+   "children": 0
+  },
+  {
+   "name": "reversinglight_r_22",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_40",
+   "mesh": "Object_18",
+   "children": 0
+  },
+  {
+   "name": "taillight_r.001_23",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_42",
+   "mesh": "Object_19",
+   "children": 0
+  },
+  {
+   "name": "boot.001_24",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_44",
+   "mesh": "Object_20",
+   "children": 0
+  },
+  {
+   "name": "boot.002_25",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_46",
+   "mesh": "Object_21",
+   "children": 0
+  },
+  {
+   "name": "brakelight_l_26",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_48",
+   "mesh": "Object_22",
+   "children": 0
+  },
+  {
+   "name": "bumper_f_27",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_50",
+   "mesh": "Object_23",
+   "children": 0
+  },
+  {
+   "name": "bumper_f.001_28",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_52",
+   "mesh": "Object_24",
+   "children": 0
+  },
+  {
+   "name": "bumper_f.002_29",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_54",
+   "mesh": "Object_25",
+   "children": 0
+  },
+  {
+   "name": "bumper_r_30",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_56",
+   "mesh": "Object_26",
+   "children": 0
+  },
+  {
+   "name": "bumper_r.001_32",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_58",
+   "mesh": "Object_27",
+   "children": 0
+  },
+  {
+   "name": "bumper_r.002_33",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_60",
+   "mesh": "Object_28",
+   "children": 0
+  },
+  {
+   "name": "bumper_r.003_34",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_62",
+   "mesh": "Object_29",
+   "children": 0
+  },
+  {
+   "name": "bumper_r.004_35",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_64",
+   "mesh": "Object_30",
+   "children": 0
+  },
+  {
+   "name": "dials_39",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_66",
+   "mesh": "Object_31",
+   "children": 0
+  },
+  {
+   "name": "door_dside_f_40",
+   "mesh": null,
+   "children": 8
+  },
+  {
+   "name": "Object_68",
+   "mesh": "Object_32",
+   "children": 0
+  },
+  {
+   "name": "dlf_41",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_70",
+   "mesh": "Object_33",
+   "children": 0
+  },
+  {
+   "name": "dlf.001_42",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_72",
+   "mesh": "Object_34",
+   "children": 0
+  },
+  {
+   "name": "dlf.002_43",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_74",
+   "mesh": "Object_35",
+   "children": 0
+  },
+  {
+   "name": "dlf.003_44",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_76",
+   "mesh": "Object_36",
+   "children": 0
+  },
+  {
+   "name": "dlf.004_45",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_78",
+   "mesh": "Object_37",
+   "children": 0
+  },
+  {
+   "name": "indicator_lf_47",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_80",
+   "mesh": "Object_38",
+   "children": 0
+  },
+  {
+   "name": "window_lf_48",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_82",
+   "mesh": "Object_39",
+   "children": 0
+  },
+  {
+   "name": "door_dside_f.001_49",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_84",
+   "mesh": "Object_40",
+   "children": 0
+  },
+  {
+   "name": "door_dside_f.002_50",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_86",
+   "mesh": "Object_41",
+   "children": 0
+  },
+  {
+   "name": "door_dside_r_51",
+   "mesh": null,
+   "children": 7
+  },
+  {
+   "name": "Object_88",
+   "mesh": "Object_42",
+   "children": 0
+  },
+  {
+   "name": "dlr_52",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_90",
+   "mesh": "Object_43",
+   "children": 0
+  },
+  {
+   "name": "dlr.001_53",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_92",
+   "mesh": "Object_44",
+   "children": 0
+  },
+  {
+   "name": "dlr.002_54",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_94",
+   "mesh": "Object_45",
+   "children": 0
+  },
+  {
+   "name": "dlr.003_55",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_96",
+   "mesh": "Object_46",
+   "children": 0
+  },
+  {
+   "name": "dlr.004_56",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_98",
+   "mesh": "Object_47",
+   "children": 0
+  },
+  {
+   "name": "window_lr_58",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_100",
+   "mesh": "Object_48",
+   "children": 0
+  },
+  {
+   "name": "door_dside_r.001_59",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_102",
+   "mesh": "Object_49",
+   "children": 0
+  },
+  {
+   "name": "door_dside_r.002_60",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_104",
+   "mesh": "Object_50",
+   "children": 0
+  },
+  {
+   "name": "door_pside_f_61",
+   "mesh": null,
+   "children": 8
+  },
+  {
+   "name": "Object_106",
+   "mesh": "Object_51",
+   "children": 0
+  },
+  {
+   "name": "drf_62",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_108",
+   "mesh": "Object_52",
+   "children": 0
+  },
+  {
+   "name": "drf.001_63",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_110",
+   "mesh": "Object_53",
+   "children": 0
+  },
+  {
+   "name": "drf.002_64",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_112",
+   "mesh": "Object_54",
+   "children": 0
+  },
+  {
+   "name": "drf.003_65",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_114",
+   "mesh": "Object_55",
+   "children": 0
+  },
+  {
+   "name": "drf.004_66",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_116",
+   "mesh": "Object_56",
+   "children": 0
+  },
+  {
+   "name": "indicator_rf_68",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_118",
+   "mesh": "Object_57",
+   "children": 0
+  },
+  {
+   "name": "window_rf_69",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_120",
+   "mesh": "Object_58",
+   "children": 0
+  },
+  {
+   "name": "door_pside_f.001_70",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_122",
+   "mesh": "Object_59",
+   "children": 0
+  },
+  {
+   "name": "door_pside_f.002_71",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_124",
+   "mesh": "Object_60",
+   "children": 0
+  },
+  {
+   "name": "door_pside_r_72",
+   "mesh": null,
+   "children": 7
+  },
+  {
+   "name": "Object_126",
+   "mesh": "Object_61",
+   "children": 0
+  },
+  {
+   "name": "drr_73",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_128",
+   "mesh": "Object_62",
+   "children": 0
+  },
+  {
+   "name": "drr.001_74",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_130",
+   "mesh": "Object_63",
+   "children": 0
+  },
+  {
+   "name": "drr.002_75",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_132",
+   "mesh": "Object_64",
+   "children": 0
+  },
+  {
+   "name": "drr.003_76",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_134",
+   "mesh": "Object_65",
+   "children": 0
+  },
+  {
+   "name": "drr.004_77",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_136",
+   "mesh": "Object_66",
+   "children": 0
+  },
+  {
+   "name": "window_rr_79",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_138",
+   "mesh": "Object_67",
+   "children": 0
+  },
+  {
+   "name": "door_pside_r.001_80",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_140",
+   "mesh": "Object_68",
+   "children": 0
+  },
+  {
+   "name": "door_pside_r.002_81",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_142",
+   "mesh": "Object_69",
+   "children": 0
+  },
+  {
+   "name": "extra_11_85",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_144",
+   "mesh": "Object_70",
+   "children": 0
+  },
+  {
+   "name": "extra_11.001_86",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_146",
+   "mesh": "Object_71",
+   "children": 0
+  },
+  {
+   "name": "extra_12_87",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_148",
+   "mesh": "Object_72",
+   "children": 0
+  },
+  {
+   "name": "extra_12.001_88",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_150",
+   "mesh": "Object_73",
+   "children": 0
+  },
+  {
+   "name": "fara_89",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_152",
+   "mesh": "Object_74",
+   "children": 0
+  },
+  {
+   "name": "fara.001_90",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_154",
+   "mesh": "Object_75",
+   "children": 0
+  },
+  {
+   "name": "fara.002_91",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_156",
+   "mesh": "Object_76",
+   "children": 0
+  },
+  {
+   "name": "fara.003_92",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_158",
+   "mesh": "Object_77",
+   "children": 0
+  },
+  {
+   "name": "grill_93",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_160",
+   "mesh": "Object_78",
+   "children": 0
+  },
+  {
+   "name": "headlight_l.001_94",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_162",
+   "mesh": "Object_79",
+   "children": 0
+  },
+  {
+   "name": "headlight_r.001_95",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_164",
+   "mesh": "Object_80",
+   "children": 0
+  },
+  {
+   "name": "hub_lf_96",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_166",
+   "mesh": "Object_81",
+   "children": 0
+  },
+  {
+   "name": "hub_lr_97",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_168",
+   "mesh": "Object_82",
+   "children": 0
+  },
+  {
+   "name": "hub_rf_98",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_170",
+   "mesh": "Object_83",
+   "children": 0
+  },
+  {
+   "name": "hub_rr_99",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_172",
+   "mesh": "Object_84",
+   "children": 0
+  },
+  {
+   "name": "indicator_lr.001_100",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_174",
+   "mesh": "Object_85",
+   "children": 0
+  },
+  {
+   "name": "indicator_rr.001_101",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_176",
+   "mesh": "Object_86",
+   "children": 0
+  },
+  {
+   "name": "motor_103",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_178",
+   "mesh": "Object_87",
+   "children": 0
+  },
+  {
+   "name": "motor.001_104",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_180",
+   "mesh": "Object_88",
+   "children": 0
+  },
+  {
+   "name": "motor.002_105",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_182",
+   "mesh": "Object_89",
+   "children": 0
+  },
+  {
+   "name": "motor.003_106",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_184",
+   "mesh": "Object_90",
+   "children": 0
+  },
+  {
+   "name": "seats_118",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_186",
+   "mesh": "Object_91",
+   "children": 0
+  },
+  {
+   "name": "seats.001_119",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_188",
+   "mesh": "Object_92",
+   "children": 0
+  },
+  {
+   "name": "seats.002_120",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_190",
+   "mesh": "Object_93",
+   "children": 0
+  },
+  {
+   "name": "seats.003_121",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_192",
+   "mesh": "Object_94",
+   "children": 0
+  },
+  {
+   "name": "steeringwheel_124",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_194",
+   "mesh": "Object_95",
+   "children": 0
+  },
+  {
+   "name": "steeringwheel.001_125",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_196",
+   "mesh": "Object_96",
+   "children": 0
+  },
+  {
+   "name": "steeringwheel.002_126",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_198",
+   "mesh": "Object_97",
+   "children": 0
+  },
+  {
+   "name": "steeringwheel.003_127",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_200",
+   "mesh": "Object_98",
+   "children": 0
+  },
+  {
+   "name": "suspension_lf_128",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_202",
+   "mesh": "Object_99",
+   "children": 0
+  },
+  {
+   "name": "suspension_lr_129",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_204",
+   "mesh": "Object_100",
+   "children": 0
+  },
+  {
+   "name": "suspension_rf_130",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_206",
+   "mesh": "Object_101",
+   "children": 0
+  },
+  {
+   "name": "suspension_rr_131",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_208",
+   "mesh": "Object_102",
+   "children": 0
+  },
+  {
+   "name": "taillight_l_132",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_210",
+   "mesh": "Object_103",
+   "children": 0
+  },
+  {
+   "name": "wheel_lf_133",
+   "mesh": null,
+   "children": 2
+  },
+  {
+   "name": "Object_212",
+   "mesh": "Object_104",
+   "children": 0
+  },
+  {
+   "name": "wheel_lf.2_138",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_214",
+   "mesh": "Object_105",
+   "children": 0
+  },
+  {
+   "name": "wheel_lr_139",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "wheel_lf.001_140",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_217",
+   "mesh": "Object_106",
+   "children": 0
+  },
+  {
+   "name": "wheel_rf_141",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "wheel_lf.3_142",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_220",
+   "mesh": "Object_107",
+   "children": 0
+  },
+  {
+   "name": "wheel_rr_143",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "wheel_lf.4_144",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_223",
+   "mesh": "Object_108",
+   "children": 0
+  },
+  {
+   "name": "window_lm_145",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_225",
+   "mesh": "Object_109",
+   "children": 0
+  },
+  {
+   "name": "window_rm_146",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_227",
+   "mesh": "Object_110",
+   "children": 0
+  },
+  {
+   "name": "windscreen_147",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_229",
+   "mesh": "Object_111",
+   "children": 0
+  },
+  {
+   "name": "windscreen_r_148",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_231",
+   "mesh": "Object_112",
+   "children": 0
+  },
+  {
+   "name": "chassis.001_149",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_233",
+   "mesh": "Object_113",
+   "children": 0
+  },
+  {
+   "name": "chassis.002_150",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_235",
+   "mesh": "Object_114",
+   "children": 0
+  },
+  {
+   "name": "chassis.003_151",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_237",
+   "mesh": "Object_115",
+   "children": 0
+  },
+  {
+   "name": "chassis.004_152",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_239",
+   "mesh": "Object_116",
+   "children": 0
+  },
+  {
+   "name": "chassis.005_153",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_241",
+   "mesh": "Object_117",
+   "children": 0
+  },
+  {
+   "name": "chassis.006_154",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_243",
+   "mesh": "Object_118",
+   "children": 0
+  }
+ ]
+}

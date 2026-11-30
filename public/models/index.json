@@ -1,1 +1,46 @@
-{}
+{
+ "elantra": {
+  "file": "models/elantra.glb",
+  "rotY": 0
+ },
+ "sonata": {
+  "file": "models/sonata.glb",
+  "rotY": 0
+ },
+ "k5": {
+  "file": "models/k5.glb",
+  "rotY": 0
+ },
+ "camry": {
+  "file": "models/camry.glb",
+  "rotY": 0
+ },
+ "mufasa": {
+  "file": "models/mufasa.glb",
+  "rotY": 0
+ },
+ "tucson": {
+  "file": "models/tucson.glb",
+  "rotY": 0
+ },
+ "sportage": {
+  "file": "models/sportage.glb",
+  "rotY": 0
+ },
+ "seltos": {
+  "file": "models/seltos.glb",
+  "rotY": 0
+ },
+ "prado": {
+  "file": "models/prado.glb",
+  "rotY": 0
+ },
+ "lx600": {
+  "file": "models/lx600.glb",
+  "rotY": 0
+ },
+ "rangerover": {
+  "file": "models/rangerover.glb",
+  "rotY": 0
+ }
+}

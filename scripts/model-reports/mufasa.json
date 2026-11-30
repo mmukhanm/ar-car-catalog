@@ -1,0 +1,3360 @@
+{
+ "tris": 287453,
+ "nodes": [
+  {
+   "name": "Sketchfab_model",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "root",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "GLTF_SceneRootNode",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Sketchfab_model_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "FNIAL_TEXT_1.fbx_1",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "RootNode_2",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "group1_3",
+   "mesh": null,
+   "children": 7
+  },
+  {
+   "name": "RootNode.017_4",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������077_5",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������077_R_Light_0_6",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_10",
+   "mesh": "Object_0",
+   "children": 0
+  },
+  {
+   "name": "RootNode.016_7",
+   "mesh": null,
+   "children": 58
+  },
+  {
+   "name": "default021_8",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "default021_Carp_P_color_0_9",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_14",
+   "mesh": "Object_1",
+   "children": 0
+  },
+  {
+   "name": "default030_10",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "default030_glass_Surr_0_11",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_17",
+   "mesh": "Object_2",
+   "children": 0
+  },
+  {
+   "name": "default031_12",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "default031_glass_0_13",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_20",
+   "mesh": "Object_3",
+   "children": 0
+  },
+  {
+   "name": "default082_14",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "default082_Metal_Chrome_0_15",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_23",
+   "mesh": "Object_4",
+   "children": 0
+  },
+  {
+   "name": "default094_16",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "default094_Plastic_No_Map_0_17",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_26",
+   "mesh": "Object_5",
+   "children": 0
+  },
+  {
+   "name": "default110_18",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "default110_Metal_Chrome_0_19",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_29",
+   "mesh": "Object_6",
+   "children": 0
+  },
+  {
+   "name": "default112_20",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "default112_Plastic_No_Map_0_21",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_32",
+   "mesh": "Object_7",
+   "children": 0
+  },
+  {
+   "name": "������������������019.001_22",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������019.001_CHASSIS_0_23",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_35",
+   "mesh": "Object_8",
+   "children": 0
+  },
+  {
+   "name": "YSQ_24",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "YSQ_Plastic_No_Map_0_25",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_38",
+   "mesh": "Object_9",
+   "children": 0
+  },
+  {
+   "name": "boli02_26",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "boli02_glass_Surr_0_27",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_41",
+   "mesh": "Object_10",
+   "children": 0
+  },
+  {
+   "name": "������������������002_28",
+   "mesh": null,
+   "children": 3
+  },
+  {
+   "name": "������������������002_glass_Surr_0_29",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_44",
+   "mesh": "Object_11",
+   "children": 0
+  },
+  {
+   "name": "������������������002_glass_0_30",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_46",
+   "mesh": "Object_12",
+   "children": 0
+  },
+  {
+   "name": "������������������002_Plastic_No_Map_0_31",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_48",
+   "mesh": "Object_13",
+   "children": 0
+  },
+  {
+   "name": "������������������034_32",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������034_CQ_Material_0_33",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_51",
+   "mesh": "Object_14",
+   "children": 0
+  },
+  {
+   "name": "default009_34",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "default009_Plastic_No_Map_0_35",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_54",
+   "mesh": "Object_15",
+   "children": 0
+  },
+  {
+   "name": "������������������042_36",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������042_R_Light_0_37",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_57",
+   "mesh": "Object_16",
+   "children": 0
+  },
+  {
+   "name": "������������������043_38",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������043_R_Light_0_39",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_60",
+   "mesh": "Object_17",
+   "children": 0
+  },
+  {
+   "name": "������������������044_40",
+   "mesh": null,
+   "children": 3
+  },
+  {
+   "name": "������������������044_Plastic_R_3_0_41",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_63",
+   "mesh": "Object_18",
+   "children": 0
+  },
+  {
+   "name": "������������������044_L_Map_1_0_42",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_65",
+   "mesh": "Object_19",
+   "children": 0
+  },
+  {
+   "name": "������������������044_L_Map_2_0_43",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_67",
+   "mesh": "Object_20",
+   "children": 0
+  },
+  {
+   "name": "������������������047_44",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������047_CQ_Material_0_45",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_70",
+   "mesh": "Object_21",
+   "children": 0
+  },
+  {
+   "name": "������������������056_46",
+   "mesh": null,
+   "children": 3
+  },
+  {
+   "name": "������������������056_glass_Surr_0_47",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_73",
+   "mesh": "Object_22",
+   "children": 0
+  },
+  {
+   "name": "������������������056_glass_0_48",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_75",
+   "mesh": "Object_23",
+   "children": 0
+  },
+  {
+   "name": "������������������056_Plastic_No_Map_0_49",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_77",
+   "mesh": "Object_24",
+   "children": 0
+  },
+  {
+   "name": "houbeixiang_50",
+   "mesh": null,
+   "children": 6
+  },
+  {
+   "name": "houbeixiang_CQ_Material_0_51",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_80",
+   "mesh": "Object_25",
+   "children": 0
+  },
+  {
+   "name": "houbeixiang_glass_Surr_0_52",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_82",
+   "mesh": "Object_26",
+   "children": 0
+  },
+  {
+   "name": "houbeixiang_glass_0_53",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_84",
+   "mesh": "Object_27",
+   "children": 0
+  },
+  {
+   "name": "houbeixiang_Carp_P_color_0_54",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_86",
+   "mesh": "Object_28",
+   "children": 0
+  },
+  {
+   "name": "houbeixiang_R_Light_0_55",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_88",
+   "mesh": "Object_29",
+   "children": 0
+  },
+  {
+   "name": "houbeixiang_CHROME_0_56",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_90",
+   "mesh": "Object_30",
+   "children": 0
+  },
+  {
+   "name": "������������������063_57",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������063_CQ_Material_0_58",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_93",
+   "mesh": "Object_31",
+   "children": 0
+  },
+  {
+   "name": "DP01.001_59",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "DP01.001_CHASSIS_0_60",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_96",
+   "mesh": "Object_32",
+   "children": 0
+  },
+  {
+   "name": "SCP008_61",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "SCP008_BREAKS_0_62",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_99",
+   "mesh": "Object_33",
+   "children": 0
+  },
+  {
+   "name": "SCP009_63",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "SCP009_BREAKS_0_64",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_102",
+   "mesh": "Object_34",
+   "children": 0
+  },
+  {
+   "name": "SCP010_65",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "SCP010_BREAKS_0_66",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_105",
+   "mesh": "Object_35",
+   "children": 0
+  },
+  {
+   "name": "SCP011_67",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "SCP011_BREAKS_0_68",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_108",
+   "mesh": "Object_36",
+   "children": 0
+  },
+  {
+   "name": "������������������069_69",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������069_glass_0_70",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_111",
+   "mesh": "Object_37",
+   "children": 0
+  },
+  {
+   "name": "������������������070_71",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������070_glass_0_72",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_114",
+   "mesh": "Object_38",
+   "children": 0
+  },
+  {
+   "name": "������������������071_73",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������071_Plastic_No_Map_0_74",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_117",
+   "mesh": "Object_39",
+   "children": 0
+  },
+  {
+   "name": "������������������072_75",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������072_glass_Surr_0_76",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_120",
+   "mesh": "Object_40",
+   "children": 0
+  },
+  {
+   "name": "������������������073_77",
+   "mesh": null,
+   "children": 7
+  },
+  {
+   "name": "������������������073_Plastic_R_2_0_78",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_123",
+   "mesh": "Object_41",
+   "children": 0
+  },
+  {
+   "name": "������������������073_CQ_Material_0_79",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_125",
+   "mesh": "Object_42",
+   "children": 0
+  },
+  {
+   "name": "������������������073_Carp_P_color_0_80",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_127",
+   "mesh": "Object_43",
+   "children": 0
+  },
+  {
+   "name": "������������������073_Plastic_No_Map_0_81",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_129",
+   "mesh": "Object_44",
+   "children": 0
+  },
+  {
+   "name": "������������������073_glass_Surr_0_82",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_131",
+   "mesh": "Object_45",
+   "children": 0
+  },
+  {
+   "name": "������������������073_glass_0_83",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_133",
+   "mesh": "Object_46",
+   "children": 0
+  },
+  {
+   "name": "������������������073_Metal_Chrome_0_84",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_135",
+   "mesh": "Object_47",
+   "children": 0
+  },
+  {
+   "name": "������������������076.001_85",
+   "mesh": null,
+   "children": 5
+  },
+  {
+   "name": "������������������076.001_Plastic_R_2_0_86",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_138",
+   "mesh": "Object_48",
+   "children": 0
+  },
+  {
+   "name": "������������������076.001_CQ_Material_0_87",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_140",
+   "mesh": "Object_49",
+   "children": 0
+  },
+  {
+   "name": "������������������076.001_Plastic_No_Map_0_88",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_142",
+   "mesh": "Object_50",
+   "children": 0
+  },
+  {
+   "name": "������������������076.001_Metal_Chrome_0_89",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_144",
+   "mesh": "Object_51",
+   "children": 0
+  },
+  {
+   "name": "������������������076.001_glass_0_90",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_146",
+   "mesh": "Object_52",
+   "children": 0
+  },
+  {
+   "name": "������������������080_91",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������080_Carp_P_color_0_92",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_149",
+   "mesh": "Object_53",
+   "children": 0
+  },
+  {
+   "name": "������������������081_93",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������081_Carp_P_color_0_94",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_152",
+   "mesh": "Object_54",
+   "children": 0
+  },
+  {
+   "name": "������������������082_95",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������082_Plastic_No_Map_0_96",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_155",
+   "mesh": "Object_55",
+   "children": 0
+  },
+  {
+   "name": "������������������083_97",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������083_Plastic_No_Map_0_98",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_158",
+   "mesh": "Object_56",
+   "children": 0
+  },
+  {
+   "name": "������������������084_99",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������084_Plastic_No_Map_0_100",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_161",
+   "mesh": "Object_57",
+   "children": 0
+  },
+  {
+   "name": "������������������085_101",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������085_Plastic_No_Map_0_102",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_164",
+   "mesh": "Object_58",
+   "children": 0
+  },
+  {
+   "name": "������������������086_103",
+   "mesh": null,
+   "children": 5
+  },
+  {
+   "name": "������������������086_Plastic_R_2_0_104",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_167",
+   "mesh": "Object_59",
+   "children": 0
+  },
+  {
+   "name": "������������������086_CQ_Material_0_105",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_169",
+   "mesh": "Object_60",
+   "children": 0
+  },
+  {
+   "name": "������������������086_Plastic_No_Map_0_106",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_171",
+   "mesh": "Object_61",
+   "children": 0
+  },
+  {
+   "name": "������������������086_Metal_Chrome_0_107",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_173",
+   "mesh": "Object_62",
+   "children": 0
+  },
+  {
+   "name": "������������������086_glass_0_108",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_175",
+   "mesh": "Object_63",
+   "children": 0
+  },
+  {
+   "name": "������������������087_109",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������087_Lights_0_110",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_178",
+   "mesh": "Object_64",
+   "children": 0
+  },
+  {
+   "name": "������������������088_111",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������088_Lights_0_112",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_181",
+   "mesh": "Object_65",
+   "children": 0
+  },
+  {
+   "name": "������������������021_113",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������021_iN_p_0_114",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_184",
+   "mesh": "Object_66",
+   "children": 0
+  },
+  {
+   "name": "������������������089.001_115",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������089.001_Plastic_SH_0_116",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_187",
+   "mesh": "Object_67",
+   "children": 0
+  },
+  {
+   "name": "default090_117",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "default090_Metal_Chrome_0_118",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_190",
+   "mesh": "Object_68",
+   "children": 0
+  },
+  {
+   "name": "������������������048_119",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������048_Metal_Chrome_0_120",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_193",
+   "mesh": "Object_69",
+   "children": 0
+  },
+  {
+   "name": "������������������051_121",
+   "mesh": null,
+   "children": 2
+  },
+  {
+   "name": "������������������051_Metal_Chrome_0_122",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_196",
+   "mesh": "Object_70",
+   "children": 0
+  },
+  {
+   "name": "������������������051_Plastic_No_Map_0_123",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_198",
+   "mesh": "Object_71",
+   "children": 0
+  },
+  {
+   "name": "������������������065_124",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������065_Metal_Chrome_0_125",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_201",
+   "mesh": "Object_72",
+   "children": 0
+  },
+  {
+   "name": "������������������066_126",
+   "mesh": null,
+   "children": 2
+  },
+  {
+   "name": "������������������066_Metal_Chrome_0_127",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_204",
+   "mesh": "Object_73",
+   "children": 0
+  },
+  {
+   "name": "������������������066_Plastic_No_Map_0_128",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_206",
+   "mesh": "Object_74",
+   "children": 0
+  },
+  {
+   "name": "������������������067_129",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������067_Metal_Chrome_0_130",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_209",
+   "mesh": "Object_75",
+   "children": 0
+  },
+  {
+   "name": "������������������068_131",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������068_Metal_Chrome_0_132",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_212",
+   "mesh": "Object_76",
+   "children": 0
+  },
+  {
+   "name": "������������������095_133",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������095_CHASSIS_0_134",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_215",
+   "mesh": "Object_77",
+   "children": 0
+  },
+  {
+   "name": "������������������096.001_135",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������096.001_CHASSIS_0_136",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_218",
+   "mesh": "Object_78",
+   "children": 0
+  },
+  {
+   "name": "������������������074_137",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������074_Plastic_R_0_138",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_221",
+   "mesh": "Object_79",
+   "children": 0
+  },
+  {
+   "name": "������������������097_139",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������097_Plastic_R_0_140",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_224",
+   "mesh": "Object_80",
+   "children": 0
+  },
+  {
+   "name": "������������������098.001_141",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������098.001_Plastic_R_0_142",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_227",
+   "mesh": "Object_81",
+   "children": 0
+  },
+  {
+   "name": "������������������099.001_143",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������099.001_Plastic_R_0_144",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_230",
+   "mesh": "Object_82",
+   "children": 0
+  },
+  {
+   "name": "������������������101.001_145",
+   "mesh": null,
+   "children": 7
+  },
+  {
+   "name": "������������������101.001_Plastic_R_2_0_146",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_233",
+   "mesh": "Object_83",
+   "children": 0
+  },
+  {
+   "name": "������������������101.001_CQ_Material_0_147",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_235",
+   "mesh": "Object_84",
+   "children": 0
+  },
+  {
+   "name": "������������������101.001_Carp_P_color_0_148",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_237",
+   "mesh": "Object_85",
+   "children": 0
+  },
+  {
+   "name": "������������������101.001_Plastic_No_Map_0_149",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_239",
+   "mesh": "Object_86",
+   "children": 0
+  },
+  {
+   "name": "������������������101.001_glass_Surr_0_150",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_241",
+   "mesh": "Object_87",
+   "children": 0
+  },
+  {
+   "name": "������������������101.001_glass_0_151",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_243",
+   "mesh": "Object_88",
+   "children": 0
+  },
+  {
+   "name": "������������������101.001_Metal_Chrome_0_152",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_245",
+   "mesh": "Object_89",
+   "children": 0
+  },
+  {
+   "name": "������������������102.002_153",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������102.002_red_0_154",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_248",
+   "mesh": "Object_90",
+   "children": 0
+  },
+  {
+   "name": "������������������003.001_155",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������003.001_CQ_Material_0_156",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_251",
+   "mesh": "Object_91",
+   "children": 0
+  },
+  {
+   "name": "RootNode.011_157",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "01_158",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "01_standardSurface1_0_159",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_255",
+   "mesh": "Object_92",
+   "children": 0
+  },
+  {
+   "name": "RootNode.009_160",
+   "mesh": null,
+   "children": 2
+  },
+  {
+   "name": "Box001.001_161",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Box001.001_plate_0_162",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_259",
+   "mesh": "Object_93",
+   "children": 0
+  },
+  {
+   "name": "Box002_163",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Box002_plate_0_164",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_262",
+   "mesh": "Object_94",
+   "children": 0
+  },
+  {
+   "name": "RootNode.008_165",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������105.002_166",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������105.002_standardSurface1_0_167",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_266",
+   "mesh": "Object_95",
+   "children": 0
+  },
+  {
+   "name": "RootNode.007_168",
+   "mesh": null,
+   "children": 94
+  },
+  {
+   "name": "������������������092_169",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������092_Interior_Map_0_170",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_270",
+   "mesh": "Object_96",
+   "children": 0
+  },
+  {
+   "name": "������������������096_171",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������096_Plastic_No_Map_0_172",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_273",
+   "mesh": "Object_97",
+   "children": 0
+  },
+  {
+   "name": "Object1333355659_173",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object1333355659_Plastic_No_Map_0_174",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_276",
+   "mesh": "Object_98",
+   "children": 0
+  },
+  {
+   "name": "Object1333355820_175",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object1333355820_Plastic_No_Map_0_176",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_279",
+   "mesh": "Object_99",
+   "children": 0
+  },
+  {
+   "name": "Object1333355644_177",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object1333355644_Plastic_No_Map_0_178",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_282",
+   "mesh": "Object_100",
+   "children": 0
+  },
+  {
+   "name": "Object1333356039_179",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object1333356039_Plastic_No_Map_0_180",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_285",
+   "mesh": "Object_101",
+   "children": 0
+  },
+  {
+   "name": "������������������022_181",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������022_iN_p_0_182",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_288",
+   "mesh": "Object_102",
+   "children": 0
+  },
+  {
+   "name": "������������������020_183",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������020_iN_p_0_184",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_291",
+   "mesh": "Object_103",
+   "children": 0
+  },
+  {
+   "name": "������������������019_185",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������019_iN_p_0_186",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_294",
+   "mesh": "Object_104",
+   "children": 0
+  },
+  {
+   "name": "������������������018_187",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������018_iN_p_0_188",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_297",
+   "mesh": "Object_105",
+   "children": 0
+  },
+  {
+   "name": "������������������017_189",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������017_Metal_Chrome_0_190",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_300",
+   "mesh": "Object_106",
+   "children": 0
+  },
+  {
+   "name": "������������������016_191",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������016_iN_p_0_192",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_303",
+   "mesh": "Object_107",
+   "children": 0
+  },
+  {
+   "name": "������������������014_193",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������014_iN_p_0_194",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_306",
+   "mesh": "Object_108",
+   "children": 0
+  },
+  {
+   "name": "������������������011_195",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������011_iN_p_0_196",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_309",
+   "mesh": "Object_109",
+   "children": 0
+  },
+  {
+   "name": "������������������010_197",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������010_Metal_Chrome_0_198",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_312",
+   "mesh": "Object_110",
+   "children": 0
+  },
+  {
+   "name": "������������������009_199",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������009_iN_p_0_200",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_315",
+   "mesh": "Object_111",
+   "children": 0
+  },
+  {
+   "name": "������������������008_201",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������008_iN_p_0_202",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_318",
+   "mesh": "Object_112",
+   "children": 0
+  },
+  {
+   "name": "������������������007_203",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������007_iN_p_0_204",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_321",
+   "mesh": "Object_113",
+   "children": 0
+  },
+  {
+   "name": "������������������006_205",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������006_Metal_Chrome_0_206",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_324",
+   "mesh": "Object_114",
+   "children": 0
+  },
+  {
+   "name": "������������������005_207",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������005_iN_p_0_208",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_327",
+   "mesh": "Object_115",
+   "children": 0
+  },
+  {
+   "name": "������������������004_209",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������004_iN_p_0_210",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_330",
+   "mesh": "Object_116",
+   "children": 0
+  },
+  {
+   "name": "������������������003_211",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������003_Z_Map_0_212",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_333",
+   "mesh": "Object_117",
+   "children": 0
+  },
+  {
+   "name": "������������������098_213",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������098_chair_Map_0_214",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_336",
+   "mesh": "Object_118",
+   "children": 0
+  },
+  {
+   "name": "������������������099_215",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������099_chair_Map_0_216",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_339",
+   "mesh": "Object_119",
+   "children": 0
+  },
+  {
+   "name": "������������������100_217",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������100_chair_Map_0_218",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_342",
+   "mesh": "Object_120",
+   "children": 0
+  },
+  {
+   "name": "������������������101_219",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������101_chair_Map_0_220",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_345",
+   "mesh": "Object_121",
+   "children": 0
+  },
+  {
+   "name": "������������������102.001_221",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������102.001_chair_Map_0_222",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_348",
+   "mesh": "Object_122",
+   "children": 0
+  },
+  {
+   "name": "������������������103_223",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������103_chair_Map_0_224",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_351",
+   "mesh": "Object_123",
+   "children": 0
+  },
+  {
+   "name": "������������������104.001_225",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������104.001_chair_Map_0_226",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_354",
+   "mesh": "Object_124",
+   "children": 0
+  },
+  {
+   "name": "������������������105.001_227",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������105.001_chair_Map_0_228",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_357",
+   "mesh": "Object_125",
+   "children": 0
+  },
+  {
+   "name": "������������������106_229",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������106_chair_Map_0_230",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_360",
+   "mesh": "Object_126",
+   "children": 0
+  },
+  {
+   "name": "������������������107_231",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������107_chair_Map_0_232",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_363",
+   "mesh": "Object_127",
+   "children": 0
+  },
+  {
+   "name": "������������������108_233",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������108_chair_Map_0_234",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_366",
+   "mesh": "Object_128",
+   "children": 0
+  },
+  {
+   "name": "������������������109_235",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������109_chair_Map_0_236",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_369",
+   "mesh": "Object_129",
+   "children": 0
+  },
+  {
+   "name": "������������������110_237",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������110_chair_Map_0_238",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_372",
+   "mesh": "Object_130",
+   "children": 0
+  },
+  {
+   "name": "������������������111_239",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������111_chair_Map_0_240",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_375",
+   "mesh": "Object_131",
+   "children": 0
+  },
+  {
+   "name": "������������������112_241",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������112_chair_Map_0_242",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_378",
+   "mesh": "Object_132",
+   "children": 0
+  },
+  {
+   "name": "������������������113_243",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������113_chair_Map_0_244",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_381",
+   "mesh": "Object_133",
+   "children": 0
+  },
+  {
+   "name": "������������������114_245",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������114_chair_Map_0_246",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_384",
+   "mesh": "Object_134",
+   "children": 0
+  },
+  {
+   "name": "������������������115_247",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������115_Plastic_Chair_0_248",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_387",
+   "mesh": "Object_135",
+   "children": 0
+  },
+  {
+   "name": "������������������116_249",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������116_Plastic_Chair_0_250",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_390",
+   "mesh": "Object_136",
+   "children": 0
+  },
+  {
+   "name": "������������������117_251",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������117_Plastic_Chair_0_252",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_393",
+   "mesh": "Object_137",
+   "children": 0
+  },
+  {
+   "name": "������������������118_253",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������118_chair_Map_0_254",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_396",
+   "mesh": "Object_138",
+   "children": 0
+  },
+  {
+   "name": "������������������119_255",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������119_Plastic_Chair_0_256",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_399",
+   "mesh": "Object_139",
+   "children": 0
+  },
+  {
+   "name": "������������������120_257",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������120_Plastic_Chair_0_258",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_402",
+   "mesh": "Object_140",
+   "children": 0
+  },
+  {
+   "name": "������������������121_259",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������121_chair_Map_0_260",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_405",
+   "mesh": "Object_141",
+   "children": 0
+  },
+  {
+   "name": "������������������122_261",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������122_chair_Map_0_262",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_408",
+   "mesh": "Object_142",
+   "children": 0
+  },
+  {
+   "name": "������������������123_263",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������123_chair_Map_0_264",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_411",
+   "mesh": "Object_143",
+   "children": 0
+  },
+  {
+   "name": "������������������124_265",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������124_chair_Map_0_266",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_414",
+   "mesh": "Object_144",
+   "children": 0
+  },
+  {
+   "name": "������������������125_267",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������125_chair_Map_0_268",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_417",
+   "mesh": "Object_145",
+   "children": 0
+  },
+  {
+   "name": "������������������126_269",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������126_chair_Map_0_270",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_420",
+   "mesh": "Object_146",
+   "children": 0
+  },
+  {
+   "name": "������������������127_271",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������127_chair_Map_0_272",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_423",
+   "mesh": "Object_147",
+   "children": 0
+  },
+  {
+   "name": "������������������128_273",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������128_chair_Map_0_274",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_426",
+   "mesh": "Object_148",
+   "children": 0
+  },
+  {
+   "name": "������������������129_275",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������129_chair_Map_0_276",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_429",
+   "mesh": "Object_149",
+   "children": 0
+  },
+  {
+   "name": "������������������130_277",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������130_chair_Map_0_278",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_432",
+   "mesh": "Object_150",
+   "children": 0
+  },
+  {
+   "name": "������������������131_279",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������131_chair_Map_0_280",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_435",
+   "mesh": "Object_151",
+   "children": 0
+  },
+  {
+   "name": "������������������132_281",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������132_chair_Map_0_282",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_438",
+   "mesh": "Object_152",
+   "children": 0
+  },
+  {
+   "name": "������������������133_283",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������133_chair_Map_0_284",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_441",
+   "mesh": "Object_153",
+   "children": 0
+  },
+  {
+   "name": "������������������134_285",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������134_chair_Map_0_286",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_444",
+   "mesh": "Object_154",
+   "children": 0
+  },
+  {
+   "name": "������������������135_287",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������135_chair_Map_0_288",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_447",
+   "mesh": "Object_155",
+   "children": 0
+  },
+  {
+   "name": "������������������136_289",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������136_chair_Map_0_290",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_450",
+   "mesh": "Object_156",
+   "children": 0
+  },
+  {
+   "name": "������������������137_291",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������137_chair_Map_0_292",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_453",
+   "mesh": "Object_157",
+   "children": 0
+  },
+  {
+   "name": "������������������138_293",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������138_chair_Map_0_294",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_456",
+   "mesh": "Object_158",
+   "children": 0
+  },
+  {
+   "name": "������������������139_295",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������139_chair_Map_0_296",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_459",
+   "mesh": "Object_159",
+   "children": 0
+  },
+  {
+   "name": "������������������140_297",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������140_chair_Map_0_298",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_462",
+   "mesh": "Object_160",
+   "children": 0
+  },
+  {
+   "name": "������������������141_299",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������141_Plastic_Chair_0_300",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_465",
+   "mesh": "Object_161",
+   "children": 0
+  },
+  {
+   "name": "������������������142_301",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������142_chair_Map_0_302",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_468",
+   "mesh": "Object_162",
+   "children": 0
+  },
+  {
+   "name": "������������������143_303",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������143_chair_Map_0_304",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_471",
+   "mesh": "Object_163",
+   "children": 0
+  },
+  {
+   "name": "������������������144_305",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������144_Plas_Int_0_306",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_474",
+   "mesh": "Object_164",
+   "children": 0
+  },
+  {
+   "name": "������������������145_307",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������145_Plas_Int_0_308",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_477",
+   "mesh": "Object_165",
+   "children": 0
+  },
+  {
+   "name": "������������������146_309",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������146_Plas_Int_0_310",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_480",
+   "mesh": "Object_166",
+   "children": 0
+  },
+  {
+   "name": "������������������147_311",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������147_Plas_Int_0_312",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_483",
+   "mesh": "Object_167",
+   "children": 0
+  },
+  {
+   "name": "������������������148_313",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������148_Plas_Int_0_314",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_486",
+   "mesh": "Object_168",
+   "children": 0
+  },
+  {
+   "name": "������������������149_315",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������149_Plas_Int_0_316",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_489",
+   "mesh": "Object_169",
+   "children": 0
+  },
+  {
+   "name": "������������������150_317",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������150_Plas_Int_0_318",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_492",
+   "mesh": "Object_170",
+   "children": 0
+  },
+  {
+   "name": "������������������151_319",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������151_Plas_Int_0_320",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_495",
+   "mesh": "Object_171",
+   "children": 0
+  },
+  {
+   "name": "������������������152_321",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������152_Plas_Int_0_322",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_498",
+   "mesh": "Object_172",
+   "children": 0
+  },
+  {
+   "name": "������������������153_323",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������153_Metal_Chrome_0_324",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_501",
+   "mesh": "Object_173",
+   "children": 0
+  },
+  {
+   "name": "������������������154_325",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������154_Plas_Int_0_326",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_504",
+   "mesh": "Object_174",
+   "children": 0
+  },
+  {
+   "name": "������������������155_327",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������155_z_Map_2_0_328",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_507",
+   "mesh": "Object_175",
+   "children": 0
+  },
+  {
+   "name": "������������������156_329",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������156_Plas_Int_0_330",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_510",
+   "mesh": "Object_176",
+   "children": 0
+  },
+  {
+   "name": "������������������157_331",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������157_Plas_Int_0_332",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_513",
+   "mesh": "Object_177",
+   "children": 0
+  },
+  {
+   "name": "������������������158_333",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������158_z_Map_2_0_334",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_516",
+   "mesh": "Object_178",
+   "children": 0
+  },
+  {
+   "name": "������������������159_335",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������159_SW_B_0_336",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_519",
+   "mesh": "Object_179",
+   "children": 0
+  },
+  {
+   "name": "������������������160_337",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������160_INTERIOR_Leather_0_338",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_522",
+   "mesh": "Object_180",
+   "children": 0
+  },
+  {
+   "name": "������������������161_339",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������161_INTERIOR_Leather_0_340",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_525",
+   "mesh": "Object_181",
+   "children": 0
+  },
+  {
+   "name": "������������������162_341",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������162_Metal_Chrome_0_342",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_528",
+   "mesh": "Object_182",
+   "children": 0
+  },
+  {
+   "name": "������������������163_343",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������163_INTERIOR_Leather_0_344",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_531",
+   "mesh": "Object_183",
+   "children": 0
+  },
+  {
+   "name": "������������������164_345",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������164_SW_B_0_346",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_534",
+   "mesh": "Object_184",
+   "children": 0
+  },
+  {
+   "name": "������������������165_347",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������165_INTERIOR_Leather_0_348",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_537",
+   "mesh": "Object_185",
+   "children": 0
+  },
+  {
+   "name": "������������������166_349",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������166_INTERIOR_Leather_0_350",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_540",
+   "mesh": "Object_186",
+   "children": 0
+  },
+  {
+   "name": "������������������167_351",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������167_INTERIOR_Leather_0_352",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_543",
+   "mesh": "Object_187",
+   "children": 0
+  },
+  {
+   "name": "������������������168_353",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������168_INTERIOR_Leather_0_354",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_546",
+   "mesh": "Object_188",
+   "children": 0
+  },
+  {
+   "name": "������������������169_355",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "������������������169_INTERIOR_Leather_0_356",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_549",
+   "mesh": "Object_189",
+   "children": 0
+  },
+  {
+   "name": "RootNode.002_357",
+   "mesh": null,
+   "children": 4
+  },
+  {
+   "name": "luntai003_358",
+   "mesh": null,
+   "children": 9
+  },
+  {
+   "name": "polySurface1_359",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "polySurface1_tire_0_360",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_554",
+   "mesh": "Object_190",
+   "children": 0
+  },
+  {
+   "name": "polySurface2_361",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "polySurface2_rimB_0_362",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_557",
+   "mesh": "Object_191",
+   "children": 0
+  },
+  {
+   "name": "polySurface3_363",
+   "mesh": null,
+   "children": 2
+  },
+  {
+   "name": "polySurface3_plastic_rim_0_364",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_560",
+   "mesh": "Object_192",
+   "children": 0
+  },
+  {
+   "name": "polySurface3_metal_Rim_0_365",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_562",
+   "mesh": "Object_193",
+   "children": 0
+  },
+  {
+   "name": "polySurface4_366",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "polySurface4_metal_Rim_0_367",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_565",
+   "mesh": "Object_194",
+   "children": 0
+  },
+  {
+   "name": "polySurface5_368",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "polySurface5_metal_Rim_0_369",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_568",
+   "mesh": "Object_195",
+   "children": 0
+  },
+  {
+   "name": "polySurface6_370",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "polySurface6_metal_Rim_0_371",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_571",
+   "mesh": "Object_196",
+   "children": 0
+  },
+  {
+   "name": "polySurface7_372",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "polySurface7_metal_Rim_0_373",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_574",
+   "mesh": "Object_197",
+   "children": 0
+  },
+  {
+   "name": "polySurface8_374",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "polySurface8_metal_Rim_0_375",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_577",
+   "mesh": "Object_198",
+   "children": 0
+  },
+  {
+   "name": "polySurface9_376",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "polySurface9_metal_Rim_0_377",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_580",
+   "mesh": "Object_199",
+   "children": 0
+  },
+  {
+   "name": "luntai004_378",
+   "mesh": null,
+   "children": 9
+  },
+  {
+   "name": "polySurface1_379",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "polySurface1_tire_0_380",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_584",
+   "mesh": "Object_200",
+   "children": 0
+  },
+  {
+   "name": "polySurface2_381",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "polySurface2_rimB_0_382",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_587",
+   "mesh": "Object_201",
+   "children": 0
+  },
+  {
+   "name": "polySurface3_383",
+   "mesh": null,
+   "children": 2
+  },
+  {
+   "name": "polySurface3_plastic_rim_0_384",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_590",
+   "mesh": "Object_202",
+   "children": 0
+  },
+  {
+   "name": "polySurface3_metal_Rim_0_385",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_592",
+   "mesh": "Object_203",
+   "children": 0
+  },
+  {
+   "name": "polySurface4_386",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "polySurface4_metal_Rim_0_387",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_595",
+   "mesh": "Object_204",
+   "children": 0
+  },
+  {
+   "name": "polySurface5_388",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "polySurface5_metal_Rim_0_389",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_598",
+   "mesh": "Object_205",
+   "children": 0
+  },
+  {
+   "name": "polySurface6_390",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "polySurface6_metal_Rim_0_391",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_601",
+   "mesh": "Object_206",
+   "children": 0
+  },
+  {
+   "name": "polySurface7_392",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "polySurface7_metal_Rim_0_393",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_604",
+   "mesh": "Object_207",
+   "children": 0
+  },
+  {
+   "name": "polySurface8_394",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "polySurface8_metal_Rim_0_395",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_607",
+   "mesh": "Object_208",
+   "children": 0
+  },
+  {
+   "name": "polySurface9_396",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "polySurface9_metal_Rim_0_397",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_610",
+   "mesh": "Object_209",
+   "children": 0
+  },
+  {
+   "name": "luntai005_398",
+   "mesh": null,
+   "children": 9
+  },
+  {
+   "name": "polySurface1_399",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "polySurface1_tire_0_400",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_614",
+   "mesh": "Object_210",
+   "children": 0
+  },
+  {
+   "name": "polySurface2_401",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "polySurface2_rimB_0_402",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_617",
+   "mesh": "Object_211",
+   "children": 0
+  },
+  {
+   "name": "polySurface3_403",
+   "mesh": null,
+   "children": 2
+  },
+  {
+   "name": "polySurface3_plastic_rim_0_404",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_620",
+   "mesh": "Object_212",
+   "children": 0
+  },
+  {
+   "name": "polySurface3_metal_Rim_0_405",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_622",
+   "mesh": "Object_213",
+   "children": 0
+  },
+  {
+   "name": "polySurface4_406",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "polySurface4_metal_Rim_0_407",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_625",
+   "mesh": "Object_214",
+   "children": 0
+  },
+  {
+   "name": "polySurface5_408",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "polySurface5_metal_Rim_0_409",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_628",
+   "mesh": "Object_215",
+   "children": 0
+  },
+  {
+   "name": "polySurface6_410",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "polySurface6_metal_Rim_0_411",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_631",
+   "mesh": "Object_216",
+   "children": 0
+  },
+  {
+   "name": "polySurface7_412",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "polySurface7_metal_Rim_0_413",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_634",
+   "mesh": "Object_217",
+   "children": 0
+  },
+  {
+   "name": "polySurface8_414",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "polySurface8_metal_Rim_0_415",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_637",
+   "mesh": "Object_218",
+   "children": 0
+  },
+  {
+   "name": "polySurface9_416",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "polySurface9_metal_Rim_0_417",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_640",
+   "mesh": "Object_219",
+   "children": 0
+  },
+  {
+   "name": "luntai006_418",
+   "mesh": null,
+   "children": 9
+  },
+  {
+   "name": "polySurface1_419",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "polySurface1_tire_0_420",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_644",
+   "mesh": "Object_220",
+   "children": 0
+  },
+  {
+   "name": "polySurface2_421",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "polySurface2_rimB_0_422",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_647",
+   "mesh": "Object_221",
+   "children": 0
+  },
+  {
+   "name": "polySurface3_423",
+   "mesh": null,
+   "children": 2
+  },
+  {
+   "name": "polySurface3_plastic_rim_0_424",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_650",
+   "mesh": "Object_222",
+   "children": 0
+  },
+  {
+   "name": "polySurface3_metal_Rim_0_425",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_652",
+   "mesh": "Object_223",
+   "children": 0
+  },
+  {
+   "name": "polySurface4_426",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "polySurface4_metal_Rim_0_427",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_655",
+   "mesh": "Object_224",
+   "children": 0
+  },
+  {
+   "name": "polySurface5_428",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "polySurface5_metal_Rim_0_429",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_658",
+   "mesh": "Object_225",
+   "children": 0
+  },
+  {
+   "name": "polySurface6_430",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "polySurface6_metal_Rim_0_431",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_661",
+   "mesh": "Object_226",
+   "children": 0
+  },
+  {
+   "name": "polySurface7_432",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "polySurface7_metal_Rim_0_433",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_664",
+   "mesh": "Object_227",
+   "children": 0
+  },
+  {
+   "name": "polySurface8_434",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "polySurface8_metal_Rim_0_435",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_667",
+   "mesh": "Object_228",
+   "children": 0
+  },
+  {
+   "name": "polySurface9_436",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "polySurface9_metal_Rim_0_437",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_670",
+   "mesh": "Object_229",
+   "children": 0
+  }
+ ]
+}

@@ -1,0 +1,640 @@
+{
+ "tris": 258192,
+ "nodes": [
+  {
+   "name": "Sketchfab_model",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "USDRoot",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "scene",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Meshes",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Sketchfab_model",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "FINAL_MODEL_2_fbx",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "RootNode",
+   "mesh": null,
+   "children": 25
+  },
+  {
+   "name": "H_Badge_Badge_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022BadgeA_Material",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Badge_Badge_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022BadgeA_Material_H_Hyundai_ElantraNRewardRecycled_2022BadgeA_Material1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Badge_Badge_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022BadgeA_Material_H_Hyundai_ElantraNRewardRecycled_2022BadgeA_Material1_0",
+   "mesh": "H_Badge_Badge_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022BadgeA_Material_H_Hyundai_ElantraNRewardRecycled_2022BadgeA_Material1_0",
+   "children": 0
+  },
+  {
+   "name": "H_Grille5_Grille5_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille5A_Material",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Grille5_Grille5_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille5A_Material_H_Hyundai_ElantraNRewardRecycled_2022Grille5A_Material1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Grille5_Grille5_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille5A_Material_H_Hyundai_ElantraNRewardRecycled_2022Grille5A_Material1_0",
+   "mesh": "H_Grille5_Grille5_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille5A_Material_H_Hyundai_ElantraNRewardRecycled_2022Grille5A_Material1_0",
+   "children": 0
+  },
+  {
+   "name": "H_Grille6_Grille6_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille6A_Material",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Grille6_Grille6_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille6A_Material_H_Hyundai_ElantraNRewardRecycled_2022Grille6A_Material1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Grille6_Grille6_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille6A_Material_H_Hyundai_ElantraNRewardRecycled_2022Grille6A_Material1_0",
+   "mesh": "H_Grille6_Grille6_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille6A_Material_H_Hyundai_ElantraNRewardRecycled_2022Grille6A_Material1_0",
+   "children": 0
+  },
+  {
+   "name": "H_Grille7_Grille7_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille7A_Material",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Grille7_Grille7_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille7A_Material_H_Hyundai_ElantraNRewardRecycled_2022Grille7A_Material1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Grille7_Grille7_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille7A_Material_H_Hyundai_ElantraNRewardRecycled_2022Grille7A_Material1_0",
+   "mesh": "H_Grille7_Grille7_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille7A_Material_H_Hyundai_ElantraNRewardRecycled_2022Grille7A_Material1_0",
+   "children": 0
+  },
+  {
+   "name": "H_Grille8_Grille8_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille8A_Material",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Grille8_Grille8_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille8A_Material_H_Hyundai_ElantraNRewardRecycled_2022Grille8A_Material1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Grille8_Grille8_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille8A_Material_H_Hyundai_ElantraNRewardRecycled_2022Grille8A_Material1_0",
+   "mesh": "H_Grille8_Grille8_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille8A_Material_H_Hyundai_ElantraNRewardRecycled_2022Grille8A_Material1_0",
+   "children": 0
+  },
+  {
+   "name": "H_Grille9_Grille9_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille9A_Material",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Grille9_Grille9_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille9A_Material_H_Hyundai_ElantraNRewardRecycled_2022Grille9A_Material1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Grille9_Grille9_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille9A_Material_H_Hyundai_ElantraNRewardRecycled_2022Grille9A_Material1_0",
+   "mesh": "H_Grille9_Grille9_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille9A_Material_H_Hyundai_ElantraNRewardRecycled_2022Grille9A_Material1_0",
+   "children": 0
+  },
+  {
+   "name": "H_InteriorTilling_InteriorTilling_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022InteriorTillingA_Material",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_InteriorTilling_InteriorTilling_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022InteriorTillingA_Material_H_Hyundai_ElantraNRewardRecycled_2022InteriorTillingA_Material1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_InteriorTilling_InteriorTilling_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022InteriorTillingA_Material_H_Hyundai_ElantraNRewardRecycled_2022InteriorTillingA_Material1_0",
+   "mesh": "H_InteriorTilling_InteriorTilling_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022InteriorTillingA_Material_H_Hyundai_ElantraNRewardRecycled_2022InteriorTillingA_Material1_0",
+   "children": 0
+  },
+  {
+   "name": "H_Interior_Interior_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022InteriorA_Material",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Interior_Interior_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022InteriorA_Material_H_Hyundai_ElantraNRewardRecycled_2022InteriorA_Material1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Interior_Interior_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022InteriorA_Material_H_Hyundai_ElantraNRewardRecycled_2022InteriorA_Material1_0",
+   "mesh": "H_Interior_Interior_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022InteriorA_Material_H_Hyundai_ElantraNRewardRecycled_2022InteriorA_Material1_0",
+   "children": 0
+  },
+  {
+   "name": "H_Light_001_Light_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022LightA_Material",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Light_001_Light_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022LightA_Material_H_Hyundai_ElantraNRewardRecycled_2022LightA_Material1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Light_001_Light_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022LightA_Material_H_Hyundai_ElantraNRewardRecycled_2022LightA_Material1_0",
+   "mesh": "H_Light_001_Light_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022LightA_Material_H_Hyundai_ElantraNRewardRecycled_2022LightA_Material1_0",
+   "children": 0
+  },
+  {
+   "name": "H_Base_Base_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Base_Material",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Base_Base_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Base_Material_H_Hyundai_ElantraNRewardRecycled_2022Base_Material1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Base_Base_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Base_Material_H_Hyundai_ElantraNRewardRecycled_2022Base_Material1_0",
+   "mesh": "H_Base_Base_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Base_Material_H_Hyundai_ElantraNRewardRecycled_2022Base_Material1_0",
+   "children": 0
+  },
+  {
+   "name": "H_ManufacturerPlate_ManufacturerPlate_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022ManufacturerPlateA_Material",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_ManufacturerPlate_ManufacturerPlate_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022ManufacturerPlateA_Material_H_Hyundai_ElantraNRewardRecycled_2022ManufacturerPlateA_Material1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_ManufacturerPlate_ManufacturerPlate_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022ManufacturerPlateA_Material_H_Hyundai_ElantraNRewardRecycled_2022ManufacturerPlateA_Material1_0",
+   "mesh": "H_ManufacturerPlate_ManufacturerPlate_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022ManufacturerPlateA_Material_H_Hyundai_ElantraNRewardRecycled_2022ManufacturerPlateA_Material1_0",
+   "children": 0
+  },
+  {
+   "name": "H_Paint_Paint_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Paint_Material",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Paint_Paint_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Paint_Material_H_Hyundai_ElantraNRewardRecycled_2022Paint_Material1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Paint_Paint_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Paint_Material_H_Hyundai_ElantraNRewardRecycled_2022Paint_Material1_0",
+   "mesh": "H_Paint_Paint_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Paint_Material_H_Hyundai_ElantraNRewardRecycled_2022Paint_Material1_0",
+   "children": 0
+  },
+  {
+   "name": "H_Carbon1_Carbon1_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Carbon1_Material",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Carbon1_Carbon1_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Carbon1_Material_H_Hyundai_ElantraNRewardRecycled_2022Carbon1_Material1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Carbon1_Carbon1_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Carbon1_Material_H_Hyundai_ElantraNRewardRecycled_2022Carbon1_Material1_0",
+   "mesh": "H_Carbon1_Carbon1_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Carbon1_Material_H_Hyundai_ElantraNRewardRecycled_2022Carbon1_Material1_0",
+   "children": 0
+  },
+  {
+   "name": "H_Coloured_Coloured_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Coloured_Material",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Coloured_Coloured_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Coloured_Material_H_Hyundai_ElantraNRewardRecycled_2022Coloured_Material1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Coloured_Coloured_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Coloured_Material_H_Hyundai_ElantraNRewardRecycled_2022Coloured_Material1_0",
+   "mesh": "H_Coloured_Coloured_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Coloured_Material_H_Hyundai_ElantraNRewardRecycled_2022Coloured_Material1_0",
+   "children": 0
+  },
+  {
+   "name": "H_Engine_Engine_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022EngineA_Material",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Engine_Engine_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022EngineA_Material_H_Hyundai_ElantraNRewardRecycled_2022EngineA_Material1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Engine_Engine_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022EngineA_Material_H_Hyundai_ElantraNRewardRecycled_2022EngineA_Material1_0",
+   "mesh": "H_Engine_Engine_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022EngineA_Material_H_Hyundai_ElantraNRewardRecycled_2022EngineA_Material1_0",
+   "children": 0
+  },
+  {
+   "name": "H_SeatBelt_Geo_lodA_SeatBelt_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022SeatBelt_Material",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_SeatBelt_Geo_lodA_SeatBelt_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022SeatBelt_Material_H_Hyundai_ElantraNRewardRecycled_2022Coloured_Material1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_SeatBelt_Geo_lodA_SeatBelt_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022SeatBelt_Material_H_Hyundai_ElantraNRewardRecycled_2022Coloured_Material1_0",
+   "mesh": "H_SeatBelt_Geo_lodA_SeatBelt_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022SeatBelt_Material_H_Hyundai_ElantraNRewardRecycled_2022Coloured_Material1_0",
+   "children": 0
+  },
+  {
+   "name": "H_Textured_Geo_lodA_Textured_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022TexturedA_Material",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Textured_Geo_lodA_Textured_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022TexturedA_Material_H_Hyundai_ElantraNRewardRecycled_2022TexturedA_Material1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Textured_Geo_lodA_Textured_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022TexturedA_Material_H_Hyundai_ElantraNRewardRecycled_2022TexturedA_Material1_0",
+   "mesh": "H_Textured_Geo_lodA_Textured_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022TexturedA_Material_H_Hyundai_ElantraNRewardRecycled_2022TexturedA_Material1_0",
+   "children": 0
+  },
+  {
+   "name": "H_WindowInside_WindowInside_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022WindowInside_Material",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_WindowInside_WindowInside_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022WindowInside_Material_H_Hyundai_ElantraNRewardRecycled_2022Window_Material1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_WindowInside_WindowInside_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022WindowInside_Material_H_Hyundai_ElantraNRewardRecycled_2022Window_Material1_0",
+   "mesh": "H_WindowInside_WindowInside_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022WindowInside_Material_H_Hyundai_ElantraNRewardRecycled_2022Window_Material1_0",
+   "children": 0
+  },
+  {
+   "name": "H_Window_Window_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Window_Material",
+   "mesh": null,
+   "children": 2
+  },
+  {
+   "name": "H_Window_Window_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Window_Material_H_Hyundai_ElantraNRewardRecycled_2022Window_Material1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Window_Window_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Window_Material_H_Hyundai_ElantraNRewardRecycled_2022Window_Material1_0",
+   "mesh": "H_Window_Window_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Window_Material_H_Hyundai_ElantraNRewardRecycled_2022Window_Material1_0",
+   "children": 0
+  },
+  {
+   "name": "H_Window_Window_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Window_Material_red_glass_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Window_Window_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Window_Material_red_glass_0",
+   "mesh": "H_Window_Window_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Window_Material_red_glass_0",
+   "children": 0
+  },
+  {
+   "name": "H_Grille1_Grille1_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille1A_Material",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Grille1_Grille1_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille1A_Material_H_Hyundai_ElantraNRewardRecycled_2022Grille1A_Material1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Grille1_Grille1_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille1A_Material_H_Hyundai_ElantraNRewardRecycled_2022Grille1A_Material1_0",
+   "mesh": "H_Grille1_Grille1_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille1A_Material_H_Hyundai_ElantraNRewardRecycled_2022Grille1A_Material1_0",
+   "children": 0
+  },
+  {
+   "name": "H_Grille2_Grille2_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille2A_Material",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Grille2_Grille2_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille2A_Material_H_Hyundai_ElantraNRewardRecycled_2022Grille2A_Material1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Grille2_Grille2_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille2A_Material_H_Hyundai_ElantraNRewardRecycled_2022Grille2A_Material1_0",
+   "mesh": "H_Grille2_Grille2_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille2A_Material_H_Hyundai_ElantraNRewardRecycled_2022Grille2A_Material1_0",
+   "children": 0
+  },
+  {
+   "name": "H_Grille3_Grille3_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille3A_Material",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Grille3_Grille3_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille3A_Material_H_Hyundai_ElantraNRewardRecycled_2022Grille3A_Material1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Grille3_Grille3_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille3A_Material_H_Hyundai_ElantraNRewardRecycled_2022Grille3A_Material1_0",
+   "mesh": "H_Grille3_Grille3_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille3A_Material_H_Hyundai_ElantraNRewardRecycled_2022Grille3A_Material1_0",
+   "children": 0
+  },
+  {
+   "name": "H_Grille4_Grille4_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille4A_Material",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Grille4_Grille4_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille4A_Material_H_Hyundai_ElantraNRewardRecycled_2022Grille4A_Material1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Grille4_Grille4_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille4A_Material_H_Hyundai_ElantraNRewardRecycled_2022Grille4A_Material1_0",
+   "mesh": "H_Grille4_Grille4_Geo_lodA_Hyundai_ElantraNRewardRecycled_2022Grille4A_Material_H_Hyundai_ElantraNRewardRecycled_2022Grille4A_Material1_0",
+   "children": 0
+  },
+  {
+   "name": "H_Interior_Emmessive_Interior_Geo_lodA_001_Hyundai_ElantraNRewardRecycled_2022InteriorA_Material",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Interior_Emmessive_Interior_Geo_lodA_001_Hyundai_ElantraNRewardRecycled_2022InteriorA_Material_H_Hyundai_ElantraNRewardRecycled_2022InteriorA_Emmessvei1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Interior_Emmessive_Interior_Geo_lodA_001_Hyundai_ElantraNRewardRecycled_2022InteriorA_Material_H_Hyundai_ElantraNRewardRecycled_2022InteriorA_Emmessvei1_0",
+   "mesh": "H_Interior_Emmessive_Interior_Geo_lodA_001_Hyundai_ElantraNRewardRecycled_2022InteriorA_Material_H_Hyundai_ElantraNRewardRecycled_2022InteriorA_Emmessvei1_0",
+   "children": 0
+  },
+  {
+   "name": "Wheel1A_3D",
+   "mesh": null,
+   "children": 5
+  },
+  {
+   "name": "_DWheel_Front_L",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Wheel_1A_LF_Combined3DWheel_3DWheel_Front_LInstance1_Src4_043_Hyundai_ElantraNRewardRecycled_2022_Wheel1A_3D_3DWheel2A_Materi",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Wheel_1A_LF_Combined3DWheel_3DWheel_Front_LInstance1_Src4_043_Hyundai_ElantraNRewardRecycled_2022_Wheel1A_3D_3DWheel2A_Materi_H_Hyundai_ElantraNRewardRecycled_2022_Wheel2A_3D_3DWheel1A_Materi1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Wheel_1A_LF_Combined3DWheel_3DWheel_Front_LInstance1_Src4_043_Hyundai_ElantraNRewardRecycled_2022_Wheel1A_3D_3DWheel2A_Materi_H_Hyundai_ElantraNRewardRecycled_2022_Wheel2A_3D_3DWheel1A_Materi1_0",
+   "mesh": "H_Wheel_1A_LF_Combined3DWheel_3DWheel_Front_LInstance1_Src4_043_Hyundai_ElantraNRewardRecycled_2022_Wheel1A_3D_3DWheel2A_Materi_H_Hyundai_ElantraNRewardRecycled_2022_Wheel2A_3D_3DWheel1A_Materi1_0",
+   "children": 0
+  },
+  {
+   "name": "_DWheel_Front_R",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Wheel_1A_RF_Combined3DWheel_3DWheel_Front_LInstance1_Src4_044_Hyundai_ElantraNRewardRecycled_2022_Wheel1A_3D_3DWheel2A_Materi",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Wheel_1A_RF_Combined3DWheel_3DWheel_Front_LInstance1_Src4_044_Hyundai_ElantraNRewardRecycled_2022_Wheel1A_3D_3DWheel2A_Materi_H_Hyundai_ElantraNRewardRecycled_2022_Wheel2A_3D_3DWheel1A_Materi1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Wheel_1A_RF_Combined3DWheel_3DWheel_Front_LInstance1_Src4_044_Hyundai_ElantraNRewardRecycled_2022_Wheel1A_3D_3DWheel2A_Materi_H_Hyundai_ElantraNRewardRecycled_2022_Wheel2A_3D_3DWheel1A_Materi1_0",
+   "mesh": "H_Wheel_1A_RF_Combined3DWheel_3DWheel_Front_LInstance1_Src4_044_Hyundai_ElantraNRewardRecycled_2022_Wheel1A_3D_3DWheel2A_Materi_H_Hyundai_ElantraNRewardRecycled_2022_Wheel2A_3D_3DWheel1A_Materi1_0",
+   "children": 0
+  },
+  {
+   "name": "_DWheel_Rear_L",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Wheel_1A_LR_Combined3DWheel_3DWheel_Front_LInstance1_Src4_045_Hyundai_ElantraNRewardRecycled_2022_Wheel1A_3D_3DWheel2A_Materi",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Wheel_1A_LR_Combined3DWheel_3DWheel_Front_LInstance1_Src4_045_Hyundai_ElantraNRewardRecycled_2022_Wheel1A_3D_3DWheel2A_Materi_H_Hyundai_ElantraNRewardRecycled_2022_Wheel2A_3D_3DWheel1A_Materi1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Wheel_1A_LR_Combined3DWheel_3DWheel_Front_LInstance1_Src4_045_Hyundai_ElantraNRewardRecycled_2022_Wheel1A_3D_3DWheel2A_Materi_H_Hyundai_ElantraNRewardRecycled_2022_Wheel2A_3D_3DWheel1A_Materi1_0",
+   "mesh": "H_Wheel_1A_LR_Combined3DWheel_3DWheel_Front_LInstance1_Src4_045_Hyundai_ElantraNRewardRecycled_2022_Wheel1A_3D_3DWheel2A_Materi_H_Hyundai_ElantraNRewardRecycled_2022_Wheel2A_3D_3DWheel1A_Materi1_0",
+   "children": 0
+  },
+  {
+   "name": "_DWheel_Rear_R",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Wheel_1A_RR_Combined3DWheel_3DWheel_Front_LInstance1_Src4_Hyundai_ElantraNRewardRecycled_2022_Wheel1A_3D_3DWheel2A_Materi",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Wheel_1A_RR_Combined3DWheel_3DWheel_Front_LInstance1_Src4_Hyundai_ElantraNRewardRecycled_2022_Wheel1A_3D_3DWheel2A_Materi_H_Hyundai_ElantraNRewardRecycled_2022_Wheel2A_3D_3DWheel1A_Materi1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Wheel_1A_RR_Combined3DWheel_3DWheel_Front_LInstance1_Src4_Hyundai_ElantraNRewardRecycled_2022_Wheel1A_3D_3DWheel2A_Materi_H_Hyundai_ElantraNRewardRecycled_2022_Wheel2A_3D_3DWheel1A_Materi1_0",
+   "mesh": "H_Wheel_1A_RR_Combined3DWheel_3DWheel_Front_LInstance1_Src4_Hyundai_ElantraNRewardRecycled_2022_Wheel1A_3D_3DWheel2A_Materi_H_Hyundai_ElantraNRewardRecycled_2022_Wheel2A_3D_3DWheel1A_Materi1_0",
+   "children": 0
+  },
+  {
+   "name": "Calliper1_A_A_Clone_",
+   "mesh": null,
+   "children": 4
+  },
+  {
+   "name": "Calliper_Front_L",
+   "mesh": null,
+   "children": 2
+  },
+  {
+   "name": "CalliperBadge_Front_L",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Calliper_LF_CombinedCalliperZoneCalliperZone_Front_LInstance1_Src4_004_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zo1",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Calliper_LF_CombinedCalliperZoneCalliperZone_Front_LInstance1_Src4_004_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zo1_H_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperBadgeA_Mat1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Calliper_LF_CombinedCalliperZoneCalliperZone_Front_LInstance1_Src4_004_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zo1_H_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperBadgeA_Mat1_0",
+   "mesh": "H_Calliper_LF_CombinedCalliperZoneCalliperZone_Front_LInstance1_Src4_004_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zo1_H_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperBadgeA_Mat1_0",
+   "children": 0
+  },
+  {
+   "name": "CalliperZone_Front_L",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Calliper_LF_CombinedCalliperZoneCalliperZone_Front_LInstance1_Src4_004_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zo",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Calliper_LF_CombinedCalliperZoneCalliperZone_Front_LInstance1_Src4_004_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zo_H_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zone_Mat1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Calliper_LF_CombinedCalliperZoneCalliperZone_Front_LInstance1_Src4_004_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zo_H_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zone_Mat1_0",
+   "mesh": "H_Calliper_LF_CombinedCalliperZoneCalliperZone_Front_LInstance1_Src4_004_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zo_H_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zone_Mat1_0",
+   "children": 0
+  },
+  {
+   "name": "Calliper_Front_R",
+   "mesh": null,
+   "children": 2
+  },
+  {
+   "name": "CalliperBadge_Front_R",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Calliper_RF_CombinedCalliperZoneCalliperZone_Front_LInstance1_Src4_005_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zo1",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Calliper_RF_CombinedCalliperZoneCalliperZone_Front_LInstance1_Src4_005_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zo1_H_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperBadgeA_Mat1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Calliper_RF_CombinedCalliperZoneCalliperZone_Front_LInstance1_Src4_005_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zo1_H_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperBadgeA_Mat1_0",
+   "mesh": "H_Calliper_RF_CombinedCalliperZoneCalliperZone_Front_LInstance1_Src4_005_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zo1_H_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperBadgeA_Mat1_0",
+   "children": 0
+  },
+  {
+   "name": "CalliperZone_Front_R",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Calliper_RF_CombinedCalliperZoneCalliperZone_Front_LInstance1_Src4_005_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zo",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Calliper_RF_CombinedCalliperZoneCalliperZone_Front_LInstance1_Src4_005_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zo_H_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zone_Mat1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Calliper_RF_CombinedCalliperZoneCalliperZone_Front_LInstance1_Src4_005_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zo_H_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zone_Mat1_0",
+   "mesh": "H_Calliper_RF_CombinedCalliperZoneCalliperZone_Front_LInstance1_Src4_005_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zo_H_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zone_Mat1_0",
+   "children": 0
+  },
+  {
+   "name": "Calliper_Rear_L",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "CalliperZone_Rear_L",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Calliper_LR_CombinedCalliperZoneCalliperZone_Front_LInstance1_Src4_003_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zo",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Calliper_LR_CombinedCalliperZoneCalliperZone_Front_LInstance1_Src4_003_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zo_H_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zone_Mat1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Calliper_LR_CombinedCalliperZoneCalliperZone_Front_LInstance1_Src4_003_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zo_H_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zone_Mat1_0",
+   "mesh": "H_Calliper_LR_CombinedCalliperZoneCalliperZone_Front_LInstance1_Src4_003_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zo_H_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zone_Mat1_0",
+   "children": 0
+  },
+  {
+   "name": "Calliper_Rear_R",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "CalliperZone_Rear_R",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Calliper_RR_CombinedCalliperZoneCalliperZone_Front_LInstance1_Src4_006_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zo",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Calliper_RR_CombinedCalliperZoneCalliperZone_Front_LInstance1_Src4_006_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zo_H_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zone_Mat1_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "H_Calliper_RR_CombinedCalliperZoneCalliperZone_Front_LInstance1_Src4_006_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zo_H_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zone_Mat1_0",
+   "mesh": "H_Calliper_RR_CombinedCalliperZoneCalliperZone_Front_LInstance1_Src4_006_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zo_H_Hyundai_ElantraNRewardRecycled_2022_CallipersCalliperA_Zone_Mat1_0",
+   "children": 0
+  }
+ ]
+}

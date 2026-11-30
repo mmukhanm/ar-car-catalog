@@ -1,0 +1,440 @@
+{
+ "tris": 704934,
+ "nodes": [
+  {
+   "name": "Sketchfab_model",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "root",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "GLTF_SceneRootNode",
+   "mesh": null,
+   "children": 36
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.001_0",
+   "mesh": null,
+   "children": 2
+  },
+  {
+   "name": "Object_4",
+   "mesh": "Object_0",
+   "children": 0
+  },
+  {
+   "name": "Object_5",
+   "mesh": "Object_1",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.002_1",
+   "mesh": null,
+   "children": 2
+  },
+  {
+   "name": "Object_7",
+   "mesh": "Object_2",
+   "children": 0
+  },
+  {
+   "name": "Object_8",
+   "mesh": "Object_3",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.003_2",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_10",
+   "mesh": "Object_4",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.013_3",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_12",
+   "mesh": "Object_5",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.016_4",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_14",
+   "mesh": "Object_6",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.018_5",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_16",
+   "mesh": "Object_7",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.020_6",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_18",
+   "mesh": "Object_8",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.026_7",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_20",
+   "mesh": "Object_9",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.029_8",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_22",
+   "mesh": "Object_10",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.030_9",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_24",
+   "mesh": "Object_11",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.046_10",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_26",
+   "mesh": "Object_12",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.051_11",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_28",
+   "mesh": "Object_13",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.052_12",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_30",
+   "mesh": "Object_14",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.068_13",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_32",
+   "mesh": "Object_15",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.075_14",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_34",
+   "mesh": "Object_16",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.080_15",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_36",
+   "mesh": "Object_17",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.084_16",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_38",
+   "mesh": "Object_18",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.085_17",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_40",
+   "mesh": "Object_19",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.087_18",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_42",
+   "mesh": "Object_20",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.105_19",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_44",
+   "mesh": "Object_21",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.106_20",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_46",
+   "mesh": "Object_22",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.107_21",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_48",
+   "mesh": "Object_23",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.110_22",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_50",
+   "mesh": "Object_24",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.111_23",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_52",
+   "mesh": "Object_25",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.112_24",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_54",
+   "mesh": "Object_26",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.113_25",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_56",
+   "mesh": "Object_27",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.114_26",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_58",
+   "mesh": "Object_28",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.115_27",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_60",
+   "mesh": "Object_29",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.117_28",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_62",
+   "mesh": "Object_30",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.170_29",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_64",
+   "mesh": "Object_31",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.175_30",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_66",
+   "mesh": "Object_32",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.176_31",
+   "mesh": null,
+   "children": 3
+  },
+  {
+   "name": "Object_68",
+   "mesh": "Object_33",
+   "children": 0
+  },
+  {
+   "name": "Object_69",
+   "mesh": "Object_34",
+   "children": 0
+  },
+  {
+   "name": "Object_70",
+   "mesh": "Object_35",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.177_32",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_72",
+   "mesh": "Object_36",
+   "children": 0
+  },
+  {
+   "name": "CAMRY_EX_CARBODY_MESH.178_33",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "Object_74",
+   "mesh": "Object_37",
+   "children": 0
+  },
+  {
+   "name": "bwheel_34",
+   "mesh": null,
+   "children": 5
+  },
+  {
+   "name": "Object_76",
+   "mesh": "Object_38",
+   "children": 0
+  },
+  {
+   "name": "Object_77",
+   "mesh": "Object_39",
+   "children": 0
+  },
+  {
+   "name": "Object_78",
+   "mesh": "Object_40",
+   "children": 0
+  },
+  {
+   "name": "Object_79",
+   "mesh": "Object_41",
+   "children": 0
+  },
+  {
+   "name": "Object_80",
+   "mesh": "Object_42",
+   "children": 0
+  },
+  {
+   "name": "wheel_35",
+   "mesh": null,
+   "children": 5
+  },
+  {
+   "name": "Object_82",
+   "mesh": "Object_43",
+   "children": 0
+  },
+  {
+   "name": "Object_83",
+   "mesh": "Object_44",
+   "children": 0
+  },
+  {
+   "name": "Object_84",
+   "mesh": "Object_45",
+   "children": 0
+  },
+  {
+   "name": "Object_85",
+   "mesh": "Object_46",
+   "children": 0
+  },
+  {
+   "name": "Object_86",
+   "mesh": "Object_47",
+   "children": 0
+  }
+ ]
+}

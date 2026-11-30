@@ -1,0 +1,940 @@
+{
+ "tris": 1254818,
+ "nodes": [
+  {
+   "name": "Sketchfab_model",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "USDRoot",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "root",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "LEXUS",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "root",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "RootNode",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "blend_root",
+   "mesh": null,
+   "children": 26
+  },
+  {
+   "name": "_8__",
+   "mesh": null,
+   "children": 6
+  },
+  {
+   "name": "_8___18__18___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_8___18__18___0",
+   "mesh": "_8___18__18___0",
+   "children": 0
+  },
+  {
+   "name": "_8___68__68___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_8___68__68___0",
+   "mesh": "_8___68__68___0",
+   "children": 0
+  },
+  {
+   "name": "_8___58__58___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_8___58__58___0",
+   "mesh": "_8___58__58___0",
+   "children": 0
+  },
+  {
+   "name": "_8___28__28___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_8___28__28___0",
+   "mesh": "_8___28__28___0",
+   "children": 0
+  },
+  {
+   "name": "_8___48__48___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_8___48__48___0",
+   "mesh": "_8___48__48___0",
+   "children": 0
+  },
+  {
+   "name": "_8___38__38___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_8___38__38___0",
+   "mesh": "_8___38__38___0",
+   "children": 0
+  },
+  {
+   "name": "_7__",
+   "mesh": null,
+   "children": 5
+  },
+  {
+   "name": "_7___17__17___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_7___17__17___0",
+   "mesh": "_7___17__17___0",
+   "children": 0
+  },
+  {
+   "name": "_7___67__67___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_7___67__67___0",
+   "mesh": "_7___67__67___0",
+   "children": 0
+  },
+  {
+   "name": "_7___37__37___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_7___37__37___0",
+   "mesh": "_7___37__37___0",
+   "children": 0
+  },
+  {
+   "name": "_7___27__27___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_7___27__27___0",
+   "mesh": "_7___27__27___0",
+   "children": 0
+  },
+  {
+   "name": "_7___47__47___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_7___47__47___0",
+   "mesh": "_7___47__47___0",
+   "children": 0
+  },
+  {
+   "name": "_6__",
+   "mesh": null,
+   "children": 5
+  },
+  {
+   "name": "_6___16__16___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_6___16__16___0",
+   "mesh": "_6___16__16___0",
+   "children": 0
+  },
+  {
+   "name": "_6___66__66___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_6___66__66___0",
+   "mesh": "_6___66__66___0",
+   "children": 0
+  },
+  {
+   "name": "_6___26__26___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_6___26__26___0",
+   "mesh": "_6___26__26___0",
+   "children": 0
+  },
+  {
+   "name": "_6___56__56___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_6___56__56___0",
+   "mesh": "_6___56__56___0",
+   "children": 0
+  },
+  {
+   "name": "_6___46__46___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_6___46__46___0",
+   "mesh": "_6___46__46___0",
+   "children": 0
+  },
+  {
+   "name": "_5__",
+   "mesh": null,
+   "children": 7
+  },
+  {
+   "name": "_5___15__15___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_5___15__15___0",
+   "mesh": "_5___15__15___0",
+   "children": 0
+  },
+  {
+   "name": "_5___75__75___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_5___75__75___0",
+   "mesh": "_5___75__75___0",
+   "children": 0
+  },
+  {
+   "name": "_5___65__65___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_5___65__65___0",
+   "mesh": "_5___65__65___0",
+   "children": 0
+  },
+  {
+   "name": "_5___35__35___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_5___35__35___0",
+   "mesh": "_5___35__35___0",
+   "children": 0
+  },
+  {
+   "name": "_5___25__25___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_5___25__25___0",
+   "mesh": "_5___25__25___0",
+   "children": 0
+  },
+  {
+   "name": "_5___55__55___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_5___55__55___0",
+   "mesh": "_5___55__55___0",
+   "children": 0
+  },
+  {
+   "name": "_5___45__45___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_5___45__45___0",
+   "mesh": "_5___45__45___0",
+   "children": 0
+  },
+  {
+   "name": "_4__",
+   "mesh": null,
+   "children": 5
+  },
+  {
+   "name": "_4___14__14___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_4___14__14___0",
+   "mesh": "_4___14__14___0",
+   "children": 0
+  },
+  {
+   "name": "_4___64__64___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_4___64__64___0",
+   "mesh": "_4___64__64___0",
+   "children": 0
+  },
+  {
+   "name": "_4___34__34___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_4___34__34___0",
+   "mesh": "_4___34__34___0",
+   "children": 0
+  },
+  {
+   "name": "_4___24__24___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_4___24__24___0",
+   "mesh": "_4___24__24___0",
+   "children": 0
+  },
+  {
+   "name": "_4___54__54___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_4___54__54___0",
+   "mesh": "_4___54__54___0",
+   "children": 0
+  },
+  {
+   "name": "_3__",
+   "mesh": null,
+   "children": 7
+  },
+  {
+   "name": "_3___13__13___0",
+   "mesh": null,
+   "children": 2
+  },
+  {
+   "name": "_3___13__13___0_0",
+   "mesh": "_3___13__13___0_0",
+   "children": 0
+  },
+  {
+   "name": "_3___13__13___0_1",
+   "mesh": "_3___13__13___0_1",
+   "children": 0
+  },
+  {
+   "name": "_3___73__73___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_3___73__73___0",
+   "mesh": "_3___73__73___0",
+   "children": 0
+  },
+  {
+   "name": "_3___63__63___0",
+   "mesh": null,
+   "children": 2
+  },
+  {
+   "name": "_3___63__63___0_0",
+   "mesh": "_3___63__63___0_0",
+   "children": 0
+  },
+  {
+   "name": "_3___63__63___0_1",
+   "mesh": "_3___63__63___0_1",
+   "children": 0
+  },
+  {
+   "name": "_3___33__33___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_3___33__33___0",
+   "mesh": "_3___33__33___0",
+   "children": 0
+  },
+  {
+   "name": "_3___23__23___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_3___23__23___0",
+   "mesh": "_3___23__23___0",
+   "children": 0
+  },
+  {
+   "name": "_3___53__53___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_3___53__53___0",
+   "mesh": "_3___53__53___0",
+   "children": 0
+  },
+  {
+   "name": "_3___43__43___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_3___43__43___0",
+   "mesh": "_3___43__43___0",
+   "children": 0
+  },
+  {
+   "name": "_2__",
+   "mesh": null,
+   "children": 6
+  },
+  {
+   "name": "_2___12__12___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_2___12__12___0",
+   "mesh": "_2___12__12___0",
+   "children": 0
+  },
+  {
+   "name": "_2___72__72___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_2___72__72___0",
+   "mesh": "_2___72__72___0",
+   "children": 0
+  },
+  {
+   "name": "_2___62__62___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_2___62__62___0",
+   "mesh": "_2___62__62___0",
+   "children": 0
+  },
+  {
+   "name": "_2___32__32___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_2___32__32___0",
+   "mesh": "_2___32__32___0",
+   "children": 0
+  },
+  {
+   "name": "_2___22__22___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_2___22__22___0",
+   "mesh": "_2___22__22___0",
+   "children": 0
+  },
+  {
+   "name": "_2___42__42___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_2___42__42___0",
+   "mesh": "_2___42__42___0",
+   "children": 0
+  },
+  {
+   "name": "_1__",
+   "mesh": null,
+   "children": 7
+  },
+  {
+   "name": "_1___11__11___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_1___11__11___0",
+   "mesh": "_1___11__11___0",
+   "children": 0
+  },
+  {
+   "name": "_1___71__71___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_1___71__71___0",
+   "mesh": "_1___71__71___0",
+   "children": 0
+  },
+  {
+   "name": "_1___61__61___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_1___61__61___0",
+   "mesh": "_1___61__61___0",
+   "children": 0
+  },
+  {
+   "name": "_1___31__31___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_1___31__31___0",
+   "mesh": "_1___31__31___0",
+   "children": 0
+  },
+  {
+   "name": "_1___21__21___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_1___21__21___0",
+   "mesh": "_1___21__21___0",
+   "children": 0
+  },
+  {
+   "name": "_1___51__51___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_1___51__51___0",
+   "mesh": "_1___51__51___0",
+   "children": 0
+  },
+  {
+   "name": "_1___41__41___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_1___41__41___0",
+   "mesh": "_1___41__41___0",
+   "children": 0
+  },
+  {
+   "name": "_0__black",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_0__black_10__10__black_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_0__black_10__10__black_0",
+   "mesh": "_0__black_10__10__black_0",
+   "children": 0
+  },
+  {
+   "name": "___Material__21256754",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "___Material__21256754_1__1__Material__21256_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "___Material__21256754_1__1__Material__21256_0",
+   "mesh": "___Material__21256754_1__1__Material__21256_0",
+   "children": 0
+  },
+  {
+   "name": "___Glass",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "___Glass_0__0__Glass_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "___Glass_0__0__Glass_0",
+   "mesh": "___Glass_0__0__Glass_0",
+   "children": 0
+  },
+  {
+   "name": "_4__glass_dark2222211",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_4__glass_dark2222211_74__74__glass_dark222_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_4__glass_dark2222211_74__74__glass_dark222_0",
+   "mesh": "_4__glass_dark2222211_74__74__glass_dark222_0",
+   "children": 0
+  },
+  {
+   "name": "_0__",
+   "mesh": null,
+   "children": 6
+  },
+  {
+   "name": "_0___70__70___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_0___70__70___0",
+   "mesh": "_0___70__70___0",
+   "children": 0
+  },
+  {
+   "name": "_0___60__60___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_0___60__60___0",
+   "mesh": "_0___60__60___0",
+   "children": 0
+  },
+  {
+   "name": "_0___30__30___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_0___30__30___0",
+   "mesh": "_0___30__30___0",
+   "children": 0
+  },
+  {
+   "name": "_0___20__20___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_0___20__20___0",
+   "mesh": "_0___20__20___0",
+   "children": 0
+  },
+  {
+   "name": "_0___50__50___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_0___50__50___0",
+   "mesh": "_0___50__50___0",
+   "children": 0
+  },
+  {
+   "name": "_0___40__40___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_0___40__40___0",
+   "mesh": "_0___40__40___0",
+   "children": 0
+  },
+  {
+   "name": "___Iron_Clean_Distort",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "___Iron_Clean_Distort_7__7__Iron_Clean_Dist_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "___Iron_Clean_Distort_7__7__Iron_Clean_Dist_0",
+   "mesh": "___Iron_Clean_Distort_7__7__Iron_Clean_Dist_0",
+   "children": 0
+  },
+  {
+   "name": "_9__",
+   "mesh": null,
+   "children": 6
+  },
+  {
+   "name": "_9___69__69___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_9___69__69___0",
+   "mesh": "_9___69__69___0",
+   "children": 0
+  },
+  {
+   "name": "_9___59__59___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_9___59__59___0",
+   "mesh": "_9___59__59___0",
+   "children": 0
+  },
+  {
+   "name": "_9___29__29___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_9___29__29___0",
+   "mesh": "_9___29__29___0",
+   "children": 0
+  },
+  {
+   "name": "_9___19__19___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_9___19__19___0",
+   "mesh": "_9___19__19___0",
+   "children": 0
+  },
+  {
+   "name": "_9___49__49___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_9___49__49___0",
+   "mesh": "_9___49__49___0",
+   "children": 0
+  },
+  {
+   "name": "_9___39__39___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_9___39__39___0",
+   "mesh": "_9___39__39___0",
+   "children": 0
+  },
+  {
+   "name": "___GlassRed",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "___GlassRed_6__6__GlassRed_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "___GlassRed_6__6__GlassRed_0",
+   "mesh": "___GlassRed_6__6__GlassRed_0",
+   "children": 0
+  },
+  {
+   "name": "_7__chrome",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_7__chrome_57__57__chrome_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_7__chrome_57__57__chrome_0",
+   "mesh": "_7__chrome_57__57__chrome_0",
+   "children": 0
+  },
+  {
+   "name": "___toyo",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "___toyo_9__9__toyo_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "___toyo_9__9__toyo_0",
+   "mesh": "___toyo_9__9__toyo_0",
+   "children": 0
+  },
+  {
+   "name": "___red",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "___red_8__8__red_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "___red_8__8__red_0",
+   "mesh": "___red_8__8__red_0",
+   "children": 0
+  },
+  {
+   "name": "_6__black_refl",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_6__black_refl_36__36__black_refl_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_6__black_refl_36__36__black_refl_0",
+   "mesh": "_6__black_refl_36__36__black_refl_0",
+   "children": 0
+  },
+  {
+   "name": "___orange",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "___orange_3__3__orange_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "___orange_3__3__orange_0",
+   "mesh": "___orange_3__3__orange_0",
+   "children": 0
+  },
+  {
+   "name": "___mirror",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "___mirror_2__2__mirror_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "___mirror_2__2__mirror_0",
+   "mesh": "___mirror_2__2__mirror_0",
+   "children": 0
+  },
+  {
+   "name": "_2__car_paint",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_2__car_paint_52__52__car_paint_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_2__car_paint_52__52__car_paint_0",
+   "mesh": "_2__car_paint_52__52__car_paint_0",
+   "children": 0
+  },
+  {
+   "name": "___",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "____5__5___0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "____5__5___0",
+   "mesh": "____5__5___0",
+   "children": 0
+  },
+  {
+   "name": "_4__brake",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_4__brake_44__44__brake_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "_4__brake_44__44__brake_0",
+   "mesh": "_4__brake_44__44__brake_0",
+   "children": 0
+  },
+  {
+   "name": "___04___Default",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "___04___Default_4__4__04___Default_0",
+   "mesh": null,
+   "children": 1
+  },
+  {
+   "name": "___04___Default_4__4__04___Default_0",
+   "mesh": "___04___Default_4__4__04___Default_0",
+   "children": 0
+  }
+ ]
+}

@@ -25,8 +25,9 @@ for (const [id, qs] of Object.entries(QUERIES)) {
     const r = await fetch(url);
     if (!r.ok) { console.log(`! ${id} ${q}: ${r.status}`); continue; }
     const d = await r.json();
+    if (q === qs[0]) console.log(`  [${id}] ${q}: ${(d.results || []).length} results; sample license: ${JSON.stringify(d.results?.[0]?.license)}`);
     for (const m of d.results || []) {
-      const lic = m.license?.slug || m.license?.label || '';
+      const lic = String(m.license?.slug || m.license?.label || m.license || '').toLowerCase().replace('cc attribution-sharealike', 'by-sa').replace('cc attribution', 'by').replace('cc0 public domain', 'cc0').replace('public domain', 'cc0');
       if (!OK.has(lic) || seen.has(m.uid)) continue;
       seen.set(m.uid, {
         uid: m.uid, name: m.name, user: m.user?.username, displayName: m.user?.displayName, license: lic,
